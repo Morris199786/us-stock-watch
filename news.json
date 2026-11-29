@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 18:03 台灣時間",
+  "updatedAt": "2026-11-29 18:08 台灣時間",
   "historyUpdatedDate": "2026-11-29",
   "historyLastAttemptAt": "2026-11-28T16:02:05.002732+00:00",
   "historyItemCount": 800,
@@ -548,6 +548,36 @@
       "relatedTickers": [
         "MSFT"
       ],
+      "eventType": "",
+      "score": 6.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "2026 年黑色星期五健身追蹤器最佳優惠：Garmin、Apple、Fitbit",
+      "summary": "",
+      "originalTitle": "Best Black Friday fitness tracker deals 2026: Garmin, Apple, Fitbit",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WbGFHWURlaDZrMmx3enE2cUlsLUVwcndnSGw4UFpnRlF2QmxhaXJuNGlyYVVUV2szODNOc2hYNkN3aXZHSVVqbEZNU3VHYXg3OHJDZjdzN09MRnJGeVFXVmtUOXZTZ3dnUkhDcUdubG5TT29FN0oydHFR?oc=5",
+      "ts": "2026-11-29T08:10:15+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
       "featured": false,
@@ -1237,11 +1267,47 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRWV",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "馬斯克表示，大型 GPU 叢集的租金正在「增加，有時非常顯著」。小的正在墜落。這是誰贏了",
+      "summary": "主要要点埃隆·马斯克表示，SpaceX 大型训练集群的租金正在上涨，而少于 5,000 个 GPU 的集群的租金正在下降。這種分裂有利於 SpaceX 和 CoreWeave 等大型叢集擁有者，以及向它們出售晶片的 Nvidia，而不是規模較小的 Neocloud。",
+      "originalTitle": "Musk Says Big GPU Cluster Rents Are “Increasing, Sometimes Very Significantly.” Small Ones Are Falling. Here’s Who Wins",
+      "originalSummary": "Key TakeawaysElon Musk said rents for SpaceX’s large training clusters are rising, while rents for clusters below about 5,000 GPUs are falling. The split favors big-cluster owners like SpaceX and CoreWeave, plus Nvidia, which sells them chips, over smaller neoclouds.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-big-gpu-cluster-042421755.html",
+      "ts": "2026-11-29T04:24:21+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 3.7115339440920714,
+      "relatedTickers": [
+        "CRWV",
+        "SPCX",
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 21.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "主要要点埃隆·马斯克表示，SpaceX 大型训练集群的租金正在上涨，而少于 5,000 个 GPU 的集群的租金正在下降。這種分裂有利於 SpaceX 和 CoreWeave 等大型叢集擁有者，以及向它們出售晶片的 Nvidia，而不是規模較小的 Neocloud。",
+        "numbers": [],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "主要要点埃隆·马斯克表示，SpaceX 大型训练集群的租金正在上涨，而少于 5,000 个 GPU 的集群的租金正在下降。這種分裂有利於 SpaceX 和 CoreWeave 等大型叢集擁有者，以及向它們出售晶片的 Nvidia，而不是規模較小的 Neocloud。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "SPCX",
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "馬斯克支持加文貝克：SpaceX 工程師已經「解決了軌道計算的這些問題」。剩下的就是星艦的重複利用",
-      "summary": "當 Atreides Management 的 Gavin Baker 表示 SpaceX 工程師已經解決了軌道計算問題並對星艦可重複使用性感到壓力時，SpaceX 執行長 Elon Musk 回答說「準確」。這使得發射成本成為軌道運算的決定因素，只有充分、快速的星艦重用才能降低成本。",
+      "summary": "",
       "originalTitle": "Musk Backs Gavin Baker: SpaceX Engineers Have “Solved Those Problems” of Orbital Compute. Starship Reuse Is What’s Left",
       "originalSummary": "Key TakeawaysSpaceX CEO Elon Musk replied “Accurate” when Atreides Management’s Gavin Baker said SpaceX engineers have solved orbital compute’s problems and are stressed about Starship reusability. That makes launch cost the deciding factor for orbital compute, and only full, rapid Starship reuse brings that cost down.",
       "url": "https://finance.yahoo.com/technology/articles/musk-backs-gavin-baker-spacex-042155227.html",
@@ -1254,7 +1320,7 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "當 Atreides Management 的 Gavin Baker 表示 SpaceX 工程師已經解決了軌道計算問題並對星艦可重複使用性感到壓力時，SpaceX 執行長 Elon Musk 回答說「準確」。這使得發射成本成為軌道運算的決定因素，只有充分、快速的星艦重用才能降低成本。",
@@ -1353,7 +1419,7 @@
         "AMZN"
       ],
       "eventType": "",
-      "score": 6.75,
+      "score": 5.85,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2509,71 +2575,6 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 11.55,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "利空",
-      "title": "對14個貿易夥伴徵收新關稅對美股調整帶來壓力",
-      "summary": "",
-      "originalTitle": "New Tariffs on 14 Trading Partners Add Pressure to Corrected US Stocks",
-      "originalSummary": "The US has unveiled proposed tariffs on 14 economies, including the European Union and China, after a months long probe into alleged excess production - the latest move by US President Donald Trump to remake Washington's trade relationships. The US Trade Representative's (USTR) office announced the duties after completing an eight-month Section 301 unfair trade practices probe into 16 trading partners, including close allies Japan, the European Union and South Korea. For the time being, the USTR did not propose tariffs on goods from Mexico and Norway. A senior US official said that tariffs were proposed for goods from China, Bangladesh, Cambodia, the European Union, India, Indonesia, Japan, South Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam. The specific rates were to be published in a US Federal Register notice. The official said Washington had concluded that each of those trading partners \"creates, sustains, or contributes to structural excess capacity and production in manufacturing sectors through various acts, policies and practices that we find to be unreasonable and burden or restrict US commerce\". USTR defines structural excess capacity as situations where countries \"are promoting production and capacity divorced from the realities of demand and market principles\", the official said, including through the use of industrial policies, subsidies and the use of components imported from non-market economies. The EU said that it rejected the premise of new tariffs on its exports and expected Washington to stick by a deal struck with Brussels last year. \"We will study the findings,\" European Commission spokesman Olof Gill said. \"At the same time we strongly reject the premise that Europe is a source of structural overcapacity. To the contrary, Europe is among those most exposed to overcapacity,\" he said.",
-      "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
-      "ts": "2026-11-28T20:02:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "hasArticleBody": true,
-      "relatedTickers": [],
-      "eventType": "新題材",
-      "score": 20.35,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "美國貿易代表 (USTR) 辦公室在完成對 16 個貿易夥伴（包括親密盟友日本、歐盟和韓國）為期八個月的 301 條款不公平貿易行為調查後宣布了這些關稅。一位美國高級官員表示，提議對來自中國、孟加拉、柬埔寨、歐盟、印度、印尼、日本、韓國、馬來西亞、新加坡、瑞士、台灣、泰國和越南的商品徵收關稅。這位官員表示，華盛頓得出的結論是，這些交易中的每一個都",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "在對所謂的生產過剩進行了長達一個月的調查後，美國公佈了對包括歐盟和中國在內的 14 個經濟體徵收的關稅，這是美國總統唐納德·川普重塑華盛頓貿易關係的最新舉措。美國貿易代表 (USTR) 辦公室在完成對 16 個貿易夥伴（包括親密盟友日本、歐盟和韓國）為期八個月的 301 條款不公平貿易行為調查後宣布了這些關稅。目前，美國貿易代表辦公室未提議對墨西哥和挪威的商品徵收關稅。一位美國高級官員表示，提議對來自中國、孟加拉、柬埔寨、歐盟、印度、印尼、日本、韓國、馬來西亞、新加坡、瑞士、台灣、泰國和越南的商品徵收關稅。具體費率將在美國聯邦公報通知中公佈。這位官員表示，華盛頓得出的結論是，",
-        "watch": [
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null,
-      "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "執行長警告人工智慧經濟可能過度依賴幾個關鍵人物",
-      "summary": "",
-      "originalTitle": "AI economy may be too dependent on a few key figures, CEO warns",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFJfaUN5bjhLQm5CWDJTdmp6cFZKemZicmYtVkNzc25xZ0ZNWnVKdnE5a01GX3gxejAtYWQtOTRSS05uNm1vODFjeDJuZ3VIY01lYlNYUWdGV0VLMlJqRHU1WlVHODBhUGNyV2QyZ1Vwc1lOM2NVUFlkdG1sYnVVcV8zdDJ2M2F0Q0hVNNIBkgFBVV95cUxONm9kRDcwWDR6S3VWVjlUTHZmdUZndlFqMS16N1BOem5adGFHdFVwaUtiZ2N1WkZkRUR6UnN2dXlQZ1VIZ0VGUFRGYzR4STNmSmotZl9WVFFkVUxDMUluTHhMQVZvVXhvT19ocWtBYk5EMUJuZm1IOTNVZEgzSGRTUXFNbXNPZVVuRUtfZ1ZSZFI2dw?oc=5",
-      "ts": "2026-11-28T20:01:28+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 7.15,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -12858,7 +12859,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "到 2035 年，投資 1,000 美元博通股票的價值是多少",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顾问于 2026 年 11 月 27 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
       "originalTitle": "Here's What a $1,000 Investment in Broadcom Stock Could Be Worth By 2035",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 777 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 27, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/22/here-s-what-a-usd1-000-investment-in-broadcom-stock-could-be-worth-by-2035/",
@@ -12874,14 +12875,14 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顾问于 2026 年 11 月 27 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "numbers": [
           "$1,000",
           "777 %",
           "199 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顾问于 2026 年 11 月 27 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
