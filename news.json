@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 02:17 台灣時間",
+  "updatedAt": "2026-12-01 02:22 台灣時間",
   "historyUpdatedDate": "2026-12-01",
   "historyLastAttemptAt": "2026-11-30T16:02:00.982741+00:00",
   "historyItemCount": 800,
@@ -18,7 +18,7 @@
       "ts": "2026-11-30T18:02:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 5.02017032720754,
+      "movePct": 5.221873599282834,
       "analystDetails": [
         {
           "broker": "Morgan Stanley",
@@ -53,7 +53,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "CRWV",
@@ -100,12 +100,44 @@
       "ts": "2026-11-30T18:01:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.836351441985247,
+      "movePct": 9.000558909009616,
       "relatedTickers": [
         "NBIS"
       ],
       "eventType": "",
       "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "LITE",
+      "group": "光通訊／網通",
+      "tag": "題材",
+      "title": "隨著光網路加入人工智慧反彈，Lumentum 股價上漲 5.40%",
+      "summary": "在英偉達早期對該集團的投資的支持下，這家雷射和光學供應商憑藉著人工智慧硬體名稱而崛起。",
+      "originalTitle": "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
+      "originalSummary": "The laser and optics supplier rises with AI hardware names, backed by Nvidia's earlier investment in the group.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-stocks-jump-5-40-180058487.html",
+      "ts": "2026-11-30T18:00:58+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 7.429609622447209,
+      "relatedTickers": [
+        "LITE"
+      ],
+      "eventType": "",
+      "score": 18.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -132,7 +164,7 @@
       "ts": "2026-11-30T18:00:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.27797504311656285,
+      "movePct": -0.37638226640965833,
       "relatedTickers": [
         "MSFT"
       ],
@@ -164,7 +196,7 @@
       "ts": "2026-11-30T17:58:31+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.395388876412907,
+      "movePct": 2.597499812860238,
       "relatedTickers": [
         "SPCX"
       ],
@@ -187,6 +219,51 @@
       },
       "top10": false,
       "top10Rank": null
+    },
+    {
+      "ticker": "AMD",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "據報導，由於記憶體成本上升，AMD、Nvidia 削減了遊戲 GPU 供應",
+      "summary": "儘管有消息稱，由於記憶體價格上漲和供應問題，AMD 正在削減遊戲圖形處理單元的製造，但 AMD 的股價還是上漲了 1.78%。 據報道，AMD 已停止接受主機板合作夥伴 Radeon RX 7650 GRE 的新訂單，這是一款針對中國市場的廉價遊戲顯示卡。預計產量將達到",
+      "originalTitle": "AMD, Nvidia Reportedly Cut Gaming GPU Supply as Memory Costs Rise",
+      "originalSummary": "Shares of Advanced Micro Devices ( AMD , Financials ) climbed 1.78%, despite news that the semiconductor giant is cutting back on gaming graphics processing unit manufacturing due to increasing memory prices and supply concerns.According to reports, AMD has halted taking new orders from board partners for the Radeon RX 7650 GRE, a budget gaming graphics card aimed at the Chinese market. Production is anticipated to run until the second quarter of 2027, at which point the business may re-evaluate the product's position within its portfolio.Separate sources say AMD may cut supplies of gaming GPUs to China by anything from 20% to 50%.Rival Nvidia is also said to face similar issues, with probable gaming GPU supply cuts of 20% to 30% until January 2027, potentially hurting its RTX 50 series.Supply concerns are building across the semiconductor industry, driven by rising GDDR6 memory prices and demand for artificial intelligence infrastructure.Despite those concerns, Wall Street still has Strong Buy consensus ratings on both businesses. AMD's average analyst price target of $649.81 predicts about 53% upside while Nvidia's $234 goal suggests about 55% gain.As both chipmakers balance gaming demand with AI infrastructure needs heading into 2027, investors will be watching memory cost, gaming GPU availability and any production tweaks.",
+      "url": "https://finance.yahoo.com/technology/articles/amd-nvidia-reportedly-cut-gaming-175743833.html",
+      "ts": "2026-11-30T17:57:43+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": 2.197672775239079,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
+      "relatedTickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "eventType": "跨公司事件",
+      "score": 231.0,
+      "featured": true,
+      "translated": true,
+      "analystDetails": [],
+      "investorBrief": {
+        "event": "儘管有消息稱，由於記憶體價格上漲和供應問題，AMD 正在削減遊戲圖形處理單元的製造，但 AMD 的股價還是上漲了 1.78%。 據報道，AMD 已停止接受主機板合作夥伴 Radeon RX 7650 GRE 的新訂單，這是一款針對中國市場的廉價遊戲顯示卡。預計產量將達到",
+        "numbers": [
+          "$649.81",
+          "$234",
+          "1.78%",
+          "20%"
+        ],
+        "why": "券商調整理由：儘管有消息稱，由於記憶體價格上漲和供應問題，AMD 正在削減遊戲圖形處理單元的製造，但 AMD 的股價還是上漲了 1.78%。 據報道，AMD 已停止接受主機板合作夥伴 Radeon RX 7650 GRE 的新訂單，這是一款針對中國市場的廉價遊戲顯示卡。預計產量將達到",
+        "stance": "儘管有消息稱，由於記憶體價格上漲和供應問題，AMD 正在削減遊戲圖形處理單元的製造，但 AMD 的股價還是上漲了 1.78%。 據報道，AMD 已停止接受主機板合作夥伴 Radeon RX 7650 GRE 的新訂單，這是一款針對中國市場的廉價遊戲顯示卡。預計產量將達到",
+        "watch": [
+          "評級是否持續，以及後續是否有其他大型券商跟進",
+          "合作金額、出貨時程與實際營收貢獻",
+          "供需是否持續，以及價格／毛利是否同步改善"
+        ],
+        "takeaway": "券商調整理由：儘管有消息稱，由於記憶體價格上漲和供應問題，AMD 正在削減遊戲圖形處理單元的製造，但 AMD 的股價還是上漲了 1.78%。 據報道，AMD 已停止接受主機板合作夥伴 Radeon RX 7650 GRE 的新訂單，這是一款針對中國市場的廉價遊戲顯示卡。預計產量將達到",
+        "sourceQuality": "body"
+      },
+      "top10": true,
+      "top10Rank": 2
     },
     {
       "ticker": "SK Hynix",
@@ -236,7 +313,7 @@
       "ts": "2026-11-30T17:57:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.748060290002539,
+      "movePct": 0.8331213431696849,
       "relatedTickers": [
         "META",
         "GOOGL",
@@ -273,7 +350,7 @@
       "ts": "2026-11-30T17:54:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.292617997396178,
+      "movePct": 7.429609622447209,
       "relatedTickers": [
         "LITE"
       ],
@@ -310,7 +387,7 @@
       "ts": "2026-11-30T17:54:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5157856972016326,
+      "movePct": 1.5965080124372033,
       "relatedTickers": [
         "BA"
       ],
@@ -346,7 +423,7 @@
       "ts": "2026-11-30T17:53:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.20125,
+      "movePct": 3.3700000000000063,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -378,33 +455,43 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "CoreWeave 獲得由 Meta 長期計算協議支持的 43 億美元貸款；該設施預計將獲得投資級評級",
-      "summary": "",
+      "summary": "CoreWeave ( CRWV ) is reportedly raising $4.3 billion through a secured loan backed by AI chips deployed under its contract with Meta ( META ), giving the debt-heavy company access to cheaper financing despite its junk credit rating. Morgan Stanley and Mitsubishi UFJ Financial Group have begun syndicating the loan, according to a Bloomberg report citing a person familiar with the matter. The secured loan carries an interest rate 3.25 percentage points above a benchmark rate and is being sold at a discount of $0.985",
       "originalTitle": "CoreWeave Secures $4.3 Billion Loan Backed by Meta’s Long-Term Compute Agreement; Facility Expected to Receive Investment-Grade Rating",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmoyN1FQVVFmRnMySnpqN3N1ODlHQjZsRW4xNW82TElNYUpCX2FqeHlVZlhncjRUNGFwb0FuTnRaem9mUzZKMXU4WmNzZFMzUXM1R0Q3U182MHo3VFlyOTFRMkprOHRhOUNGbnVMODdvV0dkaTJYV3BwOTN5OXZGaHNSeWo0UjZSQWhNR0xuUTlBWWMtMThxaDM3MA?oc=5",
+      "originalSummary": "CoreWeave ( CRWV ) is reportedly raising $4.3 billion through a secured loan backed by AI chips deployed under its contract with Meta ( META ), giving the debt-heavy company access to cheaper financing despite its junk credit rating. Morgan Stanley and Mitsubishi UFJ Financial Group have begun syndicating the loan, according to a Bloomberg report citing a person familiar with the matter. The secured loan carries an interest rate 3.25 percentage points above a benchmark rate and is being sold at a discount of $0.985 to $0.99 for every dollar of debt. It is expected to receive an investment-grade rating.",
+      "url": "https://finance.yahoo.com/markets/article/coreweave-seeks-43-billion-loan-tied-to-meta-contract-133814476.html",
       "ts": "2026-11-30T17:52:04+00:00",
       "sourceType": "moomoo_public",
       "analystPriority": false,
       "movePct": 8.674971687429212,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "CRWV"
       ],
       "eventType": "",
-      "score": 9.0,
+      "score": 28.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "CoreWeave ( CRWV ) is reportedly raising $4.3 billion through a secured loan backed by AI chips deployed under its contract with Meta ( META ), giving the debt-heavy company access to cheaper financing despite its junk credit rating. Morgan Stanley and Mitsubishi UFJ Financial Group have begun syndicating the loan, according to a Bloomberg report citing a person familiar with the matter. The secured loan carries an interest rate 3.25 percentage points above a benchmark rate and is being sold at a discount of $0.985",
+        "numbers": [
+          "$4.3 Billion",
+          "$4.3 billion",
+          "$0.985",
+          "$0.99"
+        ],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "CoreWeave ( CRWV ) is reportedly raising $4.3 billion through a secured loan backed by AI chips deployed under its contract with Meta ( META ), giving the debt-heavy company access to cheaper financing despite its junk credit rating. Morgan Stanley and Mitsubishi UFJ Financial Group have begun syndicating the loan, according to a Bloomberg report citing a person familiar with the matter.",
+        "watch": [
+          "評級是否持續，以及後續是否有其他大型券商跟進",
+          "合作金額、出貨時程與實際營收貢獻",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
       },
       "top10": false,
-      "top10Rank": null
+      "top10Rank": null,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MSFT",
@@ -418,7 +505,7 @@
       "ts": "2026-11-30T17:50:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.27797504311656285,
+      "movePct": -0.37638226640965833,
       "relatedTickers": [
         "MSFT",
         "AMZN"
@@ -483,7 +570,7 @@
       "ts": "2026-11-30T17:48:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.395388876412907,
+      "movePct": 2.597499812860238,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -517,7 +604,7 @@
       "ticker": "GOOGL",
       "group": "CSP",
       "tag": "題材",
-      "title": "Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
+      "title": "馬斯克表示Google希望獲得更多 SpaceX 運算服務，Alphabet 股價上漲 2.57%",
       "summary": "11 月 30 日美國東部時間上午 9:52，Alphabet（納斯達克股票代碼：GOOGL）股價在常規交易中上漲 2.57%，至 282.02 美元，此前埃隆·馬斯克週六在 X 上發帖表示，谷歌希望從 SpaceX 租用更多計算能力。馬斯克並未透露細節，兩家公司也沒有向路透社發表評論。",
       "originalTitle": "Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
       "originalSummary": "Alphabet ( NASDAQ:GOOGL ) shares rose 2.57% to $282.02 at 9:52 a.m. ET in regular trading on November 30, after Elon Musk said in a Saturday post on X that Google wants to rent more computing capacity from SpaceX. Musk gave no details, and neither company commented to Reuters.",
@@ -525,7 +612,7 @@
       "ts": "2026-11-30T17:47:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.542769857433806,
+      "movePct": 6.357288332848432,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -535,7 +622,7 @@
       "eventType": "",
       "score": 25.5,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "11 月 30 日美國東部時間上午 9:52，Alphabet（納斯達克股票代碼：GOOGL）股價在常規交易中上漲 2.57%，至 282.02 美元，此前埃隆·馬斯克週六在 X 上發帖表示，谷歌希望從 SpaceX 租用更多計算能力。馬斯克並未透露細節，兩家公司也沒有向路透社發表評論。",
         "numbers": [
@@ -558,7 +645,7 @@
       "ticker": "RKLB",
       "group": "太空／國防／無人系統",
       "tag": "題材",
-      "title": "Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
+      "title": "坎托稱 Rocket Lab 股價“嚴重低估”，股價飆升 8%，維持 111 美元目標； Intuitive Machines 上漲 12%，Planet Labs 上漲 6%",
       "summary": "坎托·菲茨杰拉德（Cantor Fitzgerald）提出了一個新的論點，即華爾街仍然低估了 Rocket Lab（納斯達克股票代碼：RKLB）作為一家端到端太空公司的價格。 Rocket Lab 股價為 54.93 美元，下午交易中上漲 8%。這一漲幅延續了過去一周的強勁走勢，但今年迄今該股仍下跌 21%。風險偏好正在改善[…]",
       "originalTitle": "Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
       "originalSummary": "Cantor Fitzgerald is making a fresh case that Wall Street still underprices Rocket Lab (NASDAQ:RKLB) as an end-to-end space company. Rocket Lab stock is at $54.93, up 8% in afternoon trading. The gain extends a strong run over the past week, yet the shares are still down 21% year to date. Risk appetite is improving […]",
@@ -574,7 +661,7 @@
       "eventType": "",
       "score": 21.0,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "坎托·菲茨杰拉德（Cantor Fitzgerald）提出了一個新的論點，即華爾街仍然低估了 Rocket Lab（納斯達克股票代碼：RKLB）作為一家端到端太空公司的價格。 Rocket Lab 股價為 54.93 美元，下午交易中上漲 8%。這一漲幅延續了過去一周的強勁走勢，但今年迄今該股仍下跌 21%。風險偏好正在改善[…]",
         "numbers": [
@@ -598,15 +685,15 @@
       "ticker": "AMZN",
       "group": "CSP",
       "tag": "利多",
-      "title": "Amazon Stocks Rise 1.31% as AWS Launches AI Docs, Sheets and Slides",
-      "summary": "11 月 30 日美國東部時間上午 9:52，在 AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides（內建於其 Quick Assistant 中的三款人工智慧原生工作場所應用程式）之後，Amazon.com（納斯達克股票代碼：AMZN）股價在常規交易中上漲 1.31%，至 257.46 美元。員工和人工智慧代理可以在同一個文件中工作，代理可以在自己的遊標下進行追蹤編輯。假期數據增加了支持：路透社報道 Adob​​e 的銷售額達到創紀錄的 13 美元。",
+      "title": "AWS 推出 AI 文件、表格和投影片，亞馬遜股價上漲 1.31%",
+      "summary": "",
       "originalTitle": "Amazon Stocks Rise 1.31% as AWS Launches AI Docs, Sheets and Slides",
       "originalSummary": "Amazon.com ( NASDAQ:AMZN ) shares rose 1.31% to $257.46 at 9:52 a.m. ET in regular trading on November 30, after AWS unveiled Quick Docs, Quick Sheets and Quick Slides, three AI-native workplace apps built inside its Quick assistant. Employees and AI agents can work in the same file, with agents making tracked edits under their own cursor. Holiday data added support: Reuters reported that Adobe measured a record $13.1 billion of Black Friday online spending, up 11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-rise-1-31-174650814.html",
       "ts": "2026-11-30T17:46:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2946639382968694,
+      "movePct": 1.2730206201794436,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -614,10 +701,10 @@
       ],
       "eventType": "新題材",
       "score": 25.5,
-      "featured": true,
-      "translated": false,
+      "featured": false,
+      "translated": true,
       "investorBrief": {
-        "event": "11 月 30 日美國東部時間上午 9:52，在 AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides（內建於其 Quick Assistant 中的三款人工智慧原生工作場所應用程式）之後，Amazon.com（納斯達克股票代碼：AMZN）股價在常規交易中上漲 1.31%，至 257.46 美元。員工和人工智慧代理可以在同一個文件中工作，代理可以在自己的遊標下進行追蹤編輯。假期數據增加了支持：路透社報道 Adob​​e 的銷售額達到創紀錄的 13 美元。",
+        "event": "11 月 30 日美國東部時間上午 9:52，在 AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides（內建於其 Quick Assistant 中的三款人工智慧原生工作場所應用程式）之後，Amazon.com（納斯達克股票代碼：AMZN）股價在常規交易中上漲 1.31%，至 257.46 美元。員工和人工智慧代理可以在同一個文件中工作，代理可以在自己的遊標下進行追蹤編輯。假期數據提供了支援：根據路透社報道，Adobe 測算黑色星期五線上支出達到創紀錄的 131 億美元，成長 11%。",
         "numbers": [
           "$257.46",
           "$13.1 billion",
@@ -625,7 +712,7 @@
           "11%"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "11 月 30 日美國東部時間上午 9:52，在 AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides（內建於其 Quick Assistant 中的三款人工智慧原生工作場所應用程式）之後，Amazon.com（納斯達克股票代碼：AMZN）股價在常規交易中上漲 1.31%，至 257.46 美元。員工和人工智慧代理可以在同一個文件中工作，代理可以在自己的遊標下進行追蹤編輯。假期數據增加了支持：路透社報道 Adob​​e 的銷售額達到創紀錄的 13 美元。",
+        "stance": "11 月 30 日美國東部時間上午 9:52，在 AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides（內建於其 Quick Assistant 中的三款人工智慧原生工作場所應用程式）之後，Amazon.com（納斯達克股票代碼：AMZN）股價在常規交易中上漲 1.31%，至 257.46 美元。員工和人工智慧代理可以在同一個文件中工作，代理可以在自己的遊標下進行追蹤編輯。假期數據提供了支援：根據路透社報道，Adobe 測算黑色星期五線上支出達到創紀錄的 131 億美元，成長 11%。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -639,24 +726,24 @@
       "ticker": "COHR",
       "group": "光通訊／網通",
       "tag": "利多",
-      "title": "Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here",
-      "summary": "相干公司公佈了創紀錄的收入和大幅利潤，但投資者仍然拋售了該股票。現金流問題令市場感到恐慌，真正的問題是這家人工智慧光學領導者的瘋狂支出是否會帶來回報，還是會繼續懲罰股東。",
+      "title": "Coherent Cascaded 在 6 個月內下降了 40%：這家大型銀行預計將從這裡獲得 96% 的收益",
+      "summary": "",
       "originalTitle": "Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here",
       "originalSummary": "Coherent posted record revenue and a big earnings beat, yet investors still dumped the stock. A cash flow problem spooked the market, and the real question is whether the AI optics leader's spending spree will pay off or keep punishing shareholders.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-cascaded-40-lower-over-174556623.html",
       "ts": "2026-11-30T17:45:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.45082443362082,
+      "movePct": 9.508914607444474,
       "relatedTickers": [
         "COHR"
       ],
       "eventType": "",
       "score": 18.0,
-      "featured": true,
-      "translated": false,
+      "featured": false,
+      "translated": true,
       "investorBrief": {
-        "event": "相干公司公佈了創紀錄的收入和大幅利潤，但投資者仍然拋售了該股票。現金流問題令市場感到恐慌，真正的問題是這家人工智慧光學領導者的瘋狂支出是否會帶來回報，還是會繼續懲罰股東。",
+        "event": "Coherent posted record revenue and a big earnings beat, yet investors still dumped the stock. A cash flow problem spooked the market, and the real question is whether the AI optics leader's spending spree will pay off or keep punishing shareholders.",
         "numbers": [
           "40%",
           "96%"
@@ -676,7 +763,7 @@
       "ticker": "ORCL",
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
-      "title": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
+      "title": "Oracle 6,640 億美元的 AI 積壓訂單現在是市值的兩倍——為什麼我要以 107 美元的價格買入 57% 的跌幅",
       "summary": "",
       "originalTitle": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
       "originalSummary": "Oracle's stock has been punished for its spending, debt, and cash burn, yet the operating numbers keep climbing. One ratio between signed customer demand and the company's market value explains why this writer sees mispricing, and the risk he tracks every quarter.",
@@ -684,14 +771,14 @@
       "ts": "2026-11-30T17:45:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.1270419116960824,
+      "movePct": 3.1970503127042083,
       "relatedTickers": [
         "ORCL"
       ],
       "eventType": "",
       "score": 6.0,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "甲骨文的股票因其支出、債務和現金消耗而受到懲罰，但營運數據仍在攀升。簽約客戶需求與公司市場價值之間的比率解釋了為什麼筆者認為定價錯誤，以及他每季追蹤的風險。",
         "numbers": [
@@ -717,7 +804,7 @@
       "ticker": "RKLB",
       "group": "太空／國防／無人系統",
       "tag": "利空",
-      "title": "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind",
+      "title": "Rocket Lab 今年暴跌 27%：這位分析師將翻倍，其他公司緊隨其後",
       "summary": "",
       "originalTitle": "Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind",
       "originalSummary": "A record backlog and booming revenue should have sent Rocket Lab soaring. Instead a delayed rocket, thinner margins, and a steady stream of analyst target cuts have investors asking whether Wall Street is behind the story or the market is missing it.",
@@ -725,14 +812,14 @@
       "ts": "2026-11-30T17:45:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.429245283018848,
+      "movePct": 7.842556996855343,
       "relatedTickers": [
         "RKLB"
       ],
       "eventType": "",
       "score": 9.0,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "創紀錄的積壓和不斷增長的收入應該會讓 Rocket Lab 的表現飆升。相反，火箭的延遲、利潤率的下降以及分析師目標的不斷下調，讓投資人質疑到底是華爾街在幕後黑手，還是市場忽視了這一點。",
         "numbers": [
@@ -761,7 +848,7 @@
       "ts": "2026-11-30T17:42:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.4431727442108,
+      "movePct": 5.682725578919334,
       "relatedTickers": [
         "APH"
       ],
@@ -770,13 +857,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "一位 43 歲的老兵在角色發生重大轉變之前兌現了期權，而市場幾乎沒有註意到。安費諾的真實故事在於，當收入激增時，其股票卻出現下滑，以及什麼可能會破壞這種成長。",
+        "event": "A 43-year veteran is cashing in options just before a big role change, and the market barely noticed. The real story at Amphenol sits in a stock that has slipped while revenue surges, and in what could break that growth.",
         "numbers": [
           "$35 Million",
           "35 Million"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "一位 43 歲的老兵在角色發生重大轉變之前兌現了期權，而市場幾乎沒有註意到。安費諾的真實故事在於，當收入激增時，其股票卻出現下滑，以及什麼可能會破壞這種成長。",
+        "stance": "一位 43 歲的老兵在角色發生重大轉變之前兌現了期權，而市場幾乎沒有註意到。安费诺的真实故事在于，当收入激增时，其股票却出现下滑，以及什么可能会破坏这种增长。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -790,7 +877,7 @@
       "ticker": "SNDK",
       "group": "記憶體／儲存",
       "tag": "題材",
-      "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+      "title": "Anthropic、Sandisk、Tesla、Bloom Energy、Palo Alto 以及更多解釋當今市場的股票",
       "summary": "",
       "originalTitle": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
       "originalSummary": "Tesla and SpaceX are rising after a report that both companies are closing in on a merger.",
@@ -798,7 +885,7 @@
       "ts": "2026-11-30T17:42:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.545454545454541,
+      "movePct": 4.586457357075924,
       "relatedTickers": [
         "SNDK",
         "BE",
@@ -807,7 +894,7 @@
       "eventType": "",
       "score": 31.5,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -832,7 +919,7 @@
       "ts": "2026-11-30T17:40:06+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.268026895432424,
+      "movePct": 8.008161372594458,
       "relatedTickers": [
         "MU"
       ],
@@ -896,7 +983,7 @@
       "ts": "2026-11-30T17:37:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.3688283477395249,
+      "movePct": 0.3522348433422362,
       "analystDetails": [
         {
           "broker": "JPMorgan",
@@ -942,7 +1029,7 @@
       "ts": "2026-11-30T17:35:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.429245283018848,
+      "movePct": 7.842556996855343,
       "relatedTickers": [
         "RKLB"
       ],
@@ -974,7 +1061,7 @@
       "ts": "2026-11-30T17:31:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.694271185591536,
+      "movePct": 4.664211818341224,
       "relatedTickers": [
         "APP"
       ],
@@ -998,7 +1085,7 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "利多",
-      "title": "Nasdaq Leads as Tech Stocks Fuel Monday Rally",
+      "title": "那斯達克指數領漲，科技股推動週一上漲",
       "summary": "",
       "originalTitle": "Nasdaq Leads as Tech Stocks Fuel Monday Rally",
       "originalSummary": "",
@@ -1011,7 +1098,7 @@
       "eventType": "",
       "score": 6.75,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -1105,7 +1192,7 @@
       "ticker": "KTOS",
       "group": "太空／國防／無人系統",
       "tag": "利空",
-      "title": "KTOS Price Target Cut by JP Morgan to $51",
+      "title": "摩根大通下調 KTOS 目標價為 51 美元",
       "summary": "",
       "originalTitle": "KTOS Price Target Cut by JP Morgan to $51",
       "originalSummary": "",
@@ -1134,7 +1221,7 @@
       "eventType": "",
       "score": 202.5,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "被評級公司：Kratos（KTOS）｜券商：JP Morgan｜動作：下修｜調整原因：來源未提供具體理由",
         "numbers": [],
@@ -1191,7 +1278,7 @@
       "ts": "2026-11-30T17:16:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.032247662044504466,
+      "movePct": -0.0967429861335134,
       "relatedTickers": [
         "IBM",
         "ORCL",
@@ -1202,7 +1289,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "國際商業機器公司（NYSE：IBM）擴大了其在註重隱私的計算、零售業區塊鏈以及人工智慧主導的供應鏈規劃方面的作用，吸引了廣泛的行業興趣。該技術集團正在成為醫療保健、金融服務和零售客戶的隱私、區塊鏈和人工智慧部署的關鍵合作夥伴。 IBM 與 Microsoft 和 Oracle 一起被認為是在這些專案中製定安全資料使用和法規遵循標準的核心合作者。推...",
+        "event": "国际商业机器公司（纽约证券交易所股票代码：IBM）扩大了其在注重隐私的计算、零售业区块链以及人工智能主导的供应链规划方面的作用，吸引了广泛的行业兴趣。該技術集團正在成為醫療保健、金融服務和零售客戶的隱私、區塊鏈和人工智慧部署的關鍵合作夥伴。 IBM 與 Microsoft 和 Oracle 一起被認為是在這些專案中製定安全資料使用和法規遵循標準的核心合作者。推...",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "stance": "國際商業機器公司（NYSE：IBM）擴大了其在註重隱私的計算、零售業區塊鏈以及人工智慧主導的供應鏈規劃方面的作用，吸引了廣泛的行業興趣。該技術集團正在成為醫療保健、金融服務和零售客戶的隱私、區塊鏈和人工智慧部署的關鍵合作夥伴。 IBM 與 Microsoft 和 Oracle 一起被認為是在這些專案中製定安全資料使用和法規遵循標準的核心合作者。推...",
@@ -1228,7 +1315,7 @@
       "ts": "2026-11-30T17:14:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2946639382968694,
+      "movePct": 1.2730206201794436,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1262,7 +1349,7 @@
       "ts": "2026-11-30T17:12:37+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.4681133013086054,
+      "movePct": 2.865661752526094,
       "relatedTickers": [
         "MCHP"
       ],
@@ -1297,7 +1384,7 @@
       "ts": "2026-11-30T17:11:23+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.909760589318604,
+      "movePct": 7.997237569060767,
       "relatedTickers": [
         "CRWD"
       ],
@@ -1306,12 +1393,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "CrowdStrike Holdings 實現了強勁的多年回報，在宣布擬對 Zscaler 進行全股票收購後，現在成為人們關注的焦點。隨著人們對網路安全和 AI 安全的期望越來越高，您面臨的問題是 CrowdStrike 的銷售是否足以支撐當前股價。在過去 5 年裡，該股上漲了約 346.2%，這給基礎收入基礎帶來了真正的壓力，以證明這一舉措所暗示的估值是合理的。計劃中的...",
+        "event": "CrowdStrike Holdings 實現了強勁的多年回報，在宣布擬對 Zscaler 進行全股票收購後，現在成為人們關注的焦點。隨著人們對網路安全和人工智慧安全的期望越來越高，您面臨的問題是 CrowdStrike 的銷售是否足以支撐當前股價。在過去 5 年裡，該股上漲了約 346.2%，這給基礎收入基礎帶來了真正的壓力，以證明這一舉措所暗示的估值是合理的。計劃中的...",
         "numbers": [
           "346.2%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "CrowdStrike Holdings 實現了強勁的多年回報，在宣布擬對 Zscaler 進行全股票收購後，現在成為人們關注的焦點。隨著人們對網路安全和 AI 安全的期望越來越高，您面臨的問題是 CrowdStrike 的銷售是否足以支撐當前股價。在過去 5 年裡，該股上漲了約 346.2%，這給基礎收入基礎帶來了真正的壓力，以證明這一舉措所暗示的估值是合理的。計劃中的...",
+        "stance": "CrowdStrike Holdings 實現了強勁的多年回報，在宣布擬對 Zscaler 進行全股票收購後，現在成為人們關注的焦點。隨著人們對網路安全和人工智慧安全的期望越來越高，您面臨的問題是 CrowdStrike 的銷售是否足以支撐當前股價。在過去 5 年裡，該股上漲了約 346.2%，這給基礎收入基礎帶來了真正的壓力，以證明這一舉措所暗示的估值是合理的。計劃中的...",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1472,7 +1559,7 @@
       "ts": "2026-11-30T17:04:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.2706929853488544,
+      "movePct": 2.197672775239079,
       "relatedTickers": [
         "AMD"
       ],
@@ -1506,7 +1593,7 @@
       "ts": "2026-11-30T17:04:47+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.2706929853488544,
+      "movePct": 2.197672775239079,
       "relatedTickers": [
         "AMD"
       ],
@@ -1577,7 +1664,7 @@
       "ts": "2026-11-30T17:03:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.310104529616731,
+      "movePct": 3.11864111498259,
       "relatedTickers": [
         "INTC"
       ],
@@ -1668,34 +1755,39 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
-      "title": "Nvidia announces 'AI factory' in Israel, will deploy more than 200,000 AI chips by 2030",
+      "title": "英偉達宣佈在以色列設立“AI工廠”，到2030年將部署超過20萬顆AI晶片",
       "summary": "",
       "originalTitle": "Nvidia announces 'AI factory' in Israel, will deploy more than 200,000 AI chips by 2030",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNR04yVWdUMzNiQnBweDUtX19ha0NNTDc5QjhHajc1NE9wQ1h2T0RoT0JDR1JLMmloMTVyVEt3amwtT05jMnd2aGdDN3pESVBCbWthS1U3RWlYS1Z1Q2lFQTNYM2N4YmVXUktfRg?oc=5",
+      "originalSummary": "(Bloomberg) -- Israel will install more than 200,000 advanced Nvidia Corp. graphics processing units by 2030 in a major expansion of the country's artificial intelligence data centers. Norway's Wealth Fund Again Votes No to Musk's Tesla Pay Package Nvidia Blackwell Tech Used at China Site Tied to Alice Huang Amazon Angles to Take On Nvidia With Its Own AI Chip Business Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/israel-install-200-000-nvidia-170000871.html",
       "ts": "2026-11-30T17:00:06+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "NVDA"
+        "AMZN",
+        "NVDA",
+        "TSLA"
       ],
-      "eventType": "",
-      "score": 15.75,
+      "eventType": "跨公司事件",
+      "score": 32.25,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "event": "（彭博）—到 2030 年，以色列將在該國人工智慧資料中心的大規模擴建中安裝超過 20 萬個先進的 Nvidia 公司圖形處理單元。挪威財富基金再次投票否決了馬斯克的特斯拉薪酬計劃 英偉達 Blackwell 技術在中國網站上使用，與愛麗絲·黃 (Alice Huang) 相關 亞馬遜希望憑藉自己的人工智能芯片業務與英偉達較量 隨著人工智能反彈的升溫，股票獲得技術提振：市場結束，燃油價格暴跌，為司機和央行帶來救濟",
         "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "（彭博）—到 2030 年，以色列將在該國人工智慧資料中心的大規模擴建中安裝超過 20 萬個先進的 Nvidia 公司圖形處理單元。挪威財富基金再次投票否決了馬斯克的特斯拉薪酬計劃 英偉達 Blackwell 技術在中國網站上使用，與愛麗絲·黃 (Alice Huang) 相關 亞馬遜希望憑藉自己的人工智能芯片業務與英偉達較量 隨著人工智能反彈的升溫，股票獲得技術提振：市場結束，燃油價格暴跌，為司機和央行帶來救濟",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
       },
       "top10": false,
-      "top10Rank": null
+      "top10Rank": null,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "FORM",
@@ -1734,7 +1826,7 @@
       "ticker": "HPE",
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
-      "title": "HPE’s Server Refresh Gives Its Stock a Boost as AI Worries Move to the Back Burner",
+      "title": "隨著人工智慧的擔憂逐漸淡出，HPE 的伺服器更新提振了其股價",
       "summary": "",
       "originalTitle": "HPE’s Server Refresh Gives Its Stock a Boost as AI Worries Move to the Back Burner",
       "originalSummary": "Powered by Intel’s Xeon 6 chips, they’re designed for always-on applications like digital payments and fraud detection.",
@@ -1742,14 +1834,14 @@
       "ts": "2026-11-30T16:59:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.285313376987855,
+      "movePct": 5.34377923292797,
       "relatedTickers": [
         "HPE"
       ],
       "eventType": "",
       "score": 10.5,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -1774,7 +1866,7 @@
       "ts": "2026-11-30T16:54:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.670227300956387,
+      "movePct": 4.732331387405275,
       "relatedTickers": [
         "AMAT"
       ],
@@ -1783,13 +1875,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "創紀錄的盈利和飆升的內存業務未能阻止應用材料公司 11 月的下滑。現在，這家晶片設備巨頭正在捲土重來，但一系列看漲條件和一些頑固風險阻礙了它與昔日高點的較量。",
+        "event": "創紀錄的盈利和飆升的內存業務未能阻止應用材料公司 11 月的下滑。現在，這家晶片設備巨頭正在捲土重來，但一系列看漲條件和一些頑固的風險阻礙了它與歷史高點之間的距離。",
         "numbers": [
           "$400",
           "32%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "創紀錄的盈利和飆升的內存業務未能阻止應用材料公司 11 月的下滑。現在，這家晶片設備巨頭正在捲土重來，但一系列看漲條件和一些頑固風險阻礙了它與昔日高點的較量。",
+        "stance": "創紀錄的盈利和飆升的內存業務未能阻止應用材料公司 11 月的下滑。現在，這家晶片設備巨頭正在捲土重來，但一系列看漲條件和一些頑固的風險阻礙了它與歷史高點之間的距離。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -1853,7 +1945,7 @@
       "ts": "2026-11-30T16:50:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.20125,
+      "movePct": 3.3700000000000063,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1865,7 +1957,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley outline the latest developments on a potential merger between Elon Musk's SpaceX ( SPCX ) and Tesla ( TSLA ).",
+        "event": "《8:30》節目主持人 Julie Hyman、Pras Subramanian 和 Jake Conley 概述了 Elon Musk 旗下 SpaceX (SPCX) 和特斯拉 (TSLA) 潛在合併的最新進展。",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "stance": "《8:30》節目主持人 Julie Hyman、Pras Subramanian 和 Jake Conley 概述了 Elon Musk 旗下 SpaceX (SPCX) 和特斯拉 (TSLA) 潛在合併的最新進展。",
@@ -1890,7 +1982,7 @@
       "ts": "2026-11-30T16:47:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.27797504311656285,
+      "movePct": -0.37638226640965833,
       "relatedTickers": [
         "MSFT"
       ],
@@ -1954,13 +2046,14 @@
       "title": "午間熱門故事：Nvidia 擴大國家安全、出口管制合規計畫；據報道亞馬遜將向外部客戶出售人工智慧晶片",
       "summary": "",
       "originalTitle": "Top Midday Stories: Nvidia Expands National Security, Export Control Compliance Programs; Amazon Reportedly to Sell AI Chips to Outside Customers",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-nvidia-expands-164406441.html",
+      "originalSummary": "Monday, NVIDIA Corp. (NVDA) is expanding its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed, and accessed worldwide.",
+      "url": "https://www.rttnews.com/3719144/nvidia-expands-national-security-and-export-control-compliance-programs.aspx",
       "ts": "2026-11-30T16:44:06+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2946639382968694,
-      "hasArticleBody": false,
+      "movePct": 1.2730206201794436,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
         "AMZN",
         "NVDA"
@@ -1970,13 +2063,16 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "event": "週一，NVIDIA 公司 (NVDA) 正在擴大其國家安全和出口管制合規計劃，以加強對其技術在全球範圍內銷售、部署和存取方式的監管。",
         "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "週一，NVIDIA 公司 (NVDA) 正在擴大其國家安全和出口管制合規計劃，以加強對其技術在全球範圍內銷售、部署和存取方式的監管。",
+        "watch": [
+          "合作金額、出貨時程與實際營收貢獻",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -1993,7 +2089,7 @@
       "ts": "2026-11-30T16:44:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.20125,
+      "movePct": 3.3700000000000063,
       "relatedTickers": [
         "TSLA",
         "SPCX"
@@ -2003,7 +2099,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "周一，特斯拉公司 (NASDAQ:TSLA) 股价上涨 4%，至 417 美元，而 SpaceX 公司 (NASDAQ:SPCX) 则上涨 3%，因有关埃隆·马斯克 (Elon Musk) 的两家公司即将合并的报道提振了这两家公司的股价。 《華爾街日報》報道稱，電動車製造商特斯拉和火箭...",
+        "event": "週一，特斯拉公司 (NASDAQ:TSLA) 股價上漲 4%，至 417 美元，而 SpaceX 公司 (NASDAQ:SPCX) 則上漲 3%，因有關 Elon Musk 的兩家公司即將合併的報道提振了這兩家公司的股價。 《華爾街日報》報道稱，電動車製造商特斯拉和火箭...",
         "numbers": [
           "$417",
           "4%",
@@ -2077,7 +2173,7 @@
       "ts": "2026-11-30T16:41:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.429245283018848,
+      "movePct": 7.842556996855343,
       "relatedTickers": [
         "RKLB",
         "SPCX"
@@ -2141,7 +2237,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 3
     },
     {
       "ticker": "NVDA",
@@ -2219,7 +2315,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "CRWV",
@@ -2233,7 +2329,7 @@
       "ts": "2026-11-30T16:36:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.674971687429212,
+      "movePct": 8.810872027180071,
       "relatedTickers": [
         "CRWV"
       ],
@@ -2242,7 +2338,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "消息人士透露，CoreWeave 已透過摩根士丹利牽頭的安排集團推出了 43 億美元的定期貸款 B，為 GPU 的採購和安裝提供資金。 Commitments to the deal are due by 5 p.m.六年期 TLB 的价格为 S+325，下限为 0%，OID 为 98.5-99。計算出來的到期收益率為7.91%-8.03%。",
+        "event": "消息人士透露，CoreWeave 已透過摩根士丹利牽頭的安排集團推出了 43 億美元的定期貸款 B，為 GPU 的採購和安裝提供資金。交易承諾截止時間為下午 5 點。六年期 TLB 的價格為 S+325，下限為 0%，OID 為 98.5-99。計算出來的到期收益率為7.91%-8.03%。",
         "numbers": [
           "$4.3B",
           "$4.3 billion",
@@ -2250,7 +2346,7 @@
           "7.91%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "消息人士透露，CoreWeave 已透過摩根士丹利牽頭的安排集團推出了 43 億美元的定期貸款 B，為 GPU 的採購和安裝提供資金。 Commitments to the deal are due by 5 p.m.",
+        "stance": "消息人士透露，CoreWeave 已透過摩根士丹利牽頭的安排集團推出了 43 億美元的定期貸款 B，為 GPU 的採購和安裝提供資金。交易承諾截止時間為下午 5 點。美國東部時間 12 月 3 日星期四。六年期 TLB 的價格為 S+325，下限為 0%，OID 為 98.5-99。計算出來的到期收益率為7.91%-8.03%。該貸款將在兩年內不可贖回，第三年為 103，此後為 101 硬贖回保護。攤銷",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -2272,7 +2368,7 @@
       "ts": "2026-11-30T16:36:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.542769857433806,
+      "movePct": 6.357288332848432,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -2313,7 +2409,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "SpaceX 在衛星連接、太空探索和人工智慧 (AI) 基礎設施方面的加速發展勢頭可能會使其股價在 2027 年飆升。",
+        "event": "SpaceX's accelerating momentum across satellite connectivity, space exploration, and artificial intelligence (AI) infrastructure could send its stock soaring in 2027.",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "stance": "SpaceX 在衛星連接、太空探索和人工智慧 (AI) 基礎設施方面的加速發展勢頭可能會使其股價在 2027 年飆升。",
@@ -2339,7 +2435,7 @@
       "ts": "2026-11-30T16:33:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2946639382968694,
+      "movePct": 1.2730206201794436,
       "relatedTickers": [
         "AMZN",
         "SPCX"
@@ -2349,7 +2445,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "近二十年來，私人航太公司一直掌控美國國家太空能力。尼爾·德格拉斯·泰森表示，未來幾年，SpaceX 的 Starlink 和亞馬遜的 Project Kuiper 計劃向近地軌道發射數萬顆網路衛星，這可能會增加衛星相撞的風險，甚至可能導致 100% 的衛星被摧毀。 《The Hustle》的諾埃爾·梅迪納 (Noelle Medina) 調查了為什麼像傑夫·貝索斯 (Jeff Bezos) 和埃隆·馬斯克 (Elon Musk) 這樣的億萬富翁沒有放慢發展速度",
+        "event": "近二十年來，私人航太公司一直掌控美國國家太空能力。尼尔·德格拉斯·泰森表示，未来几年，SpaceX 的 Starlink 和亚马逊的 Project Kuiper 计划向近地轨道发射数万颗互联网卫星，这可能会增加卫星相撞的风险，甚至可能导致 100% 的卫星被摧毁。 《The Hustle》的诺埃尔·梅迪纳 (Noelle Medina) 调查了为什么像杰夫·贝索斯 (Jeff Bezos) 和埃隆·马斯克 (Elon Musk) 这样的亿万富翁没有放慢发展速度",
         "numbers": [
           "100%"
         ],
@@ -2389,7 +2485,7 @@
           "$179"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "蘋果仍在努力使其人工智慧版本的 Siri 成為世界各地 iPhone 用戶的首選聊天機器人。其中一部分意味着在其答案中提供更好、更准确的新闻。无论如何，这家总部位于库比蒂诺的科技巨头采取的最新举措似乎打算朝这个方向发展。蘋果週一宣布，它已與一長串新聞出版商建立了所謂的“商業合作夥伴關係”，目的是讓 Siri 在回答用戶查詢時能夠獲取準確、最新的新聞資訊。據蘋果透露，這是一種讓 Siri 更有用的方式，同時也是「延續蘋果對新聞業的長期支持」。另請參閱：網絡星期一 Apple Watch 優惠即將結束：購買最後一刻優惠 179 美元起換句話說，雖然條款沒有公開披露，但看起來蘋果正在向這些出版商支付權利。",
+        "stance": "蘋果仍在努力使其人工智慧版本的 Siri 成為世界各地 iPhone 用戶的首選聊天機器人。其中一部分意味著在其答案中提供更好、更準確的新聞。無論如何，這家總部位於庫比蒂諾的科技巨頭採取的最新舉措似乎打算朝這個方向發展。蘋果週一宣布，它已與一長串新聞出版商建立了所謂的“商業合作夥伴關係”，目的是讓 Siri 在回答用戶查詢時能夠獲取準確、最新的新聞資訊。據蘋果透露，這是一種讓 Siri 更有用的方式，同時也是「延續蘋果對新聞業的長期支持」。另請參閱：網絡星期一 Apple Watch 優惠即將結束：購買最後一刻優惠 179 美元起換句話說，雖然條款沒有公開披露，但看起來蘋果正在向這些出版商支付權利。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -2477,7 +2573,7 @@
       "ts": "2026-11-30T16:24:32+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.6180313808586857,
+      "movePct": -0.7618182735482648,
       "relatedTickers": [
         "CRM"
       ],
@@ -2486,13 +2582,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "投資管理公司 Hotchkis & Wiley 發布了 2026 年第三季「大盤基本面價值策略」投資者信函。這封信可以在這裡下載。該投資組合在 2026 年第三季的回報率為 3.64%（淨值），跑贏羅素 1000 價值指數 2.61% 的漲幅。優異的表現是由能源超配和企業的強勁選股所推動的[...]",
+        "event": "投資管理公司 Hotchkis & Wiley 發布了 2026 年第三季「大盤基本面價值策略」投資者信函。這封信可以在這裡下載。该投资组合在 2026 年第三季度的回报率为 3.64%（净值），跑赢罗素 1000 价值指数 2.61% 的涨幅。优异的表现是由能源超配和企业的强劲选股推动的[...]",
         "numbers": [
           "3.64%",
           "2.61%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "投資管理公司 Hotchkis & Wiley 發布了 2026 年第三季「大盤基本面價值策略」投資者信函。這封信可以在這裡下載。該投資組合在 2026 年第三季的回報率為 3.64%（淨值），跑贏羅素 1000 價值指數 2.61% 的漲幅。優異的表現是由能源超配和企業的強勁選股所推動的[...]",
+        "stance": "投資管理公司 Hotchkis & Wiley 發布了 2026 年第三季「大盤基本面價值策略」投資者信函。這封信可以在這裡下載。该投资组合在 2026 年第三季度的回报率为 3.64%（净值），跑赢罗素 1000 价值指数 2.61% 的涨幅。优异的表现是由能源超配和企业的强劲选股推动的[...]",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -2546,7 +2642,7 @@
       "ts": "2026-11-30T16:20:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.4681133013086054,
+      "movePct": 2.865661752526094,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -2560,7 +2656,7 @@
         "event": "Microchip Technology (MCHP) 宣布計劃剝離其資料中心部門後，其股價週一上漲。這家微處理器公司週日表示，其資料中心解決方案業務預計將於 2027 年 4 月開始作為獨立​​實體運營，屆時將更名為 PMC Solutions。 Microchip 表示將繼續為新公司提供“持續支援”，並預計在未來 12 至 18 個月內進行首次公開發行 (IPO)，具體時間取決於公司的情況。",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Microchip Technology (MCHP) 宣布計劃剝離其資料中心部門後，其股價週一上漲。這家微處理器公司週日表示，其資料中心解決方案業務預計將於 2027 年 4 月開始作為獨立​​實體運營，屆時將更名為 PMC Solutions。 Microchip表示將繼續為新公司提供“持續支持”，並預計根據市場狀況在未來12至18個月內進行首次公開發行(IPO)。",
+        "stance": "Microchip Technology (MCHP) 宣布計劃剝離其資料中心部門後，其股價週一上漲。這家微處理器公司週日表示，其資料中心解決方案業務預計將於 2027 年 4 月開始作為獨立​​實體運營，屆時將更名為 PMC Solutions。 Microchip表示將繼續為新公司提供“持續支援”，並預計根據市場狀況在未來12至18個月內進行首次公開發行(IPO)。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -2575,7 +2671,7 @@
       "ticker": "COHR",
       "group": "光通訊／網通",
       "tag": "題材",
-      "title": "Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock",
+      "title": "獲利預期飆升預示相干公司 (COHR) 股票上漲",
       "summary": "",
       "originalTitle": "Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock",
       "originalSummary": "Coherent (COHR) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions.",
@@ -2583,14 +2679,14 @@
       "ts": "2026-11-30T16:20:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.45082443362082,
+      "movePct": 9.508914607444474,
       "relatedTickers": [
         "COHR"
       ],
       "eventType": "",
       "score": 18.0,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -2699,13 +2795,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "博通 (Broadcom) (納斯達克股票代碼：AVGO) 取代 NVIDIA (納斯達克股票代碼：NVDA)，被摩根士丹利 (Morgan Stanley) 評為該公司的首選半導體公司後，今天上午在晶片交易中處於領先地位。截至上午晚些時候，Broadcom 股價上漲了 4%，而 NVIDIA 則下跌了約 1%。由於晶片和人工智慧股票的上漲抵消了 NVIDIA 的疲軟，標準普爾 500 指數和納斯達克指數上漲，而道瓊指數 [...]",
+        "event": "博通 (Broadcom) (納斯達克股票代碼：AVGO) 取代 NVIDIA (納斯達克股票代碼：NVDA)，被摩根士丹利 (Morgan Stanley) 評為該公司的首選半導體公司後，今天上午在晶片交易中處於領先地位。截至上午晚些時候，Broadcom 股價上漲 4%，而 NVIDIA 則下跌約 1%。由於晶片和人工智慧股票的上漲抵消了 NVIDIA 的疲軟，標準普爾 500 指數和納斯達克指數上漲，而道瓊指數 [...]",
         "numbers": [
           "4%",
           "1%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "博通 (Broadcom) (納斯達克股票代碼：AVGO) 取代 NVIDIA (納斯達克股票代碼：NVDA)，被摩根士丹利 (Morgan Stanley) 評為該公司的首選半導體公司後，今天上午在晶片交易中處於領先地位。截至上午晚些時候，Broadcom 股價上漲了 4%，而 NVIDIA 則下跌了約 1%。由於晶片和人工智慧股票的上漲抵消了 NVIDIA 的疲軟，標準普爾 500 指數和納斯達克指數上漲，而道瓊指數 [...]",
+        "stance": "博通 (Broadcom) (納斯達克股票代碼：AVGO) 取代 NVIDIA (納斯達克股票代碼：NVDA)，被摩根士丹利 (Morgan Stanley) 評為該公司的首選半導體公司後，今天上午在晶片交易中處於領先地位。截至上午晚些時候，Broadcom 股價上漲 4%，而 NVIDIA 則下跌約 1%。由於晶片和人工智慧股票的上漲抵消了 NVIDIA 的疲軟，標準普爾 500 指數和納斯達克指數上漲，而道瓊指數 [...]",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -2727,7 +2823,7 @@
       "ts": "2026-11-30T16:15:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.674971687429212,
+      "movePct": 8.810872027180071,
       "relatedTickers": [
         "CRWV",
         "NVDA"
@@ -2791,7 +2887,7 @@
       "ticker": "ASTS",
       "group": "太空／國防／無人系統",
       "tag": "利多",
-      "title": "AST SpaceMobile upgraded by Barclays with a new price target",
+      "title": "巴克萊銀行升級 AST SpaceMobile 並設定新目標價",
       "summary": "",
       "originalTitle": "AST SpaceMobile upgraded by Barclays with a new price target",
       "originalSummary": "",
@@ -2807,7 +2903,7 @@
       "analystPriority": true,
       "score": 210.75,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "analystDetails": [
         {
           "broker": "Barclays",
@@ -2832,91 +2928,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
-    },
-    {
-      "ticker": "MRVL",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "Marvell Technology 和 2 檔值得持有的人工智慧股票",
-      "summary": "",
-      "originalTitle": "Marvell Technology And 2 AI Stocks To Own",
-      "originalSummary": "The Federal Reserve now faces an AI driven bubble that traditional rate moves struggle to control, which keeps attention firmly on companies powering this shift rather than the broader market. That creates a clear focal point for investors looking at businesses tied directly to chips, cloud infrastructure and large language models. This article walks through three stocks from our undervalued AI revolution shortlist that could merit a closer look. The three stocks covered next are just a small...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-2-ai-stocks-160937423.html",
-      "ts": "2026-11-30T16:09:37+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.255016365447584,
-      "relatedTickers": [
-        "MRVL"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "聯準會現在面臨著人工智慧驅動的泡沫，而傳統的利率舉措難以控制，這使得人們的注意力集中在推動這一轉變的公司而不是更廣泛的市場上。這為專注於與晶片、雲端基礎設施和大型語言模型直接相關業務的投資者創造了一個明確的焦點。本文將介紹我們被低估的人工智慧革命候選名單中的三隻股票，這些股票值得仔細研究。接下來涵蓋的三隻股票只是一小部分...",
-        "numbers": [],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "聯準會現在面臨著人工智慧驅動的泡沫，而傳統的利率舉措難以控制，這使得人們的注意力集中在推動這一轉變的公司而不是更廣泛的市場上。這為專注於與晶片、雲端基礎設施和大型語言模型直接相關業務的投資者創造了一個明確的焦點。本文將介紹我們被低估的人工智慧革命候選名單中的三隻股票，這些股票值得仔細研究。接下來涵蓋的三隻股票只是一小部分...",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "Morgan Stanley 調整 NVDA 目標價至 $505",
-      "summary": "Investing.com -- In a note to clients on Monday, Morgan Stanley analyst Joseph Moore named Broadcom as the bank's new Top Pick in semiconductors, replacing Nvidia. It has assigned the stock a $505 price target.",
-      "originalTitle": "Morgan Stanley adjusts its investment strategy for the semiconductor sector, replacing NVIDIA (NVDA.US) with Broadcom (AVGO.US) as its top pick. The $505 price target implies an upside potential of over 61%.",
-      "originalSummary": "Investing.com -- In a note to clients on Monday, Morgan Stanley analyst Joseph Moore named Broadcom as the bank's new Top Pick in semiconductors, replacing Nvidia. It has assigned the stock a $505 price target.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-just-picked-ai-115826629.html",
-      "ts": "2026-11-30T16:09:37+00:00",
-      "sourceType": "major_broker_global",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Morgan Stanley",
-          "analyst": "",
-          "rating": "",
-          "action": "",
-          "newTarget": "$505",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "NVDA",
-          "targetCompany": "NVIDIA"
-        }
-      ],
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "NVDA",
-        "AVGO"
-      ],
-      "eventType": "",
-      "score": 207.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：NVIDIA（NVDA）｜券商：Morgan Stanley｜目標價：$505｜調整原因：來源未提供具體理由",
-        "numbers": [
-          "$505"
-        ],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 6,
-      "detailSource": "article_or_same_event"
+      "top10Rank": 6
     }
   ],
   "historyItems": [
@@ -3045,7 +3057,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Sandisk、Coherent、Tesla、SpaceX、Bloom Energy 以及更多解釋當今市場的股票",
-      "summary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 792 %* — a market-crushing outperformance compared to 202 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 30, 2026 .",
+      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
       "originalTitle": "Sandisk, Coherent, Tesla, SpaceX, Bloom Energy, and More Stocks That Explain Today’s Market",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 792 %* — a market-crushing outperformance compared to 202 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 30, 2026 .",
       "url": "https://www.fool.com/investing/breakfast-news/2026/11/25/breakfast-news/",
@@ -3064,13 +3076,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 792 %* — a market-crushing outperformance compared to 202 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 30, 2026 .",
+        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
         "numbers": [
           "792 %",
           "202 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 792 %* — a market-crushing outperformance compared to 202 % for the S&P 500.",
+        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -3200,7 +3212,7 @@
       "group": "CSP",
       "tag": "利多",
       "title": "亞馬遜推出人工智慧文字處理器和電子表格應用程式以挑戰微軟",
-      "summary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1502862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us news\",\"additionalSectionContentFormattedFull\":\"enterprise|us news\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T08:01:01+0000\",\"datePublished\":\"2026-11-30T08:01:01+0000\",\"description\":\"Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained groun",
+      "summary": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"附加元資料\":{\"isMainOverride\":\"{\\\"oldValue\\\":15\"oldValue\\\":15 02862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us新聞\",\"additionalSectionContentFormattedFull\":\"企業|美國新聞\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\" :\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T08:01:01+0000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T08:00\" Word、Excel 和 PowerPoint 的替代品",
       "originalTitle": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1502862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us news\",\"additionalSectionContentFormattedFull\":\"enterprise|us news\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T08:01:01+0000\",\"datePublished\":\"2026-11-30T08:01:01+0000\",\"description\":\"Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.\",\"expires\":null,\"headline\":\"Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft\",\"id\":108557684,\"liveURL\":\"\\u002F2026\\u002F11\\u002F30\\u002Faws-quick-docs-sheets-slides-microsoft.html\",\"native\":false,\"pageName\":\"108557684|2026\\u002F11\\u002F30\\u002Faws-quick-docs-sheets-slides-microsoft\",\"premium\":false,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"enterprise|breaking news t|technology|business|hp inc|satya nadella|satya nadella|microsoft corp|amazoncom inc|helmerich and p|environment|invesco qqq tru|technology sele|alphabet class \",\"relatedTagsFilteredFormattedFull\":\"enterprise|breaking news technology|technology|business|hp inc|satya nadella|satya nadella|microsoft corp|amazoncom inc|helmerich and payne inc|environment|invesco qqq trust|technology select sector spdr fund|alphabet class a\",\"sectionHierarchyFormatted\":\"us top news and|technology\",\"sectionHierarchyFormattedFull\":\"us top news and analysis|technology\",\"seoTitle\":\"Amazon unveils AWS Quick word processor, spreadsheet and slide apps\",\"shortDateFirstPublished\":\"11\\u002F30\\u002F2026\",\"shortDateLastPublished\":\"11\\u002F30\\u002F2026\",\"shortDatePublished\":\"11\\u002F30\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4AyCMX3\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4ttd8jD\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4llmAmZ\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4zPLYF6\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4tpmZqy\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F49oBKkc\"}],\"slug\":\"Amazon docs Novet 261130 SF\",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"Amazon docs Novet 261130 SF\",\"tagNameFormatted\":\"amazon docs nov\",\"tagNameFormattedFull\":\"amazon docs novet 261130 sf\",\"template\":\"Regular Article\",\"timeToReadInMinutes\":3,\"title\":\"Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft\",\"shortestHeadline\":null,\"type\":\"cnbcnewsstory\",\"url\":\"https:\\u002F\\u002Fwww.cnbc.com\\u002F2026\\u002F11\\u002F30\\u002Faws-quick-docs-sheets-slides-microsoft.html\",\"canonicalUrlOverride\":null,\"vcpsId\":null,\"a",
       "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
@@ -3220,10 +3232,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1502862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us news\",\"additionalSectionContentFormattedFull\":\"enterprise|us news\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T08:01:01+0000\",\"datePublished\":\"2026-11-30T08:01:01+0000\",\"description\":\"Amazon announces alternatives to Microsoft's Word, Excel and PowerPoi",
+        "event": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"附加元資料\":{\"isMainOverride\":\"{\\\"oldValue\\\":15\"oldValue\\\":15 02862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us新聞\",\"additionalSectionContentFormattedFull\":\"企業|美國新聞\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\" :\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T08:01:01+0000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T000\",\"datePublished\":\"2026-11-30T08:00\" Word、Excel 和",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1502862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us news\",\"additionalSectionContentFormattedFull\":\"enterprise|us news\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-30T08:01:01+0000\",\"dateLastPubli",
+        "stance": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"附加元資料\":{\"isMainOverride\":\"{\\\"oldValue\\\":15\"oldValue\\\":15 02862,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"enterprise|us新聞\",\"additionalSectionContentFormattedFull\":\"企業|美國新聞\",\"authorFormatted\":\"jordan novet\",\"authorFormattedFull\":\"jordan novet\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\" :\"2026-11-30T08:01:01+0000\",\"dateLastPublished\":\"2026-11-30T0",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -3294,7 +3306,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "SpaceX 和特斯拉即將合併鞏固馬斯克的帝國",
-      "summary": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
+      "summary": "據《華爾街日報》週日發表的一篇報道援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
       "originalTitle": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
       "originalSummary": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-could-reach-stock-111910910.html",
@@ -3312,10 +3324,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
+        "event": "據《華爾街日報》週日發表的一篇報道援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
+        "stance": "據《華爾街日報》週日發表的一篇報道援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -4324,7 +4336,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "Hilltop 約 2,000 名 AEP 客戶斷電",
-      "summary": "There are about 2,000 AEP customers without power in the Hilltop, as of 8:35 p.m. Friday. At 5:04 p.m., there were 4,210 customer outages that had started. The outage status is now \"assessing\" and the estimated restoration of power is 12 a.m.",
+      "summary": "截至晚上 8 點 35 分，Hilltop 約有 2,000 名 AEP 客戶斷電。星期五。截至下午 5 點 04 分，已有 4,210 名客戶開始停電。停電狀態目前正在“評估”，預計恢復供電時間為凌晨 12 點。",
       "originalTitle": "About 2,000 AEP customers without power in the Hilltop",
       "originalSummary": "There are about 2,000 AEP customers without power in the Hilltop, as of 8:35 p.m. Friday. At 5:04 p.m., there were 4,210 customer outages that had started. The outage status is now \"assessing\" and the estimated restoration of power is 12 a.m. Saturday.",
       "url": "https://abc6onyourside.com/news/local/about-4000-aep-customers-without-power-in-the-hilltop-restoration-outage-status-assessing-condition-november-27",
@@ -4341,10 +4353,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "There are about 2,000 AEP customers without power in the Hilltop, as of 8:35 p.m. Friday. At 5:04 p.m., there were 4,210 customer outages that had started. The outage status is now \"assessing\" and the estimated restoration of power is 12 a.m.",
+        "event": "截至晚上 8 點 35 分，Hilltop 約有 2,000 名 AEP 客戶斷電。星期五。截至下午 5 點 04 分，已有 4,210 名客戶開始停電。停電狀態目前正在“評估”，預計恢復供電時間為凌晨 12 點。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "There are about 2,000 AEP customers without power in the Hilltop, as of 8:35 p.m. Friday.",
+        "stance": "截至晚上 8 點 35 分，Hilltop 約有 2,000 名 AEP 客戶斷電。星期五。截至下午 5 點 04 分，已有 4,210 名客戶開始停電。停電狀態目前正在“評估”，預計恢復供電時間為凌晨 12 點。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -4560,7 +4572,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "Aehr 測試系統股價預測。你應該購買 AEHR 嗎？",
-      "summary": "Aehr Test Systems ( AEHR ) shares leapt almost 22% today. The stock finished the regular session at $48.51, up $8.67 on the day. The semiconductor test equipment provider's rebound coincided with a broad rally in chip-related names. Peers AMAT, KLAC, ALAB, CRDO and MRVL gained",
+      "summary": "Aehr Test Systems (AEHR) 股價今日上漲近 22%。該股常規交易日收盤價為 48.51 美元，當天上漲 8.67 美元。這家半導體測試設備提供商的反彈恰逢晶片相關股票的廣泛上漲。同行 AMAT、KLAC、ALAB、CRDO 和 MRVL 獲得成長",
       "originalTitle": "Aehr Test Systems Stock Price Forecast. Should You Buy AEHR?",
       "originalSummary": "Aehr Test Systems ( AEHR ) shares leapt almost 22% today. The stock finished the regular session at $48.51, up $8.67 on the day. The semiconductor test equipment provider's rebound coincided with a broad rally in chip-related names. Peers AMAT, KLAC, ALAB, CRDO and MRVL gained",
       "url": "https://seekingalpha.com/news/4675859-aehr-test-systems-soars-22-amid-chip-stock-rally",
@@ -4577,14 +4589,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Aehr Test Systems ( AEHR ) shares leapt almost 22% today. The stock finished the regular session at $48.51, up $8.67 on the day. The semiconductor test equipment provider's rebound coincided with a broad rally in chip-related names. Peers AMAT, KLAC, ALAB, CRDO and MRVL gained",
+        "event": "Aehr Test Systems (AEHR) 股價今日上漲近 22%。該股常規交易日收盤價為 48.51 美元，當天上漲 8.67 美元。這家半導體測試設備提供商的反彈恰逢晶片相關股票的廣泛上漲。同行 AMAT、KLAC、ALAB、CRDO 和 MRVL 獲得成長",
         "numbers": [
           "$48.51,",
           "$8.67",
           "22%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Aehr Test Systems ( AEHR ) shares leapt almost 22% today. The stock finished the regular session at $48.51, up $8.67 on the day.",
+        "stance": "Aehr Test Systems (AEHR) 股價今日上漲近 22%。該股常規交易日收盤價為 48.51 美元，當天上漲 8.67 美元。這家半導體測試設備提供商的反彈恰逢晶片相關股票的廣泛上漲。同行 AMAT、KLAC、ALAB、CRDO 和 MRVL 獲得成長",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -5265,7 +5277,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "波蘭與 Palantir 簽署 5 年價值 3 億美元的合約",
-      "summary": "Palantir Technologies ( NASDAQ:PLTR ) shares climbed 3.72% to $169.67 at 10:35 a.m. ET on Friday, November 27, after Poland signed a five-year deal worth roughly $300 million for its AI-enabled software. The country's defense minister confirmed the value, Seeking Alpha reported.",
+      "summary": "美國東部時間 11 月 27 日星期五上午 10:35，波蘭簽署了價值約 3 億美元的人工智慧軟體的五年協議後，Palantir Technologies（NASDAQ：PLTR）股價上漲 3.72%，至 169.67 美元。據 Seeking Alpha 報道，該國國防部長證實了這一價值。",
       "originalTitle": "Poland signs contract with Palantir worth $300 mln over 5 years",
       "originalSummary": "Palantir Technologies ( NASDAQ:PLTR ) shares climbed 3.72% to $169.67 at 10:35 a.m. ET on Friday, November 27, after Poland signed a five-year deal worth roughly $300 million for its AI-enabled software. The country's defense minister confirmed the value, Seeking Alpha reported.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stocks-climb-3-72-192323429.html",
@@ -5282,7 +5294,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Palantir Technologies ( NASDAQ:PLTR ) shares climbed 3.72% to $169.67 at 10:35 a.m. ET on Friday, November 27, after Poland signed a five-year deal worth roughly $300 million for its AI-enabled software. The country's defense minister confirmed the value, Seeking Alpha reported.",
+        "event": "美國東部時間 11 月 27 日星期五上午 10:35，波蘭簽署了價值約 3 億美元的人工智慧軟體的五年協議後，Palantir Technologies（NASDAQ：PLTR）股價上漲 3.72%，至 169.67 美元。據 Seeking Alpha 報道，該國國防部長證實了這一價值。",
         "numbers": [
           "$300 m",
           "$169.67",
@@ -5290,7 +5302,7 @@
           "3.72%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Palantir Technologies ( NASDAQ:PLTR ) shares climbed 3.72% to $169.67 at 10:35 a.m. ET on Friday, November 27, after Poland signed a five-year deal worth roughly $300 million for its AI-enabled software.",
+        "stance": "美國東部時間 11 月 27 日星期五上午 10:35，波蘭簽署了價值約 3 億美元的人工智慧軟體的五年協議後，Palantir Technologies（NASDAQ：PLTR）股價上漲 3.72%，至 169.67 美元。據 Seeking Alpha 報道，該國國防部長證實了這一價值。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -5652,7 +5664,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "GE Vernova (GEV) 面臨交付考驗，積壓訂單已達 1,970 億美元",
-      "summary": "GE Vernova Inc. (NYSE: GEV ) holds the ninth spot in 10 High-Conviction Stocks Billionaire Philippe Laffont Is Betting On for 2027 , bringing the power-equipment side of the AI expansion into focus. Coatue Management's November 16 regulatory filing puts billionaire Philippe Laffont's positioning back in focus as investors look toward 2027. Its ten largest disclosed stock holdings represented 55.9% of a $54.5 billion reported portfolio at September 30, with chipmakers and equipment suppliers carrying much of the exposure.",
+      "summary": "GE Vernova Inc.（NYSE：GEV）在億萬富翁 Philippe Laffont 押注的 2027 年 10 隻高可信度股票中排名第九，使人工智慧擴張的電力設備方面成為焦點。隨著投資者展望 2027 年，Coatue Management 於 11 月 16 日提交的監管文件使億萬富翁 Philippe Laffont 的定位重新成為焦點。截至 9 月 30 日，其揭露的十大股票佔其 545 億美元報告投資組合的 55.9%，其中晶片製造商和設備供應商承擔了大部分風險。",
       "originalTitle": "GE Vernova (GEV) Faces a Delivery Test as Its Backlog Reaches $197 Billion",
       "originalSummary": "GE Vernova Inc. (NYSE: GEV ) holds the ninth spot in 10 High-Conviction Stocks Billionaire Philippe Laffont Is Betting On for 2027 , bringing the power-equipment side of the AI expansion into focus. Coatue Management's November 16 regulatory filing puts billionaire Philippe Laffont's positioning back in focus as investors look toward 2027. Its ten largest disclosed stock holdings represented 55.9% of a $54.5 billion reported portfolio at September 30, with chipmakers and equipment suppliers carrying much of the exposure.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-gev-faces-delivery-034550395.html",
@@ -5668,7 +5680,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "GE Vernova Inc. (NYSE: GEV ) holds the ninth spot in 10 High-Conviction Stocks Billionaire Philippe Laffont Is Betting On for 2027 , bringing the power-equipment side of the AI expansion into focus. Coatue Management's November 16 regulatory filing puts billionaire Philippe Laffont's positioning back in focus as investors look toward 2027. Its ten largest disclosed stock holdings represented 55.9% of a $54.5 billion reported portfolio at September 30, with chipmakers and equipment suppliers carrying much of the exposure.",
+        "event": "GE Vernova Inc.（NYSE：GEV）在億萬富翁 Philippe Laffont 押注的 2027 年 10 隻高可信度股票中排名第九，使人工智慧擴張的電力設備方面成為焦點。隨著投資者展望 2027 年，Coatue Management 於 11 月 16 日提交的監管文件使億萬富翁 Philippe Laffont 的定位重新成為焦點。截至 9 月 30 日，其揭露的十大股票佔其 545 億美元報告投資組合的 55.9%，其中晶片製造商和設備供應商承擔了大部分風險。",
         "numbers": [
           "$197 Billion",
           "$54.5 billion",
@@ -5676,7 +5688,7 @@
           "197 Billion"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Coatue Management's November 16 regulatory filing puts billionaire Philippe Laffont's positioning back in focus as investors look toward 2027.",
+        "stance": "GE Vernova Inc.（NYSE：GEV）在億萬富翁 Philippe Laffont 押注的 2027 年 10 隻高可信度股票中排名第九，使人工智慧擴張的電力設備方面成為焦點。隨著投資者展望 2027 年，Coatue Management 於 11 月 16 日提交的監管文件使億萬富翁 Philippe Laffont 的定位重新成為焦點。截至 9 月 30 日，其揭露的十大股票佔其 545 億美元報告投資組合的 55.9%，其中晶片製造商和設備供應商承擔了大部分風險。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -5747,7 +5759,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Cerebras Systems (CBRS) 提高了 2026 年指引，上漲空間是否已被消化？",
-      "summary": "Cerebras Systems (CBRS) moved back into focus after management raised its 2026 core revenue guidance, tying expectations to new hyperscaler agreements and upcoming Oracle Cloud inference services. The raised 2026 guidance comes after a challenging period for Cerebras Systems. The share price is down 17.25% over the last 30 days and 71.17% year to date, while the 51.96% decline over 90 days suggests that momentum has been fading despite the latest announcements.",
+      "summary": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
       "originalTitle": "Cerebras Systems (CBRS) Raised 2026 Guidance, Is The Upside Already Priced In?",
       "originalSummary": "Cerebras Systems (CBRS) moved back into focus after management raised its 2026 core revenue guidance, tying expectations to new hyperscaler agreements and upcoming Oracle Cloud inference services. The raised 2026 guidance comes after a challenging period for Cerebras Systems. The share price is down 17.25% over the last 30 days and 71.17% year to date, while the 51.96% decline over 90 days suggests that momentum has been fading despite the latest announcements.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-raised-2026-012637676.html",
@@ -5764,14 +5776,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Cerebras Systems (CBRS) moved back into focus after management raised its 2026 core revenue guidance, tying expectations to new hyperscaler agreements and upcoming Oracle Cloud inference services. The raised 2026 guidance comes after a challenging period for Cerebras Systems. The share price is down 17.25% over the last 30 days and 71.17% year to date, while the 51.96% decline over 90 days suggests that momentum has been fading despite the latest announcements.",
+        "event": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
         "numbers": [
           "17.25%",
           "71.17%",
           "51.96%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Cerebras Systems (CBRS) moved back into focus after management raised its 2026 core revenue guidance, tying expectations to new hyperscaler agreements and upcoming Oracle Cloud inference services. The raised 2026 guidance comes after a challenging period for Cerebras Systems.",
+        "stance": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -5959,7 +5971,7 @@
       "group": "類比／電源／功率／RF",
       "tag": "題材",
       "title": "儘管獲利指引疲弱，ADI 公司仍維持瑞銀目標",
-      "summary": "Analog Devices Inc (NASDAQ:ADI) retained its “buy” rating and $420 price target at UBS despite weaker-than-expected earnings guidance and plans to more than double capital spending in fiscal 2027. The chipmaker reported October-quarter revenue of $4.37 billion and adjusted earnings of $4.06 per...",
+      "summary": "儘管獲利指引弱於預期，ADI 公司（納斯達克股票代碼：ADI）仍維持瑞銀集團的「買入」評級和 420 美元的目標價，併計劃在 2027 財年將資本支出增加一倍以上。這家晶片製造商公佈的 10 月季度營收為 43.7 億美元，調整後每股收益為 4.06 美元。",
       "originalTitle": "Analog Devices keeps UBS target despite softer earnings guidance",
       "originalSummary": "Analog Devices Inc (NASDAQ:ADI) retained its “buy” rating and $420 price target at UBS despite weaker-than-expected earnings guidance and plans to more than double capital spending in fiscal 2027. The chipmaker reported October-quarter revenue of $4.37 billion and adjusted earnings of $4.06 per...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-keeps-ubs-target-190000090.html",
@@ -5975,7 +5987,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Analog Devices Inc (NASDAQ:ADI) retained its “buy” rating and $420 price target at UBS despite weaker-than-expected earnings guidance and plans to more than double capital spending in fiscal 2027. The chipmaker reported October-quarter revenue of $4.37 billion and adjusted earnings of $4.06 per...",
+        "event": "儘管獲利指引弱於預期，ADI 公司（納斯達克股票代碼：ADI）仍維持瑞銀集團的「買入」評級和 420 美元的目標價，併計劃在 2027 財年將資本支出增加一倍以上。這家晶片製造商公佈的 10 月季度營收為 43.7 億美元，調整後每股收益為 4.06 美元。",
         "numbers": [
           "$420",
           "$4.37 billion",
@@ -5983,7 +5995,7 @@
           "4.37 billion"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Analog Devices Inc (NASDAQ:ADI) retained its “buy” rating and $420 price target at UBS despite weaker-than-expected earnings guidance and plans to more than double capital spending in fiscal 2027.",
+        "stance": "儘管獲利指引弱於預期，ADI 公司（納斯達克股票代碼：ADI）仍維持瑞銀集團的「買入」評級和 420 美元的目標價，併計劃在 2027 財年將資本支出增加一倍以上。這家晶片製造商公佈的 10 月季度營收為 43.7 億美元，調整後每股收益為 4.06 美元。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "下一季／全年財測是否再次上修或下修",
@@ -6203,7 +6215,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "應用光電 (AAOI) 已接獲訂單。有零件吗？",
-      "summary": "Applied Optoelectronics, Inc. (NASDAQ:AAOI) ranks 6th on our list of the 10 Best Small Cap AI Stocks to Buy for 2027. On November 5, two days after the US midterm elections, the Nasdaq Composite fell 5.52%, its worst day in 19 months. Voters backed restrictive data center measures in most of the local ballots that […]",
+      "summary": "應用光電公司（納斯達克股票代碼：AAOI）在我們的 2027 年 10 隻最佳小盤人工智慧股票名單中排名第六。 11 月 5 日，即美國中期選舉兩天后，那斯達克指數下跌 5.52%，這是 19 個月來最糟糕的一天。選民在大多數本地投票中支持限制性資料中心措施，[…]",
       "originalTitle": "Applied Optoelectronics (AAOI) Has the Orders. Does It Have the Parts?",
       "originalSummary": "Applied Optoelectronics, Inc. (NASDAQ:AAOI) ranks 6th on our list of the 10 Best Small Cap AI Stocks to Buy for 2027. On November 5, two days after the US midterm elections, the Nasdaq Composite fell 5.52%, its worst day in 19 months. Voters backed restrictive data center measures in most of the local ballots that […]",
       "url": "https://finance.yahoo.com/technology/ai/articles/applied-optoelectronics-aaoi-orders-does-144805709.html",
@@ -6219,12 +6231,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Applied Optoelectronics, Inc. (NASDAQ:AAOI) ranks 6th on our list of the 10 Best Small Cap AI Stocks to Buy for 2027. On November 5, two days after the US midterm elections, the Nasdaq Composite fell 5.52%, its worst day in 19 months. Voters backed restrictive data center measures in most of the local ballots that […]",
+        "event": "應用光電公司（納斯達克股票代碼：AAOI）在我們的 2027 年 10 隻最佳小盤人工智慧股票名單中排名第六。 11 月 5 日，即美國中期選舉兩天后，那斯達克指數下跌 5.52%，這是 19 個月來最糟糕的一天。選民在大多數本地投票中支持限制性資料中心措施，[…]",
         "numbers": [
           "5.52%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Applied Optoelectronics, Inc. (NASDAQ:AAOI) ranks 6th on our list of the 10 Best Small Cap AI Stocks to Buy for 2027.",
+        "stance": "應用光電公司（納斯達克股票代碼：AAOI）在我們的 2027 年 10 隻最佳小盤人工智慧股票名單中排名第六。 11 月 5 日，即美國中期選舉兩天后，那斯達克指數下跌 5.52%，這是 19 個月來最糟糕的一天。選民在大多數本地投票中支持限制性資料中心措施，[…]",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -6325,7 +6337,7 @@
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
       "title": "Vertiv 為 AI 資料中心市場擴展 800VDC 電源產品組合",
-      "summary": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer Vertiv has expanded its 800VDC power portfolio to support the AI data center sector.",
+      "summary": "添加用於 AI 計算艙和數據大廳的系統，以及新的固態變壓器 Vertiv 擴展了其 800VDC 電源產品組合以支援 AI 數據中心領域。",
       "originalTitle": "Vertiv expands 800VDC power portfolio for AI data center market",
       "originalSummary": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer Vertiv has expanded its 800VDC power portfolio to support the AI data center sector.",
       "url": "https://www.datacenterdynamics.com/en/news/vertiv-expands-800vdc-power-portfolio-for-ai-data-center-market/",
@@ -6342,10 +6354,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer Vertiv has expanded its 800VDC power portfolio to support the AI data center sector.",
+        "event": "添加用於 AI 計算艙和數據大廳的系統，以及新的固態變壓器 Vertiv 擴展了其 800VDC 電源產品組合以支援 AI 數據中心領域。",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer Vertiv has expanded its 800VDC power portfolio to support the AI data center sector.",
+        "stance": "添加用於 AI 計算艙和數據大廳的系統，以及新的固態變壓器 Vertiv 擴展了其 800VDC 電源產品組合以支援 AI 數據中心領域。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -6416,7 +6428,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "隨著 Omnyx Edge 擴大人工智慧測試，泰瑞達 (TER) 股票可能被低估 14%",
-      "summary": "Teradyne has delivered a powerful run for long term holders, yet the recent pullback puts a sharper spotlight on a simple question for you as an investor. Is the current US$212.15 share price still aligned with the cash flows the business can realistically generate and sustain? Over the past 3 years the stock has returned 131.1%. This puts a lot of expectations into the price and raises the stakes for what its future cash generation needs to look like.",
+      "summary": "泰瑞達為長期持有者帶來了強勁的表現，但最近的回調讓投資者更加關註一個簡單的問題。目前 212.15 美元的股價是否仍與該業務能夠實際產生和維持的現金流相符？過去3年該股報酬率為131.1%。這給價格帶來了許多期望，並提高了其未來現金產生所需的風險。",
       "originalTitle": "Teradyne (TER) Stock Could Be 14% Undervalued As Omnyx Edge Expands AI Testing",
       "originalSummary": "Teradyne has delivered a powerful run for long term holders, yet the recent pullback puts a sharper spotlight on a simple question for you as an investor. Is the current US$212.15 share price still aligned with the cash flows the business can realistically generate and sustain? Over the past 3 years the stock has returned 131.1%. This puts a lot of expectations into the price and raises the stakes for what its future cash generation needs to look like. The Omnyx Edge launch extends Teradyne's test offering into edge AI hardware. This can shift how quickly new projects convert into orders, revenue and ultimately cash flow. Prefer to judge Teradyne on earnings? See what Teradyne's 24.1x P/E says about the price .",
       "url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-stock-could-14-101216335.html",
@@ -6433,14 +6445,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Teradyne has delivered a powerful run for long term holders, yet the recent pullback puts a sharper spotlight on a simple question for you as an investor. Is the current US$212.15 share price still aligned with the cash flows the business can realistically generate and sustain? Over the past 3 years the stock has returned 131.1%. This puts a lot of expectations into the price and raises the stakes for what its future cash generation needs to look like.",
+        "event": "泰瑞達為長期持有者帶來了強勁的表現，但最近的回調讓投資者更加關註一個簡單的問題。目前 212.15 美元的股價是否仍與該業務能夠實際產生和維持的現金流相符？過去3年該股報酬率為131.1%。這給價格帶來了許多期望，並提高了其未來現金產生所需的風險。",
         "numbers": [
           "$212.15",
           "14%",
           "131.1%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Teradyne has delivered a powerful run for long term holders, yet the recent pullback puts a sharper spotlight on a simple question for you as an investor. Is the current US$212.15 share price still aligned with the cash flows the business can realistically generate and sustain?",
+        "stance": "泰瑞達為長期持有者帶來了強勁的表現，但最近的回調讓投資者更加關註一個簡單的問題。目前 212.15 美元的股價是否仍與該業務能夠實際產生和維持的現金流相符？過去3年該股報酬率為131.1%。這給價格帶來了許多期望，並提高了其未來現金產生所需的風險。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -6687,7 +6699,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "FCC 表示 SpaceX 可以為太空資料中心部署 100 萬顆衛星。科學家對此表示懷疑",
-      "summary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:22:59+0000\",\"description\":",
+      "summary": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:0\"",
       "originalTitle": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:22:59+0000\",\"description\":\"SpaceX won approval from the FCC to put 1 million orbital data center satellites into space, a proposal that was opposed by Amazon and other groups.\",\"expires\":null,\"headline\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"id\":108559450,\"liveURL\":\"\\u002F2026\\u002F11\\u002F25\\u002Fspacex-fcc-satellite-approval.html\",\"native\":false,\"pageName\":\"108559450|2026\\u002F11\\u002F25\\u002Fspacex-fcc-satellite-approval\",\"premium\":false,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"technology|autos|venture capital|elon musk|elon musk|elon musk|space explorati|environment|science|nvidia corporat|alphabet class |amazoncom inc|viasat inc|planet labs pbc\",\"relatedTagsFilteredFormattedFull\":\"technology|autos|venture capital|elon musk|elon musk|elon musk|space exploration technologies corp|environment|science|nvidia corporation|alphabet class a|amazoncom inc|viasat inc|planet labs pbc\",\"sectionHierarchyFormatted\":\"us top news and|technology\",\"sectionHierarchyFormattedFull\":\"us top news and analysis|technology\",\"seoTitle\":\"SpaceX wins FCC approval for 1 million orbital data center satellites\",\"shortDateFirstPublished\":\"11\\u002F25\\u002F2026\",\"shortDateLastPublished\":\"11\\u002F25\\u002F2026\",\"shortDatePublished\":\"11\\u002F25\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3VadQ8L\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4CpU4Xy\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4Clcvws\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3XO6SqE\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4zEGQDx\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4j5pf2I\"}],\"slug\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"tagNameFormatted\":\"spacex wins fcc\",\"tagNameFormattedFull\":\"spacex wins fcc approval to deploy 1 million orbital data center satellites\",\"template\":\"Regular Article\",\"timeToReadInMinutes\":3,\"title\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"shortestH",
       "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
@@ -6709,12 +6721,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"",
+        "event": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:0\"",
         "numbers": [
           "1 million"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorO",
+        "stance": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOve",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -6872,7 +6884,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile, Inc. (ASTS) 股票價格、新聞、報價和歷史",
-      "summary": "AST SpaceMobile Inc. (NASDAQ:ASTS) is one of the 10 Stocks Stealing the Spotlight. AST SpaceMobile Inc. (NASDAQ:ASTS) soared by 10.25 percent on Wednesday to end at $26.02 apiece, as investors resorted to bargain-hunting after its shares fell to a record low in intraday trade.",
+      "summary": "AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）是最受關注的 10 隻股票之一。 AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）週三飆升 10.25%，收於每股 26.02 美元，因為該公司股價盤中跌至歷史新低後，投資者紛紛逢低吸納。",
       "originalTitle": "AST SpaceMobile, Inc. (ASTS) Stock Price, News, Quote & History",
       "originalSummary": "AST SpaceMobile Inc. (NASDAQ:ASTS) is one of the 10 Stocks Stealing the Spotlight. AST SpaceMobile Inc. (NASDAQ:ASTS) soared by 10.25 percent on Wednesday to end at $26.02 apiece, as investors resorted to bargain-hunting after its shares fell to a record low in intraday trade. The stock dropped to a 52-week low of $22.50 during the session, before gaining ground to finish the day in the green. The rally can be supported by a bipartisan bill from the Senate which aims to limit the awarding of non-competitive contracts, potentially improving the company's prospects of securing government projects through a more competitive bidding process.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stages-impressive-060124396.html",
@@ -6889,13 +6901,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "AST SpaceMobile Inc. (NASDAQ:ASTS) is one of the 10 Stocks Stealing the Spotlight. AST SpaceMobile Inc. (NASDAQ:ASTS) soared by 10.25 percent on Wednesday to end at $26.02 apiece, as investors resorted to bargain-hunting after its shares fell to a record low in intraday trade.",
+        "event": "AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）是最受關注的 10 隻股票之一。 AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）週三飆升 10.25%，收於每股 26.02 美元，因為該公司股價盤中跌至歷史新低後，投資者紛紛逢低吸納。",
         "numbers": [
           "$26.02",
           "$22.50"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "AST SpaceMobile Inc. (NASDAQ:ASTS) is one of the 10 Stocks Stealing the Spotlight.",
+        "stance": "AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）是最受關注的 10 隻股票之一。 AST SpaceMobile Inc.（納斯達克股票代碼：ASTS）週三飆升 10.25%，收於每股 26.02 美元，因為該公司股價盤中跌至歷史新低後，投資者紛紛逢低吸納。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -6996,7 +7008,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "FCC 批准 SpaceX 向太空發射 100 萬個資料中心的請求",
-      "summary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:22:59+0000\",\"description\":",
+      "summary": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:0\"",
       "originalTitle": "FCC Approves SpaceX Request to Launch One Million Data Centers into Space",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:22:59+0000\",\"description\":\"SpaceX won approval from the FCC to put 1 million orbital data center satellites into space, a proposal that was opposed by Amazon and other groups.\",\"expires\":null,\"headline\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"id\":108559450,\"liveURL\":\"\\u002F2026\\u002F11\\u002F25\\u002Fspacex-fcc-satellite-approval.html\",\"native\":false,\"pageName\":\"108559450|2026\\u002F11\\u002F25\\u002Fspacex-fcc-satellite-approval\",\"premium\":false,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"technology|autos|venture capital|elon musk|elon musk|elon musk|space explorati|environment|science|nvidia corporat|alphabet class |amazoncom inc|viasat inc|planet labs pbc\",\"relatedTagsFilteredFormattedFull\":\"technology|autos|venture capital|elon musk|elon musk|elon musk|space exploration technologies corp|environment|science|nvidia corporation|alphabet class a|amazoncom inc|viasat inc|planet labs pbc\",\"sectionHierarchyFormatted\":\"us top news and|technology\",\"sectionHierarchyFormattedFull\":\"us top news and analysis|technology\",\"seoTitle\":\"SpaceX wins FCC approval for 1 million orbital data center satellites\",\"shortDateFirstPublished\":\"11\\u002F25\\u002F2026\",\"shortDateLastPublished\":\"11\\u002F25\\u002F2026\",\"shortDatePublished\":\"11\\u002F25\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3VadQ8L\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4CpU4Xy\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4Clcvws\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3XO6SqE\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4zEGQDx\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4j5pf2I\"}],\"slug\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"tagNameFormatted\":\"spacex wins fcc\",\"tagNameFormattedFull\":\"spacex wins fcc approval to deploy 1 million orbital data center satellites\",\"template\":\"Regular Article\",\"timeToReadInMinutes\":3,\"title\":\"SpaceX wins FCC approval to deploy 1 million orbital data center satellites\",\"shortestH",
       "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
@@ -7018,12 +7030,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"",
+        "event": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-25T18:22:59+0000\",\"dateLastPublished\":\"2026-11-26T02:35:39+0000\",\"datePublished\":\"2026-11-25T18:0\"",
         "numbers": [
           "1 million"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us news|investing in sp|ai artificial i|ai age\",\"additionalSectionContentFormattedFull\":\"autos|us news|investing in space|ai artificial intelligence|ai age\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorO",
+        "stance": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"新增alMet adata\":{\"isMainOverride\":\"{\\\"oldValue\\\":108313386,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"autos|us新聞|投資sp|ai 人工 i|ai 時代\",\"additionalSectionContentFormattedFull\":\"汽車|美國新聞|投資太空|ai 人工智慧|ai 時代\",\"authorFormatted\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"authorFormattedFull\":\"lora kolodny|annie palmer\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOve",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -7036,7 +7048,7 @@
       "group": "類比／電源／功率／RF",
       "tag": "題材",
       "title": "Analog Devices 2026 財年第四季：光需求推動資料中心成長",
-      "summary": "Analog Devices, Inc. ADI reported fourth-quarter fiscal 2026 adjusted earnings of $4.06 per share, beating the Zacks Consensus Estimate by 4.4%. The bottom line increased 80% year over year. Revenues of $4.37 billion surpassed the consensus mark by 1.2% and increased 42% year over year.",
+      "summary": "Analog Devices, Inc. ADI 公佈的 2026 財年第四季調整後每股收益為 4.06 美元，比 Zacks 普遍預期高出 4.4%。淨利潤年增80%。營收為 43.7 億美元，超出市場預期 1.2%，年增 42%。",
       "originalTitle": "Analog Devices Q4 FY 2026: Optical Demand Drives Data Center Growth",
       "originalSummary": "Analog Devices, Inc. ADI reported fourth-quarter fiscal 2026 adjusted earnings of $4.06 per share, beating the Zacks Consensus Estimate by 4.4%. The bottom line increased 80% year over year. Revenues of $4.37 billion surpassed the consensus mark by 1.2% and increased 42% year over year. The strong performance was driven by sustained demand across industrial and data center markets, alongside a broader cyclical recovery. Artificial intelligence (AI) infrastructure investments continued to fuel demand for ADI's semiconductor solutions, while favorable revenue mix supported margin expansion. The book-to-bill ratio exceeded 1 across almost all end markets.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/adi-q4-earnings-beat-estimates-114300185.html",
@@ -7053,7 +7065,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Analog Devices, Inc. ADI reported fourth-quarter fiscal 2026 adjusted earnings of $4.06 per share, beating the Zacks Consensus Estimate by 4.4%. The bottom line increased 80% year over year. Revenues of $4.37 billion surpassed the consensus mark by 1.2% and increased 42% year over year.",
+        "event": "Analog Devices, Inc. ADI 公佈的 2026 財年第四季調整後每股收益為 4.06 美元，比 Zacks 普遍預期高出 4.4%。淨利潤年增80%。營收為 43.7 億美元，超出市場預期 1.2%，年增 42%。",
         "numbers": [
           "$4.06",
           "$4.37 billion",
@@ -7061,7 +7073,7 @@
           "80%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Analog Devices, Inc. ADI reported fourth-quarter fiscal 2026 adjusted earnings of $4.06 per share, beating the Zacks Consensus Estimate by 4.4%.",
+        "stance": "ADI 公佈的 2026 財年第四季調整後每股收益為 4.06 美元，比 Zacks 普遍預期高出 4.4%。淨利潤年增80%。營收為 43.7 億美元，超出市場預期 1.2%，年增 42%。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -7337,7 +7349,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 飆升 9%，消除了太空股分化帶來的早期損失； SpaceX 放鬆，火箭實驗室保持穩定",
-      "summary": "AST SpaceMobile (ASTS) jumped 9% to $26 as dip buyers pounced, yet the stock remains down 65% this year. SpaceX slipped 1% on Gary Black's warning that a Tesla bid could sink shares below $100, while Rocket Lab held flat. Bulls need nationwide service activation before year-end to justify B. Riley's $48 target; bears cite $4 billion in long-term debt.",
+      "summary": "由於逢低買家的追捧，AST SpaceMobile (ASTS) 股價上漲 9%，至 26 美元，但今年該股仍下跌 65%。加里布萊克 (Gary Black) 警告稱，特斯拉的收購可能會使股價跌破 100 美元，SpaceX 股價下跌 1%，而 Rocket Lab 則持平。 Bulls 需要在年底之前在全國範圍內激活服務，以證明 B. Riley 的 48 美元目標是合理的；看空者引用了 40 億美元的長期債務。",
       "originalTitle": "AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Holds Steady",
       "originalSummary": "AST SpaceMobile (ASTS) jumped 9% to $26 as dip buyers pounced, yet the stock remains down 65% this year. SpaceX slipped 1% on Gary Black's warning that a Tesla bid could sink shares below $100, while Rocket Lab held flat. Bulls need nationwide service activation before year-end to justify B. Riley's $48 target; bears cite $4 billion in long-term debt. Space stocks are moving in different directions. AST SpaceMobile ( NASDAQ:ASTS ) is posting the group's sharpest reversal while the broader market sells off. AST SpaceMobile stock is at $25.78, up 9% in afternoon trading. Earlier in the session, the stock traded down 4% at $22.73.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-surges-9-erasing-190230845.html",
@@ -7357,7 +7369,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "AST SpaceMobile (ASTS) jumped 9% to $26 as dip buyers pounced, yet the stock remains down 65% this year. SpaceX slipped 1% on Gary Black's warning that a Tesla bid could sink shares below $100, while Rocket Lab held flat. Bulls need nationwide service activation before year-end to justify B. Riley's $48 target; bears cite $4 billion in long-term debt.",
+        "event": "由於逢低買家的追捧，AST SpaceMobile (ASTS) 股價上漲 9%，至 26 美元，但今年該股仍下跌 65%。加里布萊克 (Gary Black) 警告稱，特斯拉的收購可能會使股價跌破 100 美元，SpaceX 股價下跌 1%，而 Rocket Lab 則持平。 Bulls 需要在年底之前在全國範圍內激活服務，以證明 B. Riley 的 48 美元目標是合理的；看空者引用了 40 億美元的長期債務。",
         "numbers": [
           "$26",
           "$100,",
@@ -7365,7 +7377,7 @@
           "$4 billion"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "AST SpaceMobile (ASTS) jumped 9% to $26 as dip buyers pounced, yet the stock remains down 65% this year. SpaceX slipped 1% on Gary Black's warning that a Tesla bid could sink shares below $100, while Rocket Lab held flat.",
+        "stance": "由於逢低買家的追捧，AST SpaceMobile (ASTS) 股價上漲 9%，至 26 美元，但今年該股仍下跌 65%。加里布萊克 (Gary Black) 警告稱，特斯拉的收購可能會使股價跌破 100 美元，SpaceX 股價下跌 1%，而 Rocket Lab 則持平。 Bulls 需要在年底之前在全國範圍內激活服務，以證明 B.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -7638,7 +7650,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "川普總統下週將出席在鳳凰城舉行的最新台積電奠基儀式",
-      "summary": "President Donald Trump is expected to return to the Valley next week for the opening of an expansion to TSMC Arizona in north Phoenix.The White House confirmed Trump's Dec. 4 visit to Fox Business' Edward Lawrence. The news was first reported by Bloomberg.Trump last visited Arizona in October for a Republican campaign rally in Bullhead City.The north Phoenix facility is part of Trump's push to bring critical manufacturing back to the U.S. as global demand for AI and high-performance computing explodes.Once finished, the project is expected to fund more than 10,000 direct jobs and 11,000 local jobs – on top of tens of thousands of construction workers building the site over the next four years.",
+      "summary": "唐納德·特朗普總統預計將於下週返回矽谷，參加位於菲尼克斯北部的台積電亞利桑那州擴建項目的開幕式。白宮證實川普於 12 月 4 日訪問了福克斯商業頻道的愛德華勞倫斯。彭博社最先報道了這項消息。川普上次訪問亞利桑那州是在 10 月份，參加布爾海德市的共和黨競選集會。隨著全球對人工智慧和高效能運算的需求激增，北鳳凰城工廠是川普推動將關鍵製造業帶回美國的一部分。項目建成後，預計將為超過 10,000 個直接就業機會和 11,000 個當地就業機會提供資金——此外，還將在未來四年內建設數萬名建築工人。",
       "originalTitle": "President Trump to attend latest TSMC groundbreaking in Phoenix next week",
       "originalSummary": "President Donald Trump is expected to return to the Valley next week for the opening of an expansion to TSMC Arizona in north Phoenix.The White House confirmed Trump's Dec. 4 visit to Fox Business' Edward Lawrence. The news was first reported by Bloomberg.Trump last visited Arizona in October for a Republican campaign rally in Bullhead City.The north Phoenix facility is part of Trump's push to bring critical manufacturing back to the U.S. as global demand for AI and high-performance computing explodes.Once finished, the project is expected to fund more than 10,000 direct jobs and 11,000 local jobs – on top of tens of thousands of construction workers building the site over the next four years.",
       "url": "https://www.fox10phoenix.com/news/president-trump-attend-opening-tsmc-plant-expansion-phoenix",
@@ -7655,10 +7667,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "President Donald Trump is expected to return to the Valley next week for the opening of an expansion to TSMC Arizona in north Phoenix.The White House confirmed Trump's Dec. 4 visit to Fox Business' Edward Lawrence. The news was first reported by Bloomberg.Trump last visited Arizona in October for a Republican campaign rally in Bullhead City.The north Phoenix facility is part of Trump's push to bring critical manufacturing back to the U.S. as global demand for AI and high-performance computing explodes.Once finished, the project is expected to fund more than 10,000 direct jobs and 11,000 local jobs – on top of tens of thousands of construction workers building the site over the next four years.",
+        "event": "唐納德·特朗普總統預計將於下週返回矽谷，參加位於菲尼克斯北部的台積電亞利桑那州擴建項目的開幕式。白宮證實川普於 12 月 4 日訪問了福克斯商業頻道的愛德華勞倫斯。彭博社最先報道了這項消息。川普上次訪問亞利桑那州是在 10 月份，參加布爾海德市的共和黨競選集會。隨著全球對人工智慧和高效能運算的需求激增，北鳳凰城工廠是川普推動將關鍵製造業帶回美國的一部分。項目建成後，預計將為超過 10,000 個直接就業機會和 11,000 個當地就業機會提供資金——此外，還將在未來四年內建設數萬名建築工人。",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "as global demand for AI and high-performance computing explodes.Once finished, the project is expected to fund more than 10,000 direct jobs and 11,000 local jobs – on top of tens of thousands of construction workers building the site over the next four years.",
+        "stance": "唐納德·特朗普總統預計將於下週返回矽谷，參加位於菲尼克斯北部的台積電亞利桑那州擴建項目的開幕式。白宮證實川普於 12 月 4 日訪問了福克斯商業頻道的愛德華勞倫斯。彭博社最先報道了這項消息。川普上次訪問亞利桑那州是在 10 月份，參加布爾海德市的共和黨競選集會。隨著全球對人工智慧和高效能運算的需求激增，北鳳凰城工廠是川普推動將關鍵製造業帶回美國的一部分。項目建成後，預計將為超過 10,000 個直接就業機會和 11,000 個當地就業機會提供資金——此外，還將在未來四年內建設數萬名建築工人。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -7672,7 +7684,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "科技股拋售導致 Aehr Test Systems 股價下跌 11%（AEHR：NASDAQ）",
-      "summary": "Semiconductor test systems maker Aehr Test Systems ( AEHR ) sank just over 11% on Wednesday. The stock traded at $36.80 in late-morning action, down $5.09 on the day. The drop coincided with a broad technology-led selloff. The QQQ ETF fell just over",
+      "summary": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
       "originalTitle": "Tech selloff sends Aehr Test Systems lower 11% (AEHR:NASDAQ)",
       "originalSummary": "Semiconductor test systems maker Aehr Test Systems ( AEHR ) sank just over 11% on Wednesday. The stock traded at $36.80 in late-morning action, down $5.09 on the day. The drop coincided with a broad technology-led selloff. The QQQ ETF fell just over",
       "url": "https://seekingalpha.com/news/4676623-tech-selloff-sends-aehr-test-systems-lower-11",
@@ -7689,14 +7701,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Semiconductor test systems maker Aehr Test Systems ( AEHR ) sank just over 11% on Wednesday. The stock traded at $36.80 in late-morning action, down $5.09 on the day. The drop coincided with a broad technology-led selloff. The QQQ ETF fell just over",
+        "event": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
         "numbers": [
           "$36.80",
           "$5.09",
           "11%"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Semiconductor test systems maker Aehr Test Systems ( AEHR ) sank just over 11% on Wednesday. The stock traded at $36.80 in late-morning action, down $5.09 on the day.",
+        "stance": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -7739,7 +7751,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "台積電提議在德克薩斯州建設價值 22.6B 美元的先進晶圓工廠",
-      "summary": "Taiwan Semiconductor Manufacturing Co. is seeking an estimated $354 million tax break for a $22.6 billion chip manufacturing facility in Brazos County, Texas, according to documents filed with the Texas Comptroller's Office . The 3,200-acre site would include at least one factory and make 2-nanometer chips for artificial intelligence, high-performance computing and mobile applications. The company is seeking a property tax reduction under the state's Jobs, Energy, Technology and Innovation program and is actively considering other locations, including Arizona, where it already has made significant investments.",
+      "summary": "根據向德州審計長辦公室提交的文件，台積電正在為德州布拉索斯縣價值 226 億美元的晶片製造工廠尋求估計 3.54 億美元的稅收減免。該佔地 3,200 英畝的場地將包括至少一家工廠，生產用於人工智慧、高效能運算和行動應用的 2 奈米晶片。該公司正在尋求根據該州的就業、能源、技術和創新計劃降低財產稅，並積極考慮其他地點，包括亞利桑那州，該公司已經在那裡進行了大量投資。",
       "originalTitle": "TSMC proposes $22.6B advanced wafer facility in Texas",
       "originalSummary": "Taiwan Semiconductor Manufacturing Co. is seeking an estimated $354 million tax break for a $22.6 billion chip manufacturing facility in Brazos County, Texas, according to documents filed with the Texas Comptroller's Office . The 3,200-acre site would include at least one factory and make 2-nanometer chips for artificial intelligence, high-performance computing and mobile applications. The company is seeking a property tax reduction under the state's Jobs, Energy, Technology and Innovation program and is actively considering other locations, including Arizona, where it already has made significant investments.",
       "url": "https://finance.yahoo.com/technology/articles/tsmc-proposes-22-6b-advanced-154841772.html",
@@ -7756,7 +7768,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Taiwan Semiconductor Manufacturing Co. is seeking an estimated $354 million tax break for a $22.6 billion chip manufacturing facility in Brazos County, Texas, according to documents filed with the Texas Comptroller's Office . The 3,200-acre site would include at least one factory and make 2-nanometer chips for artificial intelligence, high-performance computing and mobile applications. The company is seeking a property tax reduction under the state's Jobs, Energy, Technology and Innovation program and is actively considering other locations, including Arizona, where it already has made significant investments.",
+        "event": "根據向德州審計長辦公室提交的文件，台積電正在為德州布拉索斯縣價值 226 億美元的晶片製造工廠尋求估計 3.54 億美元的稅收減免。該佔地 3,200 英畝的場地將包括至少一家工廠，生產用於人工智慧、高效能運算和行動應用的 2 奈米晶片。該公司正在尋求根據該州的就業、能源、技術和創新計劃降低財產稅，並積極考慮其他地點，包括亞利桑那州，該公司已經在那裡進行了大量投資。",
         "numbers": [
           "$22.6B",
           "$354 million",
@@ -7764,7 +7776,7 @@
           "354 million"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Taiwan Semiconductor Manufacturing Co. is seeking an estimated $354 million tax break for a $22.6 billion chip manufacturing facility in Brazos County, Texas, according to documents filed with the Texas Comptroller's Office .",
+        "stance": "根據向德州審計長辦公室提交的文件，台積電正在為德州布拉索斯縣價值 226 億美元的晶片製造工廠尋求估計 3.54 億美元的稅收減免。該佔地 3,200 英畝的場地將包括至少一家工廠，生產用於人工智慧、高效能運算和行動應用的 2 奈米晶片。該公司正在尋求根據該州的就業、能源、技術和創新計劃降低財產稅，並積極考慮其他地點，包括亞利桑那州，該公司已經在那裡進行了大量投資。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -7806,7 +7818,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "隨著合併擔憂加劇，特斯拉和 SpaceX 股價下跌",
-      "summary": "The declines followed reports that the companies had appointed five directors and three investment banks to advance negotiations over a possible all-stock combination valued at approximately $3.5 trillion. Tesla also faced a separate setback after a European Union meeting expected to consider broader approval of its assisted-driving technology was postponed until December 15. Neither company has announced a definitive merger agreement, valuation terms or an exchange ratio. The emerging debate concerns whether combining the businesses would create sufficient financial benefits to compensate shareholders for potential dilution and governance risks.",
+      "summary": "先前有報告稱，兩家公司已任命五名董事和三家投資銀行，以推進有關價值約 3.5 兆美元的可能全股票合併的談判。在預計考慮更廣泛批准其輔助駕駛技術的歐盟會議被推遲到 12 月 15 日之後，特斯拉也面臨另一次挫折。兩家公司都沒有宣布最終的合併協議、估值條款或交換比率。新出現的爭論涉及業務合併是否會創造足夠的財務利益來補償股東潛在的股權稀釋和治理風險。",
       "originalTitle": "Tesla and SpaceX stocks sink as merger concerns mount",
       "originalSummary": "The declines followed reports that the companies had appointed five directors and three investment banks to advance negotiations over a possible all-stock combination valued at approximately $3.5 trillion. Tesla also faced a separate setback after a European Union meeting expected to consider broader approval of its assisted-driving technology was postponed until December 15. Neither company has announced a definitive merger agreement, valuation terms or an exchange ratio. The emerging debate concerns whether combining the businesses would create sufficient financial benefits to compensate shareholders for potential dilution and governance risks. Unit No: BA857 DMCC Business Centre Level No 1 Jewellery & Gemplex 3 Dubai, United Arab Emirates. International House, 10 Admirals Way, London, England, E14 9XL.",
       "url": "https://financefeeds.com/tesla-and-spacex-shares-slide-as-merger-concerns-and-eu-approval-delay-mount/",
@@ -7824,12 +7836,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "The declines followed reports that the companies had appointed five directors and three investment banks to advance negotiations over a possible all-stock combination valued at approximately $3.5 trillion. Tesla also faced a separate setback after a European Union meeting expected to consider broader approval of its assisted-driving technology was postponed until December 15. Neither company has announced a definitive merger agreement, valuation terms or an exchange ratio. The emerging debate concerns whether combining the businesses would create sufficient financial benefits to compensate shareholders for potential dilution and governance risks.",
+        "event": "先前有報告稱，兩家公司已任命五名董事和三家投資銀行，以推進有關價值約 3.5 兆美元的可能全股票合併的談判。在預計考慮更廣泛批准其輔助駕駛技術的歐盟會議被推遲到 12 月 15 日之後，特斯拉也面臨另一次挫折。兩家公司都沒有宣布最終的合併協議、估值條款或交換比率。新出現的爭論涉及業務合併是否會創造足夠的財務利益來補償股東潛在的股權稀釋和治理風險。",
         "numbers": [
           "$3.5"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "The declines followed reports that the companies had appointed five directors and three investment banks to advance negotiations over a possible all-stock combination valued at approximately $3.5 trillion. Tesla also faced a separate setback after a European Union meeting expected to consider broader approval of its assisted-driving technology was postponed until December 15.",
+        "stance": "先前有報告稱，兩家公司已任命五名董事和三家投資銀行，以推進有關價值約 3.5 兆美元的可能全股票合併的談判。在預計考慮更廣泛批准其輔助駕駛技術的歐盟會議被推遲到 12 月 15 日之後，特斯拉也面臨另一次挫折。兩家公司都沒有宣布最終的合併協議、估值條款或交換比率。新出現的爭論涉及業務合併是否會創造足夠的財務利益來補償股東潛在的股權稀釋和治理風險。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -8340,7 +8352,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "Aehr Test Systems, Inc. (AEHR) 股票價格、新聞、報價和歷史",
-      "summary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+      "summary": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
       "originalTitle": "Aehr Test Systems, Inc. (AEHR) Stock Price, News, Quote & History",
       "originalSummary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-aehr-stock-080912451.html",
@@ -8357,10 +8369,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "event": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "stance": "Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -8461,7 +8473,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "Aehr Test Systems, Inc. (AEHR) 股票價格、新聞、報價和歷史",
-      "summary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+      "summary": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
       "originalTitle": "Aehr Test Systems, Inc. (AEHR) stock price, news, quote and history",
       "originalSummary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-aehr-stock-080912451.html",
@@ -8478,10 +8490,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "event": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "stance": "Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -8495,7 +8507,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "CoreWeave 今年迄今下跌 40%：根據該投資銀行部門的數據，預計將上漲 320%",
-      "summary": "CoreWeave's 40% slide stems from credit fears, as third-quarter interest expense of $846 million swamped $207 million in operating income. IREN's $53 average target implies 307% upside, the biggest gap among neoclouds, while Nebius trails at about 165%. Citizens' Greg Miller's $180 target looks like a best case until CoreWeave's bonds steady, since credit markets are moving ahead of equities. CoreWeave ( NASDAQ:CRWV ) is trading at $42.61.",
+      "summary": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
       "originalTitle": "CoreWeave Cratered 40% Year-to-Date: 320% Gains to Come According to This Investment Bank Desk",
       "originalSummary": "CoreWeave's 40% slide stems from credit fears, as third-quarter interest expense of $846 million swamped $207 million in operating income. IREN's $53 average target implies 307% upside, the biggest gap among neoclouds, while Nebius trails at about 165%. Citizens' Greg Miller's $180 target looks like a best case until CoreWeave's bonds steady, since credit markets are moving ahead of equities. CoreWeave ( NASDAQ:CRWV ) is trading at $42.61. Wall Street's average price target is $115.08, which implies about 170% upside.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cratered-40-date-320-121543443.html",
@@ -8513,7 +8525,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "CoreWeave's 40% slide stems from credit fears, as third-quarter interest expense of $846 million swamped $207 million in operating income. IREN's $53 average target implies 307% upside, the biggest gap among neoclouds, while Nebius trails at about 165%. Citizens' Greg Miller's $180 target looks like a best case until CoreWeave's bonds steady, since credit markets are moving ahead of equities. CoreWeave ( NASDAQ:CRWV ) is trading at $42.61.",
+        "event": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
         "numbers": [
           "$846 million",
           "$207 million",
@@ -8521,7 +8533,7 @@
           "$180"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "CoreWeave's 40% slide stems from credit fears, as third-quarter interest expense of $846 million swamped $207 million in operating income. IREN's $53 average target implies 307% upside, the biggest gap among neoclouds, while Nebius trails at about 165%.",
+        "stance": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -9057,7 +9069,7 @@
       "group": "CSP",
       "tag": "題材",
       "title": "亞馬遜將於 2027 年初在英國推出 Amazon Autos，這是其首次向美國以外擴張",
-      "summary": "Amazon ( AMZN , Financials ) said Wednesday it will expand its online vehicle marketplace to the United Kingdom in early 2027, the service's first expansion beyond the United States.Hyundai Motor will be among the first partners, offering a range of new and used electric, hybrid and petrol cars, including its IONIQ 3, IONIQ 5, KONA and i20 models.Vertu Motors, the British car dealer, will also list used cars on the site.Customers will be able to search for vehicles, see upfront pricing, reserve cars, get indicative trade-in valuations and look at financing alternatives on Amazon's UK site.Dealers participating will retain control of vehicle pricing and will conduct all final purchase transactions.Amazon launched its car marketplace in the US in Decem",
+      "summary": "亞馬遜（AMZN，財經）週三表示，將於 2027 年初將其線上汽車市場擴展到英國，這是該服務首次擴展到美國以外的地區。現代汽車將成為首批合作夥伴之一，提供一系列新車和二手電動、混合動力和汽油車，包括 IONIQ 3、IONIQ 5、KONA 和 i20 車型。英國汽車經銷商 Vertu Motors 也將在該網站上列出二手車。客戶將能夠在亞馬遜英國網站上搜尋車輛、查看前期定價、預訂汽車、獲取指示性以舊換新估值並查看融資替代方案。參與的經銷商將保留對車輛定價的控制權，並將進行所有最終購買交易。亞馬遜於 12 月在美國推出了汽車市場",
       "originalTitle": "Amazon to launch Amazon Autos in UK in early 2027 in first expansion beyond US",
       "originalSummary": "Amazon ( AMZN , Financials ) said Wednesday it will expand its online vehicle marketplace to the United Kingdom in early 2027, the service's first expansion beyond the United States.Hyundai Motor will be among the first partners, offering a range of new and used electric, hybrid and petrol cars, including its IONIQ 3, IONIQ 5, KONA and i20 models.Vertu Motors, the British car dealer, will also list used cars on the site.Customers will be able to search for vehicles, see upfront pricing, reserve cars, get indicative trade-in valuations and look at financing alternatives on Amazon's UK site.Dealers participating will retain control of vehicle pricing and will conduct all final purchase transactions.Amazon launched its car marketplace in the US in December 2024 and has since expanded the service to over 150 cities.Amazon's e-commerce business is branching out internationally into another big consumer spending category but retaining agreements with existing auto dealerships.The corporation did not provide financial predictions for the British market.Amazon said it intends to announce more auto brands and dealership partners in the coming months, ahead of an expected debut.",
       "url": "https://finance.yahoo.com/small-business/articles/amazon-launch-online-car-sales-130130091.html",
@@ -9074,10 +9086,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Amazon ( AMZN , Financials ) said Wednesday it will expand its online vehicle marketplace to the United Kingdom in early 2027, the service's first expansion beyond the United States.Hyundai Motor will be among the first partners, offering a range of new and used electric, hybrid and petrol cars, including its IONIQ 3, IONIQ 5, KONA and i20 models.Vertu Motors, the British car dealer, will also list used cars on the site.Customers will be able to search for vehicles, see upfront pricing, reserve cars, get indicative trade-in valuations and look at financing alternatives on Amazon's UK site.Dealers participating will retain control of vehicle pricing and will conduct all final purchase transactions.Amazon launche",
+        "event": "亞馬遜（AMZN，財經）週三表示，將於 2027 年初將其線上汽車市場擴展到英國，這是該服務首次擴展到美國以外的地區。現代汽車將成為首批合作夥伴之一，提供一系列新車和二手電動、混合動力和汽油車，包括 IONIQ 3、IONIQ 5、KONA 和 i20 車型。英國汽車經銷商 Vertu Motors 也將在該網站上列出二手車。客戶將能夠在亞馬遜英國網站上搜尋車輛、查看前期定價、預訂汽車、獲取指示性以舊換新估值並查看融資替代方案。參與的經銷商將保留對車輛定價的控制權，並將進行所有最終購買交易。亞馬遜於 12 月在美國推出了汽車市場",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Amazon ( AMZN , Financials ) said Wednesday it will expand its online vehicle marketplace to the United Kingdom in early 2027, the service's first expansion beyond the United States.Hyundai Motor will be among the first partners, offering a range of new and used electric, hybrid and petrol cars, including its IONIQ 3, IONIQ 5, KONA and i20 models.Vertu Motors, the British car dealer, will also list used cars on the site.Customers will be able to search for vehicles, see upfront pricing, reserve cars, get indicative trade-in valuations and look at financi",
+        "stance": "亞馬遜（AMZN，財經）週三表示，將於 2027 年初將其線上汽車市場擴展到英國，這是該服務首次擴展到美國以外的地區。現代汽車將成為首批合作夥伴之一，提供一系列新車和二手電動、混合動力和汽油車，包括 IONIQ 3、IONIQ 5、KONA 和 i20 車型。英國汽車經銷商 Vertu Motors 也將在該網站上列出二手車。客戶將能夠在亞馬遜英國網站上搜尋車輛、查看前期定價、預訂汽車、獲取指示性以舊換新估值並查看融資替代方案。參與的經銷商將保留對車輛定價的控制權，並將進行所有最終購買交易。亞馬遜於 12 月在美國推出了汽車市場",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -9091,7 +9103,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "馬來西亞航空集團承諾訂購多達 16 架波音 787 夢幻客機",
-      "summary": "The 787-10 will be Malaysia Airlines' next flagship, modernizing its widebody fleet Country's first 787 operator will support rising travel demand in fastest-growing commercial aviation market KUALA LUMPUR, Malaysia, Nov. 25, 2026 /PRNewswire/ -- Boeing [NYSE: BA] and Malaysia Aviation Group (MAG) today announced the airline group will place its first-ever 787 Dreamliner order, selecting the largest variant of the fuel-efficient widebody family. Once finalized, the purchase of 10 787-10 airplanes, with opportunity to acquire six more, will support Malaysia Airlines' long-haul fleet modernization and international expansion.",
+      "summary": "787-10 將成為馬來西亞航空的下一款旗艦機型，對其寬體機隊進行現代化改造該國首家 787 運營商將支持增長最快的商業航空市場不斷增長的旅行需求馬來西亞吉隆坡，2026 年 11 月 25 日 /美通社/股票航空集團公司 (MBA) 今天宣布。夢想飛機訂單，選擇省油寬體系列中最大的型號。一旦最終確定，購買 10 787-10 飛機，並有機會再購買六架，將支持馬來西亞航空公司的長途機隊現代化和國際擴張。",
       "originalTitle": "Malaysia Aviation Group Commits to Order up to 16 Boeing 787 Dreamliner Jets",
       "originalSummary": "The 787-10 will be Malaysia Airlines' next flagship, modernizing its widebody fleet Country's first 787 operator will support rising travel demand in fastest-growing commercial aviation market KUALA LUMPUR, Malaysia, Nov. 25, 2026 /PRNewswire/ -- Boeing [NYSE: BA] and Malaysia Aviation Group (MAG) today announced the airline group will place its first-ever 787 Dreamliner order, selecting the largest variant of the fuel-efficient widebody family. Once finalized, the purchase of 10 787-10 airplanes, with opportunity to acquire six more, will support Malaysia Airlines' long-haul fleet modernization and international expansion.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/malaysia-aviation-group-commits-order-054800332.html",
@@ -9107,10 +9119,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "The 787-10 will be Malaysia Airlines' next flagship, modernizing its widebody fleet Country's first 787 operator will support rising travel demand in fastest-growing commercial aviation market KUALA LUMPUR, Malaysia, Nov. 25, 2026 /PRNewswire/ -- Boeing [NYSE: BA] and Malaysia Aviation Group (MAG) today announced the airline group will place its first-ever 787 Dreamliner order, selecting the largest variant of the fuel-efficient widebody family. Once finalized, the purchase of 10 787-10 airplanes, with opportunity to acquire six more, will support Malaysia Airlines' long-haul fleet modernization and international expansion.",
+        "event": "787-10 將成為馬來西亞航空的下一款旗艦機型，對其寬體機隊進行現代化改造該國首家 787 運營商將支持增長最快的商業航空市場不斷增長的旅行需求馬來西亞吉隆坡，2026 年 11 月 25 日 /美通社/股票航空集團公司 (MBA) 今天宣布。夢想飛機訂單，選擇省油寬體系列中最大的型號。一旦最終確定，購買 10 787-10 飛機，並有機會再購買六架，將支持馬來西亞航空公司的長途機隊現代化和國際擴張。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "The 787-10 will be Malaysia Airlines' next flagship, modernizing its widebody fleet Country's first 787 operator will support rising travel demand in fastest-growing commercial aviation market KUALA LUMPUR, Malaysia, Nov.",
+        "stance": "787-10 將成為馬來西亞航空的下一款旗艦機型，對其寬體機隊進行現代化改造該國首家 787 運營商將支持增長最快的商業航空市場不斷增長的旅行需求馬來西亞吉隆坡，2026 年 11 月 25 日 /美通社/股票航空集團公司 (MBA) 今天宣布。夢想飛機訂單，選擇省油寬體系列中最大的型號。一旦最終確定，購買 10 787-10 飛機，並有機會再購買六架，將支持馬來西亞航空公司的長途機隊現代化和國際擴張。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -9445,7 +9457,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "擬議中的台積電位於布拉索斯縣的晶片工廠可能是多個工廠中的第一個",
-      "summary": "DR. C.C. Wei of TSMC (Getty)Taiwan-based TSMC is sizing up a slice of land in Aggieland to build a $23 billion chipmaking plant. TSMC tipped their hand through a Texas Jobs, Energy, Technology and Innovation program application that revealed some details for the proposed campus.",
+      "summary": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
       "originalTitle": "Proposed TSMC chip plant in Brazos County could be first of several",
       "originalSummary": "DR. C.C. Wei of TSMC (Getty)Taiwan-based TSMC is sizing up a slice of land in Aggieland to build a $23 billion chipmaking plant. TSMC tipped their hand through a Texas Jobs, Energy, Technology and Innovation program application that revealed some details for the proposed campus. TSMC estimates that the proposed semiconductor manufacturing plant in College Station will generate $64 billion over a four decade operating period, according to the Houston Business Journal, who cited the application. I",
       "url": "https://finance.yahoo.com/technology/articles/tsmc-eyes-3k-acre-aggieland-192901231.html",
@@ -9462,7 +9474,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "DR. C.C. Wei of TSMC (Getty)Taiwan-based TSMC is sizing up a slice of land in Aggieland to build a $23 billion chipmaking plant. TSMC tipped their hand through a Texas Jobs, Energy, Technology and Innovation program application that revealed some details for the proposed campus.",
+        "event": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "numbers": [
           "$23 billion",
           "$64 billion",
@@ -9470,7 +9482,7 @@
           "64 billion"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "DR. C.C.",
+        "stance": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -9484,7 +9496,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "Google 提議為 AEP 俄亥俄州項目中的 ATT 支付 1000 萬美元",
-      "summary": "Ohio Power Company and Google affiliate Cardinal Power LLC jointly seek approval from Ohio regulators for a customer-funded transmission project utilizing advanced transmission technologies (ATTs) to help accelerate the availability of already contracted capacity to serve Google’s CLB Data Center expansion. According to the utility’s Nov. 19 filing with the Public Utilities Commission of Ohio (PUCO), the proposal aims to help meet central Ohio’s growing energy needs while lowering transmission-related costs and improving reliability for customers. Under the proposal, Google would fund the additional cost of ATT, allowing Ohio Power to increase local grid capacity while delivering customer benefits without increasing costs for customers.",
+      "summary": "俄亥俄州電力公司和 Google 附屬公司 Cardinal Power LLC 聯合尋求俄亥俄州監管機構批准一項由客戶資助的輸電項目，該項目利用先進的傳輸技術 (ATT)，以幫助加快現有合約容量的可用性，為 Google 的 CLB 資料中心擴建提供服務。根據該公用事業公司 11 月 19 日向俄亥俄州公用事業委員會 (PUCO) 提交的文件，該提案旨在幫助滿足俄亥俄州中部不斷增長的能源需求，同時降低與傳輸相關的成本並提高客戶的可靠性。根據該提案，Google將為 ATT 的額外成本提供資金，使俄亥俄電力公司能夠增加當地電網容量，同時在不增加客戶成本的情況下為客戶帶來利益。",
       "originalTitle": "Google Proposes to Pay $10M for ATTs in AEP Ohio Project",
       "originalSummary": "Ohio Power Company and Google affiliate Cardinal Power LLC jointly seek approval from Ohio regulators for a customer-funded transmission project utilizing advanced transmission technologies (ATTs) to help accelerate the availability of already contracted capacity to serve Google’s CLB Data Center expansion. According to the utility’s Nov. 19 filing with the Public Utilities Commission of Ohio (PUCO), the proposal aims to help meet central Ohio’s growing energy needs while lowering transmission-related costs and improving reliability for customers. Under the proposal, Google would fund the additional cost of ATT, allowing Ohio Power to increase local grid capacity while delivering customer benefits without increasing costs for customers. The investment also would support central Ohio’s growth by increasing available grid capacity to meet rising energy demand. Specifically, the proposed arrangement with Google would establish a first-of-its-kind framework under which Google would fund the full incremental cost of deploying ATTs on an existing transmission circuit. Under the proposed arrangement, Google would fund approximately $10 million associated with replacing standard aluminum conductor steel reinforced conductors with aluminum conductor composite core advanced conductors on portions of the Beatty Road-Canal Street and Cyprus-Parsons 138 kV transmission facilities. “Because the advanced conductors create new capacity, Ohio Power will accelerate the availability on the same circuit of 24 MW of previously contracted capacity under an existing Electric Service Agreement entered into under the company’s Data Center Tariff,” the filing says. “The remaining capacity under the agreement will continue to depend on a planned 765 kV transmission buildout approved by PJM Interconnection.” If approved, the project would upgrade approximately 15 miles of existing transmission lines in the Columbus area using advanced power line technology capable of carrying more electricity over existing infrastructure in that corridor. The upgrade would strengthen reliability and make more efficient use of the existing grid, according to Ohio Power, which said some of the key benefits include increasing available grid capacity to serve potential future development in the area, such as new homes, businesses, and expanding industries, and improving reliability through upgrades to local existing transmission infrastructure. Another benefit is that the proposed arrangement would demonstrate how growing electricity demand can help create efficiencies and customer benefits for existing Ohio Power customers, the filing says.",
       "url": "https://dailyenergyinsider.com/news/54557-ohio-power-google-affiliate-propose-partnership-to-meet-growing-energy-needs/",
@@ -9502,7 +9514,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Ohio Power Company and Google affiliate Cardinal Power LLC jointly seek approval from Ohio regulators for a customer-funded transmission project utilizing advanced transmission technologies (ATTs) to help accelerate the availability of already contracted capacity to serve Google’s CLB Data Center expansion. According to the utility’s Nov. 19 filing with the Public Utilities Commission of Ohio (PUCO), the proposal aims to help meet central Ohio’s growing energy needs while lowering transmission-related costs and improving reliability for customers. Under the proposal, Google would fund the additional cost of ATT, allowing Ohio Power to increase local grid capacity while delivering customer benefits without incre",
+        "event": "俄亥俄州電力公司和 Google 附屬公司 Cardinal Power LLC 聯合尋求俄亥俄州監管機構批准一項由客戶資助的輸電項目，該項目利用先進的傳輸技術 (ATT)，以幫助加快現有合約容量的可用性，為 Google 的 CLB 資料中心擴建提供服務。根據該公用事業公司 11 月 19 日向俄亥俄州公用事業委員會 (PUCO) 提交的文件，該提案旨在幫助滿足俄亥俄州中部不斷增長的能源需求，同時降低與傳輸相關的成本並提高客戶的可靠性。根據該提案，Google將為 ATT 的額外成本提供資金，使俄亥俄電力公司能夠增加當地電網容量，同時在不增加客戶成本的情況下為客戶帶來利益。",
         "numbers": [
           "$10M",
           "$10 million",
@@ -9510,7 +9522,7 @@
           "10 million"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Ohio Power Company and Google affiliate Cardinal Power LLC jointly seek approval from Ohio regulators for a customer-funded transmission project utilizing advanced transmission technologies (ATTs) to help accelerate the availability of already contracted capacity to serve Google’s CLB Data Center expansion. Under the proposal, Google would fund the additional cost of ATT, allowing Ohio Power to increase local grid capacity while delivering customer benefits without increasing costs for customers.",
+        "stance": "俄亥俄州電力公司和 Google 附屬公司 Cardinal Power LLC 聯合尋求俄亥俄州監管機構批准一項由客戶資助的輸電項目，該項目利用先進的傳輸技術 (ATT)，以幫助加快現有合約容量的可用性，為 Google 的 CLB 資料中心擴建提供服務。根據該公用事業公司 11 月 19 日向俄亥俄州公用事業委員會 (PUCO) 提交的文件，該提案旨在幫助滿足俄亥俄州中部不斷增長的能源需求，同時降低與傳輸相關的成本並提高客戶的可靠性。根據該提案，Google將為 ATT 的額外成本提供資金，使俄亥俄電力公司能夠增加當地電網容量，同時在不增加客戶成本的情況下為客戶帶來利益。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "合作金額、出貨時程與實際營收貢獻",
@@ -9858,7 +9870,7 @@
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
       "title": "HPE 給予的前景低於最樂觀的預期",
-      "summary": "Fiscal fourth-quarter revenue climbed 50% year-over-year to $14.5 billion, topping Wall Street estimates of $14.3 billion. HPE projected Q1 revenue outlook between $14 billion to $14.6 billion, marginally lower than the highest Wall Street estimates of $14.7 billion. The cloud infrastructure firm lifted its fiscal 2027 revenue outlook to as high as $63.1 billion.",
+      "summary": "第四財季營收年增 50%，達到 145 億美元，超過華爾街預期的 143 億美元。 HPE預計第一季營收前景在140億美元至146億美元之間，略低於華爾街最高預期的147億美元。這家雲端基礎設施公司將 2027 財年收入預期上調至 631 億美元。",
       "originalTitle": "HPE Gives Outlook That Falls Short of the Most Optimistic Estimates",
       "originalSummary": "Fiscal fourth-quarter revenue climbed 50% year-over-year to $14.5 billion, topping Wall Street estimates of $14.3 billion. HPE projected Q1 revenue outlook between $14 billion to $14.6 billion, marginally lower than the highest Wall Street estimates of $14.7 billion. The cloud infrastructure firm lifted its fiscal 2027 revenue outlook to as high as $63.1 billion.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-drops-8-hours-001026553.html",
@@ -9875,7 +9887,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Fiscal fourth-quarter revenue climbed 50% year-over-year to $14.5 billion, topping Wall Street estimates of $14.3 billion. HPE projected Q1 revenue outlook between $14 billion to $14.6 billion, marginally lower than the highest Wall Street estimates of $14.7 billion. The cloud infrastructure firm lifted its fiscal 2027 revenue outlook to as high as $63.1 billion.",
+        "event": "第四財季營收年增 50%，達到 145 億美元，超過華爾街預期的 143 億美元。 HPE預計第一季營收前景在140億美元至146億美元之間，略低於華爾街最高預期的147億美元。這家雲端基礎設施公司將 2027 財年收入預期上調至 631 億美元。",
         "numbers": [
           "$14.5 billion",
           "$14.3 billion",
@@ -9883,7 +9895,7 @@
           "$14.6 billion"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "HPE projected Q1 revenue outlook between $14 billion to $14.6 billion, marginally lower than the highest Wall Street estimates of $14.7 billion.",
+        "stance": "第四財季營收年增 50%，達到 145 億美元，超過華爾街預期的 143 億美元。 HPE預計第一季營收前景在140億美元至146億美元之間，略低於華爾街最高預期的147億美元。這家雲端基礎設施公司將 2027 財年收入預期上調至 631 億美元。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -10073,7 +10085,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "波音公司贏得 74 億美元的中國訂單，這是多年來最大的採購",
-      "summary": "Boeing ( BA , Financials ) on landed a deal to sell 50 Boeing 737-8 jets to China Southern Airlines' Xiamen Airlines for a total list price of around $7.4 billion.China Southern reported the deal in a stock exchange filing, saying the effective acquisition price would be lower because Boeing gave a large reduction.Deliveries of the aircraft are expected to be in stages from 2031 to 2034, pending clearance from shareholders and the Chinese government.The deal followed a pledge by China to buy 200 planes at a summit between U.S. President Donald Trump and Chinese President Xi Jinping in May.",
+      "summary": "波音公司（BA，金融股）達成協議，以總標價約 74 億美元的價格向中國南方航空旗下廈門航空出售 50 架波音 737-8 噴射機。南航在證券交易所備案文件中報告了該交易，表示由於波音大幅降價，有效收購價格將會較低。飛機的交付預計將於 2031 年至 2034 年分階段進行，並有待股東和中國政府的批准。該交易是在中國承諾購買之後進行的。 5 月，200 架飛機出席美國總統川普和中國國家主席習近平的峰會。",
       "originalTitle": "Boeing Wins $7.4 Billion Order in Biggest China Buy in Years",
       "originalSummary": "Boeing ( BA , Financials ) on landed a deal to sell 50 Boeing 737-8 jets to China Southern Airlines' Xiamen Airlines for a total list price of around $7.4 billion.China Southern reported the deal in a stock exchange filing, saying the effective acquisition price would be lower because Boeing gave a large reduction.Deliveries of the aircraft are expected to be in stages from 2031 to 2034, pending clearance from shareholders and the Chinese government.The deal followed a pledge by China to buy 200 planes at a summit between U.S. President Donald Trump and Chinese President Xi Jinping in May. But the filing did not say whether the latest order was part of that pledge.Trump stated China would order another 250 Boeing planes but Chinese authorities have not confirmed any more orders.China Southern said the purchase will help Xiamen Airlines strengthen its fleet and expand at the new Xiamen Xiang'an International Airport.The deal comes as Boeing looks to repair its reputation in China after nearly a decade without a big order from the country.Investors will be looking for regulatory approvals and possibly more orders for planes from Chinese carriers.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-7-4-billion-121958921.html",
@@ -10090,7 +10102,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Boeing ( BA , Financials ) on landed a deal to sell 50 Boeing 737-8 jets to China Southern Airlines' Xiamen Airlines for a total list price of around $7.4 billion.China Southern reported the deal in a stock exchange filing, saying the effective acquisition price would be lower because Boeing gave a large reduction.Deliveries of the aircraft are expected to be in stages from 2031 to 2034, pending clearance from shareholders and the Chinese government.The deal followed a pledge by China to buy 200 planes at a summit between U.S. President Donald Trump and Chinese President Xi Jinping in May.",
+        "event": "波音公司（BA，金融股）達成協議，以總標價約 74 億美元的價格向中國南方航空旗下廈門航空出售 50 架波音 737-8 噴射機。南航在證券交易所備案文件中報告了該交易，表示由於波音大幅降價，有效收購價格將會較低。飛機的交付預計將於 2031 年至 2034 年分階段進行，並有待股東和中國政府的批准。該交易是在中國承諾購買之後進行的。 5 月，200 架飛機出席美國總統川普和中國國家主席習近平的峰會。",
         "numbers": [
           "$7.4 Billion",
           "$7.4 billion",
@@ -10098,7 +10110,7 @@
           "7.4 billion"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Boeing ( BA , Financials ) on landed a deal to sell 50 Boeing 737-8 jets to China Southern Airlines' Xiamen Airlines for a total list price of around $7.4 billion.China Southern reported the deal in a stock exchange filing, saying the effective acquisition price would be lower because Boeing gave a large reduction.Deliveries of the aircraft are expected to be in stages from 2031 to 2034, pending clearance from shareholders and the Chinese government.The deal followed a pledge by China to buy 200 planes at a summit between U.S. President Donald Trump and ",
+        "stance": "波音公司（BA，金融股）達成協議，以總標價約 74 億美元的價格向中國南方航空旗下廈門航空出售 50 架波音 737-8 噴射機。南航在證券交易所備案文件中報告了該交易，表示由於波音大幅降價，有效收購價格將會較低。飛機的交付預計將於 2031 年至 2034 年分階段進行，並有待股東和中國政府的批准。該交易是在中國承諾購買之後進行的。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -10112,7 +10124,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "AMKOR Technology Inc. (AMKR) 新聞、文章、活動和最新動態",
-      "summary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article.",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "AMKOR Technology Inc. (AMKR) News, Articles, Events & Latest Updates",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4972197-amkor-technology-stock-is-down-but-the-bull-case-is-stronger",
@@ -10129,10 +10141,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article.",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions.",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -10174,7 +10186,7 @@
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
       "title": "由於投資人看到資料中心設備需求上升，Vertiv 股價下跌",
-      "summary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":106287822,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"NA\",\"additionalSectionContentFormattedFull\":\"NA\",\"authorFormatted\":\"steve grasso\",\"authorFormattedFull\":\"steve grasso\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:15:12+0000\",\"datePublished\":\"2026-11-24T19:15:12+0000\",\"description\":\"Investor Steve Grasso sees a buying opportunity in Vertiv after a sharp sell-off driven by concerns over data center construction",
+      "summary": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\ 「oldValue\\」：106287822、\\「newValue\\」：\\「\\」}」}、「additionalSectionContentFormatted」：「NA」、「additionalSectionContentFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"aFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"a uthorFormattedFull\":\"史蒂夫草\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:15:12+000 0\",\"datePublished\":\"2026-11-24T19:15:12+0000\",\"description\":\"投資者史蒂夫·格拉索（Steve Grasso）在資料中心建設擔憂引發的大幅拋售之後看到了維諦技術（Vertiv）的買入機會",
       "originalTitle": "Vertiv shares slide as investor sees upside in data center equipment demand",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":106287822,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"NA\",\"additionalSectionContentFormattedFull\":\"NA\",\"authorFormatted\":\"steve grasso\",\"authorFormattedFull\":\"steve grasso\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:15:12+0000\",\"datePublished\":\"2026-11-24T19:15:12+0000\",\"description\":\"Investor Steve Grasso sees a buying opportunity in Vertiv after a sharp sell-off driven by concerns over data center construction restrictions.\",\"expires\":null,\"headline\":\"Investors are fleeing this data center stock. I see an opportunity\",\"id\":108556603,\"liveURL\":\"\\u002F2026\\u002F11\\u002F24\\u002Finvestors-are-fleeing-this-data-center-stock-i-see-an-opportunity.html\",\"native\":false,\"pageName\":\"108556603|2026\\u002F11\\u002F24\\u002Finvestors-are-fleeing-this-data-center-stock-i-see-an-opportunity\",\"premium\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"markets|steve grasso|vertiv holdings|arts and entert|personal financ\",\"relatedTagsFilteredFormattedFull\":\"markets|steve grasso|vertiv holdings co|arts and entertainment|personal finance\",\"sectionHierarchyFormatted\":\"pro home|cnbc pro|pro picks\",\"sectionHierarchyFormattedFull\":\"pro home|cnbc pro|pro picks\",\"seoTitle\":\"Investors are fleeing this data center stock. I see an opportunity\",\"shortDateFirstPublished\":\"11\\u002F24\\u002F2026\",\"shortDateLastPublished\":\"11\\u002F24\\u002F2026\",\"shortDatePublished\":\"11\\u002F24\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4zFHMHW\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4iZesXV\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jafPBH\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4l8rpjs\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jdtiZO\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4ku74oz\"}],\"slug\":\"Investors are fleeing this data center stock. I see an opportunity\",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"Investors are fleeing this data center stock. I see an opportunity\",\"tagNameFormatted\":\"investors are f\",\"tagNameFormattedFull\":\"investors are fleeing this data center stock i see an opportunity\",\"template\":\"Regular Article\",\"timeToReadInMinutes\":4,\"title\":\"Investors are fleeing this data center stock. I see an opportunity\",\"shortestHeadline\":null,\"type\":\"cnbcnewsstory\",\"url\":\"https:\\u002F\\u002Fwww.cnbc.com\\u002F2026\\u002F11\\u002F24\\u002Finvestors-are-fleeing-this-data-center-stock-i-see-an-opportunity.html\",\"canonicalUrlOverride\":null,\"vcpsId\":null,\"additionalSectionContent\":[],\"author\":[{\"id\":101247410,\"image\":\"https:\\u002F\\u002Fimage.cnbcfm.com\\u002Fapi\\u002Fv1\\u00",
       "url": "https://www.cnbc.com/2026/11/24/investors-are-fleeing-this-data-center-stock-i-see-an-opportunity.html",
@@ -10191,10 +10203,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":106287822,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"NA\",\"additionalSectionContentFormattedFull\":\"NA\",\"authorFormatted\":\"steve grasso\",\"authorFormattedFull\":\"steve grasso\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:15:12+0000\",\"datePublished\":\"2026-11-24T19:15:12+0000\",\"description\":\"Investor Steve Grasso sees a buying opportunity in Vertiv after a sharp sell-off driven by",
+        "event": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\ 「oldValue\\」：106287822、\\「newValue\\」：\\「\\」}」}、「additionalSectionContentFormatted」：「NA」、「additionalSectionContentFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"aFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"a uthorFormattedFull\":\"史蒂夫草\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:15:12+000 0\",\"datePublished\":\"2026-11-24T19:15:12+0000\",\"description\":\"投資者史蒂夫·格拉索（Steve Grasso）在資料中心建設擔憂引發的大幅拋售之後看到了維諦技術（Vertiv）的買",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "var __CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":106287822,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"NA\",\"additionalSectionContentFormattedFull\":\"NA\",\"authorFormatted\":\"steve grasso\",\"authorFormattedFull\":\"steve grasso\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-11-24T19:15:12+0000\",\"dateLastPublished\":\"2026-11-24T19:",
+        "stance": "變數__CNBC_META_DATA={\"layout\":[],\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\ 「oldValue\\」：106287822、\\「newValue\\」：\\「\\」}」}、「additionalSectionContentFormatted」：「NA」、「additionalSectionContentFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"aFormattedFull」：「NA」、「authorFormatted」：「史蒂夫格拉索\",\"a uthorFormattedFull\":\"史蒂夫草\",\"品牌\":\"cnbc\",\"顏色\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublis hed\":\"2026-11-24T19:15:12+0000\",\"date",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -11518,7 +11530,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "南航訂購 50 架飛機，這是波音近十年來最大的中國交易",
-      "summary": "Boeing Co (NYSE:BA, XETRA:BCO) secured a purchase commitment from Xiamen Airlines for 50 737-8 Max jets, its largest sale to a Chinese carrier since 2017, Bloomberg reported. Xiamen Airlines said in an exchange filing Tuesday the order covers only 737-8 Max jets and carries a combined list...",
+      "summary": "根據彭博社報道，波音公司（NYSE：BA，XETRA：BCO）獲得了廈門航空購買 50 架 737-8 Max 噴射機的承諾，這是自 2017 年以來向中國航空公司出售的最大訂單。廈門航空週二在一份交易所備案文件中表示，該訂單僅涵蓋 737-8 Max 噴射機，並包含一份合併清單...",
       "originalTitle": "China Southern orders 50 jets in Boeing's biggest China deal in nearly a decade",
       "originalSummary": "Boeing Co (NYSE:BA, XETRA:BCO) secured a purchase commitment from Xiamen Airlines for 50 737-8 Max jets, its largest sale to a Chinese carrier since 2017, Bloomberg reported. Xiamen Airlines said in an exchange filing Tuesday the order covers only 737-8 Max jets and carries a combined list...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-largest-china-airline-165800657.html",
@@ -11534,10 +11546,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Boeing Co (NYSE:BA, XETRA:BCO) secured a purchase commitment from Xiamen Airlines for 50 737-8 Max jets, its largest sale to a Chinese carrier since 2017, Bloomberg reported. Xiamen Airlines said in an exchange filing Tuesday the order covers only 737-8 Max jets and carries a combined list...",
+        "event": "根據彭博社報道，波音公司（NYSE：BA，XETRA：BCO）獲得了廈門航空購買 50 架 737-8 Max 噴射機的承諾，這是自 2017 年以來向中國航空公司出售的最大訂單。廈門航空週二在一份交易所備案文件中表示，該訂單僅涵蓋 737-8 Max 噴射機，並包含一份合併清單...",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Xiamen Airlines said in an exchange filing Tuesday the order covers only 737-8 Max jets and carries a combined list...",
+        "stance": "根據彭博社報道，波音公司（NYSE：BA，XETRA：BCO）獲得了廈門航空購買 50 架 737-8 Max 噴射機的承諾，這是自 2017 年以來向中國航空公司出售的最大訂單。廈門航空週二在一份交易所備案文件中表示，該訂單僅涵蓋 737-8 Max 噴射機，並包含一份合併清單...",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -11705,7 +11717,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "Aehr Test Systems (AEHR) 股票在提高指導後可能被高估",
-      "summary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+      "summary": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
       "originalTitle": "Aehr Test Systems (AEHR) Stock Could Be Overvalued After Raised Guidance",
       "originalSummary": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-aehr-stock-080912451.html",
@@ -11722,10 +11734,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Aehr Test Systems has delivered a powerful five year share price run, yet the recent pullback and sector volatility raise a simple question for investors who care about fundamentals. Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "event": "Aehr Test Systems 的股價在五年來表現強勁，但最近的回檔和產業波動給關心基本面的投資者提出了一個簡單的問題。 Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Is the current valuation of Aehr Test Systems stock still in step with what the business is generating in sales today and what the market expects those sales to support over time?",
+        "stance": "Aehr Test Systems 股票的當前估值是否仍與該業務當前的銷售以及市場預期這些銷售隨著時間的推移將支持的水平保持一致？",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "下一季／全年財測是否再次上修或下修",
@@ -12563,7 +12575,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "Symbotic (NASDAQ:SYM) 第四季營收符合預期，每股盈餘超出預期，指引接近共識",
-      "summary": "Symbotic Inc.（SYM）公佈的季度收益為每股 0.17 美元，超過 Zacks 每股 0.16 美元的共識預期。相比之下，一年前每股收益為 0.53 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Symbotic Inc. (SYM) came out with quarterly earnings of $0.17 per share, beating the Zacks Consensus Estimate of $0.16 per share. This compares to earnings of $0.53 per share a year ago. These figures are adjusted for non-recurring items.",
       "originalTitle": "Symbotic (NASDAQ:SYM) Q4 Revenue In Line, EPS Beats as Guidance Tracks Near Consensus",
       "originalSummary": "Symbotic Inc. (SYM) came out with quarterly earnings of $0.17 per share, beating the Zacks Consensus Estimate of $0.16 per share. This compares to earnings of $0.53 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +6.25%. A quarter ago, it was expected that this company would post earnings of $0.12 per share when it actually produced earnings of $0.09, delivering a surprise of -25%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/symbotic-inc-sym-surpasses-q4-211502082.html",
@@ -12579,7 +12591,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Symbotic Inc.（SYM）公佈的季度收益為每股 0.17 美元，超過 Zacks 每股 0.16 美元的共識預期。相比之下，一年前每股收益為 0.53 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Symbotic Inc. (SYM) came out with quarterly earnings of $0.17 per share, beating the Zacks Consensus Estimate of $0.16 per share. This compares to earnings of $0.53 per share a year ago. These figures are adjusted for non-recurring items.",
         "numbers": [
           "$0.17",
           "$0.16",
@@ -12587,7 +12599,7 @@
           "$0.12"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Symbotic Inc.（SYM）公佈的季度收益為每股 0.17 美元，超過 Zacks 每股 0.16 美元的共識預期。相比之下，一年前每股收益為 0.53 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "Symbotic Inc. (SYM) came out with quarterly earnings of $0.17 per share, beating the Zacks Consensus Estimate of $0.16 per share.",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -14381,7 +14393,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 股價較最高點下跌 68%，剛贏得歐洲太空總署飛行員稱號。以下是 1,000 美元的投資現在是否有意義。",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛透露了他們認為最適合投資者立即購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
       "originalTitle": "Planet Labs Is Down 68% From Its High and Just Won a European Space Agency Pilot. Here's Whether a $1,000 Investment Makes Sense Now.",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 719 %* — a market-crushing outperformance compared to 192 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 23, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/23/planet-labs-is-down-68-from-its-high-and-just-won/",
@@ -14398,7 +14410,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛透露了他們認為最適合投資者立即購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "numbers": [
           "$1,000",
           "68%",
@@ -14406,7 +14418,7 @@
           "192 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛透露了他們認為最適合投資者立即購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -15391,7 +15403,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通 (AVGO) 面臨大客戶 AI 晶片訂單被削減的報道",
-      "summary": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，Google正在縮減其大規模運算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
+      "summary": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，谷歌正在縮減其大規模計算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
       "originalTitle": "Broadcom (AVGO) Faces Reported AI Chip Order Cut From A Major Customer",
       "originalSummary": "Broadcom (NasdaqGS: AVGO) is reported to face reduced AI chip shipments to Google, affecting data center hardware supply. Google is understood to be scaling back orders for Broadcom AI accelerators used in its large scale computing infrastructure. Analysts are assessing how lower Google volumes might alter Broadcom's mix of AI related semiconductor revenue. This reported cut to Google's AI chip shipments from Broadcom is important to weigh against the rest of our Broadcom findings. Our analysis turns up 4 other big wins for Broadcom as well. You can also look across other companies exposed to AI infrastructure and see how their positioning compares today. 52 AI infrastructure stocks",
       "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-faces-reported-ai-150805371.html",
@@ -15408,10 +15420,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，Google正在縮減其大規模運算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
+        "event": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，谷歌正在縮減其大規模計算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，Google正在縮減其大規模運算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
+        "stance": "據報道，博通（NasdaqGS：AVGO）面臨向Google的人工智慧晶片出貨量減少，影響資料中心硬體供應。據了解，谷歌正在縮減其大規模計算基礎設施中使用的博通人工智慧加速器的訂單。分析師正在評估Google銷售的下降可能會如何改變博通的人工智慧相關半導體收入組合。據報道，博通公司對Google人工智慧晶片出貨量的削減對於衡量博通公司其他調查結果非常重要。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -16168,7 +16180,7 @@
       "group": "EV／AI／機器人",
       "tag": "利多",
       "title": "特斯拉推出 FSD v15，針對其最大的弱點，從標誌到坑洞",
-      "summary": "Tesla has started rolling out “Full Self-Driving” v15, and its list of improvements reads like a list of FSD’s biggest current weaknesses: sign detection, potholes, and speed handling in school zones. Tesla also claims “25x better handling of safety critical cases” and is adding a new live visualization that looks seriously impressive. If the driving improvements are as real as the visuals, this is a big update. Tesla is a transportation and energy company.",
+      "summary": "特斯拉已經開始推出「全自動駕駛」v15，其改進清單讀起來就像是 FSD 目前最大弱點的清單：標誌偵測、坑洞和學校區域的速度處理。特斯拉還聲稱“對安全關鍵案例的處理能力提高了 25 倍”，並添加了新的即時視覺化效果，看起來非常令人印象深刻。如果驾驶方面的改进和视觉效果一样真实，那么这就是一个重大更新。特斯拉是一家运输和能源公司。",
       "originalTitle": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
       "originalSummary": "Tesla has started rolling out “Full Self-Driving” v15, and its list of improvements reads like a list of FSD’s biggest current weaknesses: sign detection, potholes, and speed handling in school zones. Tesla also claims “25x better handling of safety critical cases” and is adding a new live visualization that looks seriously impressive. If the driving improvements are as real as the visuals, this is a big update. Tesla is a transportation and energy company. It… The Autopilot is Tesla's advanced assisted drivi…",
       "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/",
@@ -16185,10 +16197,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Tesla has started rolling out “Full Self-Driving” v15, and its list of improvements reads like a list of FSD’s biggest current weaknesses: sign detection, potholes, and speed handling in school zones. Tesla also claims “25x better handling of safety critical cases” and is adding a new live visualization that looks seriously impressive. If the driving improvements are as real as the visuals, this is a big update. Tesla is a transportation and energy company.",
+        "event": "特斯拉已經開始推出「全自動駕駛」v15，其改進清單讀起來就像是 FSD 目前最大弱點的清單：標誌偵測、坑洞和學校區域的速度處理。特斯拉還聲稱“對安全關鍵案例的處理能力提高了 25 倍”，並添加了新的即時視覺化效果，看起來非常令人印象深刻。如果驾驶方面的改进和视觉效果一样真实，那么这就是一个重大更新。特斯拉是一家运输和能源公司。",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "Tesla has started rolling out “Full Self-Driving” v15, and its list of improvements reads like a list of FSD’s biggest current weaknesses: sign detection, potholes, and speed handling in school zones. Tesla also claims “25x better handling of safety critical cases” and is adding a new live visualization that looks seriously impressive.",
+        "stance": "特斯拉已經開始推出「全自動駕駛」v15，其改進清單讀起來就像是 FSD 目前最大弱點的清單：標誌偵測、坑洞和學校區域的速度處理。特斯拉還聲稱“對安全關鍵案例的處理能力提高了 25 倍”，並添加了新的即時視覺化效果，看起來非常令人印象深刻。如果驾驶方面的改进和视觉效果一样真实，那么这就是一个重大更新。特斯拉是一家运输和能源公司。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -16288,7 +16300,7 @@
       "group": "太空／國防／無人系統",
       "tag": "利多",
       "title": "SpaceX 為國家偵察辦公室發射情報收集衛星",
-      "summary": "一枚獵鷹 9 號火箭準備從加州范登堡太空部隊基地的 4E 號航太發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
+      "summary": "一枚獵鷹 9 號火箭正準備從加州范登堡太空部隊基地的 4E 號航天發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
       "originalTitle": "SpaceX launches intelligence-gathering satellites for the National Reconnaissance Office",
       "originalSummary": "A Falcon 9 rocket stands poised to launch from the Space Launch Complex 4E at Vandenberg Space Force Base in California. File Photo: SpaceX Update Nov. 22, 8 a.m. EST (1300 UTC): SpaceX landed its booster at Landing Zone 4. SpaceX launched a batch of intelligence-gathering satellites to low Earth orbit on behalf of the National Reconnaissance Office on Sunday morning. Its Falcon 9 rocket took off from Vandenberg Space Force Base in California, smashing the pad turnaround record at the site by more than 23 hours. Liftoff from Space Launch Complex 4E at Vandenberg Space Force Base is scheduled for 4:23 a.m. PST (7:23 a.m. EST / 1223 UTC). It came 32 hours, 3 minutes, and 21 seconds after the launch of the USSF. The previous turnaround was set back in June at 55 hours, 48 minutes, and 21 seconds. Prior to Sunday morning, SpaceX’s overall pad turnaround record was 45 hours, set by back-to-back Starlink flights from Cape Canaveral Space Force Base in Florida in January. The mission, designated NROL-136, will add an undisclosed number of satellites to the NRO’s satellite constellation that it refers to as its proliferated architecture. This was the fourth such launch this year and the 15th to date. SpaceX launched the mission using the Falcon 9 first stage booster with the tail number B1097. This was its 14th flight following the launches of NROL-172, USSF-259, Transporter-17, Twilight, Sentinel-6B, and eight batches of Starlink satellites. Roughly 7.5 minutes after liftoff, B1097 touched down at Landing Zone 4, adjacent to the launch pad. This was the 38th landing at this site and the 680th Falcon booster landing to date.",
       "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/",
@@ -16305,10 +16317,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "一枚獵鷹 9 號火箭準備從加州范登堡太空部隊基地的 4E 號航太發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
+        "event": "一枚獵鷹 9 號火箭正準備從加州范登堡太空部隊基地的 4E 號航天發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "一枚獵鷹 9 號火箭準備從加州范登堡太空部隊基地的 4E 號航太發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
+        "stance": "一枚獵鷹 9 號火箭正準備從加州范登堡太空部隊基地的 4E 號航天發射場發射。文件照片：SpaceX 更新 11 月 22 日上午 8 點（美國東部標準時間 1300）：SpaceX 將其助推器降落在著陸區 4。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -19981,7 +19993,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "SpaceX 有一個沒人談論的 CoreWeave 問題",
-      "summary": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+      "summary": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
       "originalTitle": "SpaceX has a CoreWeave problem that no one is talking about",
       "originalSummary": "Key TakeawaysSpaceX sold $32 billion of debt backed by AI chips at yields above 8%, well above the rate under 6% CoreWeave got on an $8. 5 billion chip-backed loan in March.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-borrowed-under-6-against-103248378.html",
@@ -19999,7 +20011,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+        "event": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
         "numbers": [
           "$32 billion",
           "$8.",
@@ -20007,7 +20019,7 @@
           "6%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+        "stance": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
