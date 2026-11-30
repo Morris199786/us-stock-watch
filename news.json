@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 21:59 台灣時間",
+  "updatedAt": "2026-11-30 22:04 台灣時間",
   "historyUpdatedDate": "2026-11-30",
   "historyLastAttemptAt": "2026-11-29T16:02:01.678950+00:00",
   "historyItemCount": 800,
@@ -7,14 +7,49 @@
   "top10Count": 10,
   "items": [
     {
+      "ticker": "SPCX",
+      "group": "太空／國防／無人系統",
+      "tag": "題材",
+      "title": "隨著合併談判的進展，特斯拉股價上漲，SpaceX 股價下跌",
+      "summary": "Tesla stock rose in premarket trading Monday, while SpaceX slipped, after the Wall Street Journal reported that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+      "originalTitle": "Tesla stock rises, SpaceX shares slip as merger talks advance",
+      "originalSummary": "Tesla stock rose in premarket trading Monday, while SpaceX slipped, after the Wall Street Journal reported that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html",
+      "ts": "2026-11-30T13:59:50+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 4.8258003766478375,
+      "relatedTickers": [
+        "SPCX",
+        "TSLA"
+      ],
+      "eventType": "",
+      "score": 22.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Tesla stock rose in premarket trading Monday, while SpaceX slipped, after the Wall Street Journal reported that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+        "numbers": [],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "Tesla stock rose in premarket trading Monday, while SpaceX slipped, after the Wall Street Journal reported that merger talks between Elon Musk's two companies were advancing toward a possible agreement by year-end.",
+        "watch": [
+          "後續是否出現可量化的營收、毛利或訂單數據"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "ASTS",
       "group": "太空／國防／無人系統",
       "tag": "利空",
-      "title": "Barclays 下修 ASTS 目標價至 $30",
-      "summary": "",
+      "title": "Barclays 下修 ASTS 目標價至 $30（原 $92）",
+      "summary": "A dramatic reassessment of AST SpaceMobile (NASDAQ: ASTS) by Berenberg cut the firm’s price target from $92 to $30, one of the starkest single-day target reductions across Wall Street’s Friday research slate. Berenberg moved ASTS to Hold from Buy, explaining that its prior bullish rating had assumed a faster construction pace toward a constellation of 248 satellites, a timeline that has since slipped.",
       "originalTitle": "ASTS Upgraded by Barclays to Equal-Weight -- Price Target Cut to $30",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaVYtTDBRNjBpc2s3QTJfX1JKaU5pSmRVSXBlcFV1SlMwTHhZcGJJanVzeWZqV1N5WXQ2MGFKLWJiMENpc0JsNm1MWTBqMVhRZDc2NnQ2ZDM4MDlDVjFEdF81LXlvZG04S2FXaW1RN25IaU16WW9oeVh1WTJHemMxLV9ZZzNUNWQxMWR3MmhsLWNuaFBqRWQ5Q2J1dTdwcms0QmgwbQ?oc=5",
+      "originalSummary": "A dramatic reassessment of AST SpaceMobile (NASDAQ: ASTS) by Berenberg cut the firm’s price target from $92 to $30, one of the starkest single-day target reductions across Wall Street’s Friday research slate. Berenberg moved ASTS to Hold from Buy, explaining that its prior bullish rating had assumed a faster construction pace toward a constellation of 248 satellites, a timeline that has since slipped.",
+      "url": "https://www.foreignpolicyjournal.com/2026/11/29/satellite-delays-slash-ast-spacemobile-nasdaq-asts-target-by-two-thirds-as-hubspot-nasdaq-hubs-ceo-exit-triggers-downgrade/",
       "ts": "2026-11-30T13:49:35+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -23,34 +58,38 @@
           "broker": "Barclays",
           "analyst": "",
           "rating": "Equal-Weight",
-          "action": "",
-          "newTarget": "",
-          "oldTarget": "",
+          "action": "下修",
+          "newTarget": "$30",
+          "oldTarget": "$92",
           "reason": "",
           "reasonConfidence": "none",
           "targetTicker": "ASTS",
           "targetCompany": "AST SpaceMobile"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "ASTS"
       ],
       "eventType": "",
-      "score": 202.5,
+      "score": 205.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：AST SpaceMobile（ASTS）｜券商：Barclays｜評等：Equal-Weight｜調整原因：來源未提供具體理由",
-        "numbers": [],
+        "event": "被評級公司：AST SpaceMobile（ASTS）｜券商：Barclays｜動作：下修｜評等：Equal-Weight｜目標價：$30（原 $92）｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$92",
+          "$30"
+        ],
         "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
         "watch": [],
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "DELL",
@@ -192,6 +231,52 @@
       "top10Rank": null
     },
     {
+      "ticker": "MCHP",
+      "group": "類比／電源／功率／RF",
+      "tag": "題材",
+      "title": "Rosenblatt 重申 MCHP Buy",
+      "summary": "",
+      "originalTitle": "MCHP Maintained Buy by Rosenblatt, Price Target Held at $115",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3ZxSFFWeEh6X0ItMG85TW5PbHlUN0tfQXUwY00xYXRwWHdpdm1ERm1QZ3RvVHROa0U1bGFJcEx0TWR1U2ZobUFXUHpMVEliMzdSZER2cFY0dGR2OWcyN0NHQlN1N21jWm9xS1JseDg2am0zcnRNaVhBalZhSjYxamllR1Itakw2UmxkTHpCN2tJOE9lekMzbEdxVGotZw?oc=5",
+      "ts": "2026-11-30T13:43:33+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Rosenblatt",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "重申",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "Rosenblatt 維持 MCHP 買入評級，目標價維持在 115 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "MCHP",
+          "targetCompany": "Microchip"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "MCHP"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Microchip（MCHP）｜券商：Rosenblatt｜動作：重申｜評等：Buy｜調整原因：Rosenblatt 維持 MCHP 買入評級，目標價維持在 115 美元",
+        "numbers": [],
+        "why": "調整原因：Rosenblatt 維持 MCHP 買入評級，目標價維持在 115 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：Rosenblatt 維持 MCHP 買入評級，目標價維持在 115 美元",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "SPCX",
       "group": "太空／國防／無人系統",
       "tag": "利多",
@@ -318,8 +403,8 @@
         "takeaway": "調整原因：摩根士丹利維持SanDisk(SNDK.US)買入評級，維持目標價218美元",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "NVDA",
@@ -697,7 +782,7 @@
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
       "title": "Vertiv 股價較最高水準低 53%，而 Anthropic 計劃建立自己的資料中心。這就是我現在購買的原因。",
-      "summary": "儘管對人工智慧資料中心的需求持續加速，Vertiv Holdings (NYSE:VRT) 仍較 52 週高點下跌約 53%。與此同時，Claude 背後的公司 Anthropic（納斯達克股票代碼：ANT）於 11 月完成了其轟動一時的首次公開募股 (IPO)，並正在推行雄心勃勃的計劃來確保自己的計算基礎設施的安全。因此，Vertiv 可能處於一個有趣的位置來捕獲",
+      "summary": "",
       "originalTitle": "Vertiv Is 53% Below Its High While Anthropic Plans to Build Its Own Data Centers. Here’s Why I’d Buy Now.",
       "originalSummary": "Vertiv Holdings (NYSE:VRT) is down around 53% from its 52-week high, even as demand for artificial intelligence data centers continues to accelerate. Meanwhile, Anthropic (NASDAQ:ANT), the company behind Claude, completed its blockbuster initial public offering (IPO) in November and is pursuing ambitious plans to secure its own compute infrastructure. As a result, Vertiv could be in an interesting position to capture some of that demand as Anthropic ramps up its own data center build-out. Missed AI's \"Act 1\"? Act 2 Could Be 16x Bigger. Most investors think they missed the AI boat because they didn't buy Nvidia in 2005. But according to our analysts, we're only at the end of \"Act 1\"—the R&D phase. \"Act 2\" is the global rollout. Continue »",
       "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-53-below-high-while-131302740.html",
@@ -713,15 +798,15 @@
       ],
       "eventType": "跨公司事件",
       "score": 28.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "儘管對人工智慧資料中心的需求持續加速，Vertiv Holdings (NYSE:VRT) 仍較 52 週高點下跌約 53%。與此同時，Claude 背後的公司 Anthropic（納斯達克股票代碼：ANT）於 11 月完成了其轟動一時的首次公開募股 (IPO)，並正在推行雄心勃勃的計劃來確保自己的計算基礎設施的安全。因此，Vertiv 可能處於一個有趣的位置來捕獲",
+        "event": "儘管對人工智慧資料中心的需求持續加速，Vertiv Holdings (NYSE:VRT) 仍較 52 週高點下跌約 53%。因此，隨著 Anthropic 加強自己的資料中心建設力度，Vertiv 可能處於一個有趣的位置，可以抓住部分需求。錯過了 AI 的「第一幕」？大多數投資者認為他們錯過了人工智慧這艘船，因為他們在 2005 年沒有購買 Nvidia。",
         "numbers": [
           "53%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "儘管對人工智慧資料中心的需求持續加速，Vertiv Holdings (NYSE:VRT) 仍較 52 週高點下跌約 53%。與此同時，Claude 背後的公司 Anthropic（納斯達克股票代碼：ANT）於 11 月完成了其轟動一時的首次公開募股 (IPO)，並正在推行雄心勃勃的計劃來確保自己的計算基礎設施的安全。因此，Vertiv 可能處於一個有趣的位置來捕獲",
+        "stance": "儘管對人工智慧資料中心的需求持續加速，Vertiv Holdings (NYSE:VRT) 仍較 52 週高點下跌約 53%。與此同時，Claude 背後的公司 Anthropic（納斯達克股票代碼：ANT）於 11 月完成了其轟動一時的首次公開募股 (IPO)，並正在推行雄心勃勃的計劃來確保自己的計算基礎設施的安全。因此，隨著 Anthropic 加強自己的資料中心建設力度，Vertiv 可能處於一個有趣的位置，可以抓住部分需求。錯過了 AI 的「第一幕」？第二幕可能會大 16 倍。大多數投資者認為他們錯過了人工智慧這艘船，因為他們沒有在 2005 年購買 Nvidia。但根據我們的分析師的說法，我們僅處於「第一幕」（研發階段）的末尾。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -750,7 +835,7 @@
       ],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -801,6 +886,36 @@
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "利多",
+      "title": "Tom Lee表示，2027年是標準普爾500指數自2023年以來“實現兩位數漲幅的最佳機會”，預計明年將上漲20%",
+      "summary": "",
+      "originalTitle": "Tom Lee Says 2027 Has The ‘Best Odds Of A Double-Digit Gain’ For S&P 500 Since 2023, Sees 20% Rally Next Year",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOURYSDBHOEEybGtqSFpaX0llSFFoRXlmNWl3ZkV3LXNKU2JTeHJwUlJiQlRFcGh2ZkFHSTBjZ1BwSkRrWU0wNUpfcGdWM2pkLU9nMFM5d2V1SWxNZWZMSHRHT3lKNmhEZENESFVtMndFaS11M0tTckFOUHZsZGk5MjBXR0tRTGdRaldKYXZ3b0hzY1NWVGVFOUJKS2ViMERHUmxVTTZ0SFlSVzNheTFja0lOQTlWTGtYZkVfWFVmOWkwRVBmejFOYUNqRmg5aFAtdE1CM3RnN3hCcDlfR0Jia0lra250WnJfS1VzWDhvY0pmZGZXMzZ3YUJR?oc=5",
+      "ts": "2026-11-30T13:10:04+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 9.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1389,6 +1504,38 @@
       "top10Rank": 9
     },
     {
+      "ticker": "PLTR",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "BigBear.ai 與 Palantir：哪種國防 AI 股票比較安全？",
+      "summary": "",
+      "originalTitle": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
+      "originalSummary": "BigBear.ai and Palantir offer contrasting growth, profitability and valuation profiles. Which defense AI stock offers a better balance of risk and reward?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bigbear-ai-vs-palantir-defense-124700553.html",
+      "ts": "2026-11-30T12:47:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 5.244819365486886,
+      "relatedTickers": [
+        "PLTR"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "TSLA",
       "group": "EV／AI／機器人",
       "tag": "題材",
@@ -1531,6 +1678,38 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "2026 年亞馬遜網路星期一：最佳現場優惠即將結束",
+      "summary": "",
+      "originalTitle": "Amazon Cyber Monday 2026: Best live deals end soon",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PZmV5eGpiY0tGT25nY1g3anY4aWV4OW0tUUpPTGxXNHRncW5ZRlRzNVBLLTBEQzVPdjd5S3Zrc2ZVcmRMQ3RqbldjZERfcHUwTk1fdWYxcTB6X04zVVRKN0VzYkxuS3VqYVY0aTdIN01aa3Mx?oc=5",
+      "ts": "2026-11-30T12:37:10+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 6.75,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2733,168 +2912,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "META",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "歐盟表示 Meta 同意簡化 Facebook、Instagram 上的非法內容標記",
-      "summary": "",
-      "originalTitle": "EU Says Meta Agreed to Simplify Illegal-Content Flagging on Facebook, Instagram",
-      "originalSummary": "The European Commission said that it had secured commitments from Meta to provide users with easily accessible ways of making complaints.",
-      "url": "https://www.wsj.com/tech/eu-says-meta-agreed-to-make-it-easier-to-flag-suspected-illegal-content-831f546f?siteid=yhoof2&yptr=yahoo",
-      "ts": "2026-11-30T11:42:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.1267933561789807,
-      "relatedTickers": [
-        "META"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "BA",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "由於簽證限制減緩了與外國航空公司的噴射機談判，波音股票成為焦點",
-      "summary": "",
-      "originalTitle": "Boeing stock in focus as visa curbs slow jet talks with foreign airlines",
-      "originalSummary": "Boeing jet deals stall as visa rules keep airline executives and pilots away",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-focus-visa-curbs-114134084.html",
-      "ts": "2026-11-30T11:41:34+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 1.6471160274722063,
-      "relatedTickers": [
-        "BA"
-      ],
-      "eventType": "新題材",
-      "score": 13.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "本週 AI 晶片 - AI 透過 NVIDIA 支援的機器人技術徹底改變時尚物流",
-      "summary": "",
-      "originalTitle": "This Week In AI Chips - AI Revolutionizes Fashion Logistics With NVIDIA-Powered Robotics",
-      "originalSummary": "Sereact, MS Direct, and BESTSECRET have commenced live operations for an AI-driven dual-arm returns handling program at MS Direct’s facility in St. Gallen, Switzerland. This initiative marks the first significant deployment of AI-powered robotics in the fashion industry, aimed at transforming the efficiency and precision of returns processing. The system, using Sereact's proprietary AI platform Cortex, is designed to continuously learn and improve from real-world production data to achieve...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-ai-revolutionizes-113704961.html",
-      "ts": "2026-11-30T11:37:04+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.7970529135967741,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "新題材",
-      "score": 19.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Sereact、MS Direct 和 BESTSECRET 已在瑞士聖加侖的 MS Direct 工廠開始即時運作人工智慧驅動的雙臂退貨處理專案。這項舉措標誌著人工智慧驅動的機器人技術在時尚產業的首次重大部署，旨在提高退貨處理的效率和精確度。該系統使用Sereact的專有人工智慧平台Cortex，旨在不斷學習和改進現實世界的生產數據，以實現...",
-        "numbers": [],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "Sereact、MS Direct 和 BESTSECRET 已在瑞士聖加侖的 MS Direct 工廠開始即時運作人工智慧驅動的雙臂退貨處理專案。這項舉措標誌著人工智慧驅動的機器人技術在時尚產業的首次重大部署，旨在提高退貨處理的效率和精確度。該系統使用Sereact的專有人工智慧平台Cortex，旨在不斷學習和改進現實世界的生產數據，以實現...",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "T-Mobile 網路星期一優惠：如何免費獲得 Apple iPhone Duo",
-      "summary": "",
-      "originalTitle": "T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5",
-      "ts": "2026-11-30T11:36:31+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "隨著科技公司延續復甦，股市上漲",
-      "summary": "",
-      "originalTitle": "Stocks climb as tech firms extend recovery",
-      "originalSummary": "Stock markets rose Monday as investors piled into technology companies following last week's turbulence on AI uncertainty, with investors bracing for Nvidia chief Jensen Huang's testimony to US lawmakers this week.Investors will be closely following Huang's grilling in Congress this week, when he will face questions over his extramarital affair with an alleged Chinese spy.",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-extend-gains-tech-024123882.html",
-      "ts": "2026-11-30T11:36:27+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.7970529135967741,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "新題材",
-      "score": 19.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "繼上週人工智慧不確定性動盪之後，投資人紛紛湧入科技公司，股市週一上漲，投資人等待英偉達執行長黃仁勳本周向美國立法者作證。本週，投資人將密切關注黃仁勳在國會的質詢，屆時他將面臨與一名涉嫌中國間諜的婚外情的質疑。",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "繼上週人工智慧不確定性動盪之後，投資人紛紛湧入科技公司，股市週一上漲，投資人等待英偉達執行長黃仁勳本周向美國立法者作證。本週，投資人將密切關注黃仁勳在國會的質詢，屆時他將面臨與一名涉嫌中國間諜的婚外情的質疑。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
