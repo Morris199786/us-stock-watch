@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 20:53 台灣時間",
+  "updatedAt": "2026-11-30 20:59 台灣時間",
   "historyUpdatedDate": "2026-11-30",
   "historyLastAttemptAt": "2026-11-29T16:02:01.678950+00:00",
   "historyItemCount": 800,
@@ -51,7 +51,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "MRVL",
@@ -84,7 +84,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "NVDA",
@@ -148,6 +148,81 @@
       },
       "top10": false,
       "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "ChatGPT 迎來 4 歲生日，AI 股歡慶。派對可能會變得混亂。",
+      "summary": "",
+      "originalTitle": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5",
+      "ts": "2026-11-30T12:39:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 9.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "BMO Capital 維持 NVIDIA(NVDA.US) 買入評級，維持目標價 240 美元",
+      "summary": "",
+      "originalTitle": "BMO Capital Maintains NVIDIA(NVDA.US) With Buy Rating, Maintains Target Price $240",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2p6d3Y0OEtGZkwyZkgtbE9aMm5hdlM0aHh4Ti1BT1lZWm9NbjMwOXROODdCTERuYl9iMFI2cU0ybGNNUU9fOGF6d0I5T0NTUFlEek0yTlhnTGMtMDhqc2VxT1d6b0NENGdNOUdWYkFUYXBmbS1SLXZVUFpHZnhwd1dIcGpiZjdWZlpJZGRVUDJjTlh0LWJ2U19FWllWTV9BNi1TR01yUVlPRVhVOWc5blBB?oc=5",
+      "ts": "2026-11-30T12:36:30+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "BMO Capital",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "重申",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "BMO Capital 維持 NVIDIA(NVDA.US) 買入評級，維持目標價 240 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "NVDA",
+          "targetCompany": "NVIDIA"
+        }
+      ],
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 211.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：NVIDIA（NVDA）｜券商：BMO Capital｜動作：重申｜評等：Buy｜調整原因：BMO Capital 維持 NVIDIA(NVDA.US) 買入評級，維持目標價 240 美元",
+        "numbers": [],
+        "why": "調整原因：BMO Capital 維持 NVIDIA(NVDA.US) 買入評級，維持目標價 240 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：BMO Capital 維持 NVIDIA(NVDA.US) 買入評級，維持目標價 240 美元",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 3
     },
     {
       "ticker": "SNDK",
@@ -416,8 +491,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "CAT",
@@ -608,7 +683,7 @@
       ],
       "eventType": "",
       "score": 202.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：AST SpaceMobile（ASTS）｜券商：Barclays｜評等：Underweight｜調整原因：來源未提供具體理由",
@@ -620,7 +695,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "MARKET",
@@ -638,7 +713,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -675,7 +750,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "亞利桑那州錢德勒，2026 年 11 月 29 日（環球通訊社）—（納斯達克股票代碼：MCHP）—智慧、互聯和安全嵌入式控制解決方案的領先供應商 Microchip Technology Incorporated 今天宣布打算將其資料中心解決方案業務部門 (DCS) 拆分為一個獨立的業務部門。此舉旨在為 DCS 提供所需的自主權和靈活性，以更全面地加速其成長並更有效地在其服務的快速成長的資料中心市場中競爭。",
+        "event": "亞利桑那州錢德勒，2026 年 11 月 29 日（環球通訊社）—（納斯達克股票代碼：MCHP）—智慧、互聯和安全嵌入式控制解決方案的領先供應商 Microchip Technology Incorporated 今天宣布打算將其資料中心解決方案業務部門 (DCS) 拆分為一個獨立的業務部門。此举旨在为 DCS 提供所需的自主权和灵活性，以更全面地加速其增长并更有效地在其服务的快速增长的数据中心市场中竞争。",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "stance": "亞利桑那州錢德勒，2026 年 11 月 29 日（環球通訊社）—（納斯達克股票代碼：MCHP）—智慧、互聯和安全嵌入式控制解決方案的領先供應商 Microchip Technology Incorporated 今天宣布打算將其資料中心解決方案業務部門 (DCS) 拆分為一個獨立的業務部門。此舉旨在為 DCS 提供所需的自主權和靈活性，以更全面地加速其成長並更有效地在其服務的快速成長的資料中心市場中競爭。",
@@ -734,7 +809,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "MSFT",
@@ -758,7 +833,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "亞馬遜剛剛推出了專門針對 Office 的人工智慧原生文件、電子表格和幻燈片應用程序，而微軟的股價下跌，支出翻倍。威脅是否要擊中要害，還是在 Azure 方面隱藏著更大的東西？",
+        "event": "亞馬遜剛剛推出了專門針對 Office 的人工智慧原生文件、電子表格和幻燈片應用程序，而微軟的股價下跌，支出翻倍。威胁是否击中要害，还是在 Azure 方面隐藏着更大的东西？",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
         "stance": "亞馬遜剛剛推出了專門針對 Office 的人工智慧原生文件、電子表格和幻燈片應用程序，而微軟的股價下跌，支出翻倍。威脅是否要擊中要害，還是在 Azure 方面隱藏著更大的東西？",
@@ -870,7 +945,7 @@
           "4.83%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "知情人士稱，特斯拉 (TSLA，金融股) 和 SpaceX 正在接近達成全股票合併協議，該交易可能會在 2026 年底或不久後達成。兩家公司均由 Elon Musk 負責，他指出，兩家公司的業務重疊日益增多，並表示合併可能會加深在人工智慧模型、晶片設計以及人工智慧驅動的消費設備和資料中心方面的合作。馬斯克在 10 月表示，兩家公司已成立特別委員會來探討可能的合併案。所有成員都是獨立董事，沒有相互競爭的財務利益或與持有兩家公司投資的人士（包括馬斯克）密切聯繫。如果成功合併，這可能是有史以來最大的企業交易，將特斯拉的汽車和科技產業與 SpaceX 的飛機和運算業務合併。特斯拉股價上漲 5.22%，至",
+        "stance": "知情人士稱，特斯拉 (TSLA，金融股) 和 SpaceX 正在接近達成全股票合併協議，該交易可能會在 2026 年底或不久後達成。兩家公司均由 Elon Musk 負責，他指出，兩家公司的業務重疊日益增多，並表示合併可能會加深在人工智慧模型、晶片設計以及人工智慧驅動的消費設備和資料中心方面的合作。馬斯克在 10 月表示，兩家公司已成立特別委員會來探討可能的合併案。所有成員都是獨立董事，沒有相互競爭的財務利益或與持有兩家公司投資的人士（包括馬斯克）密切聯繫。如果成功合併，這可能是有史以來最大的企業交易，將特斯拉的汽車和科技產業與 SpaceX 的飛機和運算業務合併。特斯拉股价上涨 5.22%，至",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1040,7 +1115,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "MRVL",
@@ -1245,6 +1320,36 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "T-Mobile 網路星期一優惠：如何免費獲得 Apple iPhone Duo",
+      "summary": "",
+      "originalTitle": "T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5",
+      "ts": "2026-11-30T11:36:31+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "NVDA",
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
@@ -1299,7 +1404,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "主要要點摩根大通預計 2027 年 Meta 的資本支出將達到 2,550 億美元，比市場預期高出約 450 億美元。 Meta 的人工智慧帳單還包括租賃運算能力和資料中心租賃，這些都不在其資產負債表上。",
+        "event": "主要要點摩根大通預計 2027 年 Meta 的資本支出將達到 2,550 億美元，比市場預期高出約 450 億美元。 Meta 的人工智慧帳單還包括租用的運算能力和資料中心租賃，這些都不在其資產負債表上。",
         "numbers": [
           "$255 Billion",
           "$255 billion",
@@ -1401,36 +1506,6 @@
       "originalSummary": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
       "ts": "2026-11-30T11:33:37+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "T-Mobile 網路星期一優惠：如何免費獲得 Apple iPhone Duo",
-      "summary": "",
-      "originalTitle": "T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fLVB6MmtIS29Ed09hQ1ZXQ1JMZjlBUXFpbVlZdjlPQlNuYTdJUEhra2NCWUtLUnc4eXRfTk5HTHBOTmdSTERGc244bUphWkpaWUR3c3AzTjNCN1ZraXNmenN0YUJSYnVfcW01N2JZcm5TT2RDZzd5Rm9B?oc=5",
-      "ts": "2026-11-30T11:33:22+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
@@ -1821,10 +1896,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "據《華爾街日報》週日發表的一篇報導援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
+        "event": "據《華爾街日報》週日發表的一篇報道援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "據《華爾街日報》週日發表的一篇報導援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
+        "stance": "據《華爾街日報》週日發表的一篇報道援引知情人士的消息稱，SpaceX 和特斯拉正在推進有關潛在全股票合併的討論，可能會在今年年底前或之後不久達成協議。擬議的交易將把伊隆馬斯克領導的兩家公司合併在一起，如果完成，可能會成為歷史上最大的企業合併。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -2265,7 +2340,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "NVDA",
@@ -2553,7 +2628,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "SNOW",
@@ -2787,75 +2862,6 @@
       "movePct": 3.964325164668825,
       "relatedTickers": [
         "AMZN"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "董事會認為 SpaceX 與特斯拉的潛在合併將變得更加複雜",
-      "summary": "",
-      "originalTitle": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "originalSummary": "The Motley Fool has suggested that a merger between SpaceX and Tesla is likely by the end of 2028, potentially doubling an initial Tesla investment. Both companies, led by Elon Musk, have established special committees to explore the possibility of a merger, though no definitive agreement has been reached yet. Market participants appear to be considering this as a possible scenario, but it remains speculative given the lack of concrete developments and the need for shareholder approval. Elon Musk’s statements and any official communications from Tesla or SpaceX will be key indicators of the merger’s progress. Shareholder meetings or regulatory filings that provide more details about the potential merger could influence market expectations. Observers should also monitor board decisions and any SEC filings that might indicate a formal merger agreement.",
-      "url": "https://cryptobriefing.com/spacex-tesla-merger-likely-by-2028-special-committees-formed/",
-      "ts": "2026-11-30T10:30:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 5.224391013837004,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "TSLA",
-        "SPCX"
-      ],
-      "eventType": "",
-      "score": 31.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Motley Fool 暗示 SpaceX 和特斯拉可能會在 2028 年底前合併，這可能會使特斯拉的初始投資增加一倍。兩家公司均由伊隆馬斯克領導，成立了特別委員會來探討合併的可能性，但尚未達成最終協議。市場參與者似乎認為這是一種可能的情況，但鑑於缺乏具體進展且需要股東批准，這仍然是猜測。股東會或規例",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Motley Fool 暗示 SpaceX 和特斯拉可能會在 2028 年底前合併，這可能會使特斯拉的初始投資增加一倍。兩家公司均由伊隆馬斯克領導，成立了特別委員會來探討合併的可能性，但尚未達成最終協議。市場參與者似乎認為這是一種可能的情況，但鑑於缺乏具體進展且需要股東批准，這仍然是猜測。伊隆馬斯克的聲明以及特斯拉或 SpaceX 的任何官方通訊將成為合併進展的關鍵指標。提供有關潛在合併更多細節的股東會議或監管文件可能會影響市場預期。觀察員還應監控董事會的決定和任何可能表明正式合併協議的 SEC 文件。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SNDK",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "選擇權收益租金|在儲存產業樂觀情緒和 SanDisk 成交量激增的推動下，該股單日飆升近 16%——高 IV 推動的潛在 115% 漲幅該如何定位？",
-      "summary": "",
-      "originalTitle": "Options Yielding Rent | Boosted by storage sector optimism and SanDisk's volume surge, the stock soared nearly 16% in a single day—how should one position for a potential 115% move driven by high IV?",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0lKSjVCUDFZWERfRGpCX182aUxSTjc4VUhfZHRGOGVFS3RsYnNlaXE2OEw0UC1hRk42MXdQeldYU2pRZi1OOWNtTnZMYWJXS2dzemRTMk9tdUFPcG1sdHpNTFJzQjNZdW5NSkt3blBxT0Y0V2JoVEowanl0WWVMbG8tUkRfQ05LTzNZS3ZUYVVXTDNEMGFROWJ4dWFlZ196bllVRk8zWElJOXc2TzVoVg?oc=5",
-      "ts": "2026-11-30T10:27:16+00:00",
-      "sourceType": "moomoo_public",
-      "analystPriority": false,
-      "movePct": 15.962505094416525,
-      "relatedTickers": [
-        "SNDK"
       ],
       "eventType": "",
       "score": 12.0,
@@ -4660,7 +4666,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Cerebras Systems (CBRS) 提高了 2026 年指引，上漲空間是否已被消化？",
-      "summary": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。在 Cerebras Systems 經歷了充滿挑戰的時期之後，上調了 2026 年指引。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
+      "summary": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
       "originalTitle": "Cerebras Systems (CBRS) Raised 2026 Guidance, Is The Upside Already Priced In?",
       "originalSummary": "Cerebras Systems (CBRS) moved back into focus after management raised its 2026 core revenue guidance, tying expectations to new hyperscaler agreements and upcoming Oracle Cloud inference services. The raised 2026 guidance comes after a challenging period for Cerebras Systems. The share price is down 17.25% over the last 30 days and 71.17% year to date, while the 51.96% decline over 90 days suggests that momentum has been fading despite the latest announcements.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-raised-2026-012637676.html",
@@ -4677,14 +4683,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。在 Cerebras Systems 經歷了充滿挑戰的時期之後，上調了 2026 年指引。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
+        "event": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
         "numbers": [
           "17.25%",
           "71.17%",
           "51.96%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。在 Cerebras Systems 經歷了充滿挑戰的時期之後，上調了 2026 年指引。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
+        "stance": "在管理層提高 2026 年核心收入指引、將預期與新的超大規模協議和即將推出的 Oracle 雲端推理服務掛鉤後，Cerebras Systems (CBRS) 重新成為人們關注的焦點。上調的 2026 年指引是在 Cerebras Systems 經歷了一段充滿挑戰的時期之後提出的。該股在過去 30 天內下跌了 17.25%，今年迄今下跌了 71.17%，而在 90 天內下跌了 51.96%，這表明儘管發布了最新公告，但其勢頭正在減弱。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -6701,7 +6707,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "科技股拋售導致 Aehr Test Systems 股價下跌 11%（AEHR：NASDAQ）",
-      "summary": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的廣泛拋售之際。 QQQ ETF 跌幅剛超過",
+      "summary": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
       "originalTitle": "Tech selloff sends Aehr Test Systems lower 11% (AEHR:NASDAQ)",
       "originalSummary": "Semiconductor test systems maker Aehr Test Systems ( AEHR ) sank just over 11% on Wednesday. The stock traded at $36.80 in late-morning action, down $5.09 on the day. The drop coincided with a broad technology-led selloff. The QQQ ETF fell just over",
       "url": "https://seekingalpha.com/news/4676623-tech-selloff-sends-aehr-test-systems-lower-11",
@@ -6718,14 +6724,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的廣泛拋售之際。 QQQ ETF 跌幅剛超過",
+        "event": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
         "numbers": [
           "$36.80",
           "$5.09",
           "11%"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的廣泛拋售之際。 QQQ ETF 跌幅剛超過",
+        "stance": "半導體測試系統製造商 Aehr Test Systems (AEHR) 週三股價下跌略高於 11%。該股早盤收盤價為 36.80 美元，當天下跌 5.09 美元。此次下跌恰逢科技股主導的大規模拋售之際。 QQQ ETF 跌幅剛超過",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -7466,7 +7472,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "CoreWeave 今年迄今下跌 40%：根據該投資銀行部門的數據，預計將上漲 320%",
-      "summary": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著上漲空間為 307%，這是 Neocloud 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
+      "summary": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
       "originalTitle": "CoreWeave Cratered 40% Year-to-Date: 320% Gains to Come According to This Investment Bank Desk",
       "originalSummary": "CoreWeave's 40% slide stems from credit fears, as third-quarter interest expense of $846 million swamped $207 million in operating income. IREN's $53 average target implies 307% upside, the biggest gap among neoclouds, while Nebius trails at about 165%. Citizens' Greg Miller's $180 target looks like a best case until CoreWeave's bonds steady, since credit markets are moving ahead of equities. CoreWeave ( NASDAQ:CRWV ) is trading at $42.61. Wall Street's average price target is $115.08, which implies about 170% upside.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cratered-40-date-320-121543443.html",
@@ -7484,7 +7490,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著上漲空間為 307%，這是 Neocloud 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
+        "event": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。 CoreWeave（納斯達克股票代碼：CRWV）的交易價格為 42.61 美元。",
         "numbers": [
           "$846 million",
           "$207 million",
@@ -7492,7 +7498,7 @@
           "$180"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著上漲空間為 307%，這是 Neocloud 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。",
+        "stance": "CoreWeave 的下降 40% 源自於信貸擔憂，因為第三季 8.46 億美元的利息支出淹沒了 2.07 億美元的營業收入。 IREN 的平均目標為 53 美元，意味著 307% 的上漲空間，是 Neoclouds 中差距最大的，而 Nebius 則落後約 165%。在 CoreWeave 的債券穩定之前，Citizens 的 Greg Miller 的 180 美元目標看起來是最好的情況，因為信貸市場的走勢領先於股市。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -8329,7 +8335,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "擬議中的台積電位於布拉索斯縣的晶片工廠可能是多個工廠中的第一個",
-      "summary": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+      "summary": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
       "originalTitle": "Proposed TSMC chip plant in Brazos County could be first of several",
       "originalSummary": "DR. C.C. Wei of TSMC (Getty)Taiwan-based TSMC is sizing up a slice of land in Aggieland to build a $23 billion chipmaking plant. TSMC tipped their hand through a Texas Jobs, Energy, Technology and Innovation program application that revealed some details for the proposed campus. TSMC estimates that the proposed semiconductor manufacturing plant in College Station will generate $64 billion over a four decade operating period, according to the Houston Business Journal, who cited the application. I",
       "url": "https://finance.yahoo.com/technology/articles/tsmc-eyes-3k-acre-aggieland-192901231.html",
@@ -8346,7 +8352,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+        "event": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "numbers": [
           "$23 billion",
           "$64 billion",
@@ -8354,7 +8360,7 @@
           "64 billion"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+        "stance": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -9950,7 +9956,7 @@
       "group": "CSP",
       "tag": "利多",
       "title": "49ers 和 Meta 宣布圍繞 Meta AI 眼鏡建立多年合作夥伴關係",
-      "summary": "舊金山 49 人隊和 Meta 今天宣佈建立具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
+      "summary": "舊金山 49 人隊和 Meta 今天宣布了一項具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
       "originalTitle": "49ers and Meta Announce Multi-Year Partnership Centered Around Meta AI Glasses",
       "originalSummary": "The San Francisco 49ers and Meta today announced a landmark multi-year partnership, naming Meta the Official Moment Maker of the NFL franchise. Built on a shared commitment to innovate and create meaningful memories for life, the partnership unites two Bay Area-born organizations for the future of the sports fan experience. Headlining the partnership, the 49ers and Meta plan to gift all 49ers suite partners and club season ticket members a free pair of Oakley Meta HSTN AI glasses to celebrate the 49ers 80th anniversary. Through this initiative, more than 4,700 members will receive Meta’s next-gen technology directly to their homes, giving them a first-of-its-kind VIP experience. Oakley Meta HSTN AI glasses allow fans to capture their fan experience through photos and videos hands-free, listen to music, and get help from Meta AI, all while staying in the moment “Innovation and technology are part of our franchise’s DNA, from the West Coast offense, to Levi’s® Stadium, to the future of the fan experience,” said Brent Schoeb, 49ers Chief Operating Officer. “Meta has been at the forefront of technology for a long time. That, paired with being Silicon Valley neighbors, made this partnership a perfect fit. We are thrilled to continue providing members with exclusive benefits and look forward to seeing the content they create with Meta’s AI glasses.” In addition to gifting thousands of Meta AI glasses, Meta has joined the 49ers global marketing efforts in the UK, UAE, and Mexico as part of the NFL’s Global Markets Program. Over the next several years, Meta will support the team’s mission to reach new fans, grow the game of American football, and leave a lasting impact on international communities. As a first step, WhatsApp, owned by Meta, has been named the Official Instant Messenger Provider of the 49ers, enabling fast and efficient communication globally for the team. “Game day is about being in the moment from the tailgate to victory and the best way to capture it all is handsfree with Oakley Meta glasses. As a lifelong member of the 49ers Faithful, I’m fired up that we are now an official partner and will help connect fans to the team we love,” said Andrew Bosworth, Chief Technology Officer at Meta. Meta and the 49ers plan to explore additional opportunities to integrate technology and AI across the organization. This season, 49ers fans can also look forward to seeing 49ers FB Kyle Juszczyk sport Meta AI glasses as a brand ambassador in a new campaign. For more information, please visit 49ers.com.",
       "url": "https://www.49ers.com/news/49ers-and-meta-announce-multi-year-partnership-centered-around-meta-ai-glasses",
@@ -9967,10 +9973,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "舊金山 49 人隊和 Meta 今天宣佈建立具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
+        "event": "舊金山 49 人隊和 Meta 今天宣布了一項具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "舊金山 49 人隊和 Meta 今天宣佈建立具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
+        "stance": "舊金山 49 人隊和 Meta 今天宣布了一項具有里程碑意義的多年合作夥伴關係，並任命 Meta 為 NFL 球隊的官方時刻製造者。這項合作關係建立在創新和創造有意義的生活記憶的共同承諾之上，將兩個灣區誕生的組織聯合起來，共同打造體育迷體驗的未來。作為此次合作的重點，49 人隊和 Meta 計劃向所有 49 人隊套房合作夥伴和俱樂部季票會員贈送一副免費的 Oakley Meta HSTN AI 眼鏡，以慶祝 49 人隊成立 80 週年。透過這項舉措，超過 4,700 名會員將直接在家中獲得 Meta 的下一代技術，為他們帶來前所未有的 VIP 體驗。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "合作金額、出貨時程與實際營收貢獻",
@@ -10970,7 +10976,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "如果特斯拉和 SpaceX 合併會發生什麼事？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
       "originalTitle": "What Happens If Tesla and SpaceX Merge?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 785 %* — a market-crushing outperformance compared to 200 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 26, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/24/if-spacex-and-tesla-merge-history-says-one-group-of-shareholders-usually-wins-here-s-which-side-to-be-on/",
@@ -10987,13 +10993,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
         "numbers": [
           "785 %",
           "200 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -13249,7 +13255,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "冬季天氣展望：我們會再次看到大雪和深度冰凍嗎？",
-      "summary": "密西西比州可能會迎來一個潮濕的冬天，但這意味著雨、冰還是雪？ NOAA 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
+      "summary": "密西西比州可能會迎來一個潮濕的冬天，但這意味著雨、冰還是雪？美國國家海洋暨大氣總署 (NOAA) 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
       "originalTitle": "Winter weather outlook: Will we see extreme snow and deep freezes again?",
       "originalSummary": "A wet winter could be ahead for Mississippi, but will that mean rain, ice or snow ? NOAA's latest outlook offers new predictions for temperatures and precipitation this season. A record-strength El Niño is a factor in the forecast this year. It's already cut the Atlantic hurricane season short. And it might affect the polar vortex , which could cut down on cold snaps. \"El Niño releases heat from the ocean and is expected to increase the risk of extreme heat, drought and heavy rainfall well into 2027,\" according to a World Meteorological Organization (WMO) news release issued earlier this month. This winter, El Niño could strengthen a storm track that will span the Southern U.S. Northern states, however, can look for a warm winter. AccuWeather , Old Farmer's Almanac , Farmers' Almanac and NOAA all expect different temperature ranges for the Gulf South, according to long-range forecasts. There is one thing all of them have in common: Mississippi should get some much-needed rain. Drought.gov says 97% of the state is currently in drought. Another 2% is abnormally dry. Whether increased precipitation means rain, ice or snow will depend on several factors. Blasts of arctic air from the polar vortex can cause deep cold fronts and freezing conditions, but how likely is that this year? Here's what the latest forecast tells us. Most of Mississippi has a high likelihood of near-normal temperatures, NOAA predicts. North Mississippi, however, has about a 33% to 40% chance of a warmer winter than usual from December through the end of February.",
       "url": "https://www.usatoday.com/story/weather/2026/11/20/mississippi-winter-forecast-2026-2027-noaa-predicts-more-rain-will-it-snow-cold-storm-polar-vortex/92875414007/",
@@ -13265,7 +13271,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "密西西比州可能會迎來一個潮濕的冬天，但這意味著雨、冰還是雪？ NOAA 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
+        "event": "密西西比州可能會迎來一個潮濕的冬天，但這意味著雨、冰還是雪？美國國家海洋暨大氣總署 (NOAA) 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
         "numbers": [
           "97%",
           "2%",
@@ -13273,7 +13279,7 @@
           "40%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "NOAA 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
+        "stance": "密西西比州可能會迎來一個潮濕的冬天，但這意味著雨、冰還是雪？美國國家海洋暨大氣總署 (NOAA) 的最新展望提供了本季氣溫和降水的新預測。創紀錄強度的厄爾尼諾現像是今年預測的因素。它已經縮短了大西洋颶風季。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -13317,7 +13323,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 股價較最高點下跌 68%，剛贏得歐洲太空總署飛行員稱號。以下是 1,000 美元的投資現在是否有意義。",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
       "originalTitle": "Planet Labs Is Down 68% From Its High and Just Won a European Space Agency Pilot. Here's Whether a $1,000 Investment Makes Sense Now.",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 719 %* — a market-crushing outperformance compared to 192 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 23, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/23/planet-labs-is-down-68-from-its-high-and-just-won/",
@@ -13334,7 +13340,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "numbers": [
           "$1,000",
           "68%",
@@ -13342,7 +13348,7 @@
           "192 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -14232,7 +14238,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "到 2035 年，投資 1,000 美元博通股票的價值是多少",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
       "originalTitle": "Here's What a $1,000 Investment in Broadcom Stock Could Be Worth By 2035",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 777 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 27, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/22/here-s-what-a-usd1-000-investment-in-broadcom-stock-could-be-worth-by-2035/",
@@ -14248,14 +14254,14 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "numbers": [
           "$1,000",
           "777 %",
           "199 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -18976,7 +18982,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "SpaceX 有一個沒人談論的 CoreWeave 問題",
-      "summary": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+      "summary": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
       "originalTitle": "SpaceX has a CoreWeave problem that no one is talking about",
       "originalSummary": "Key TakeawaysSpaceX sold $32 billion of debt backed by AI chips at yields above 8%, well above the rate under 6% CoreWeave got on an $8. 5 billion chip-backed loan in March.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-borrowed-under-6-against-103248378.html",
@@ -18994,7 +19000,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+        "event": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
         "numbers": [
           "$32 billion",
           "$8.",
@@ -19002,7 +19008,7 @@
           "6%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元債券的收益率低於 6%。 3月份提供50億晶片支援貸款。",
+        "stance": "主要收穫 SpaceX 以超過 8% 的收益率出售了 320 億美元的人工智慧晶片債券，遠高於 CoreWeave 8 美元的收益率低於 6%。 3月份提供50億晶片支援貸款。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -21867,7 +21873,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 與 Stoke Space 合作——以防萬一 SpaceX 真的讓獵鷹 9 號退役",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
       "originalTitle": "Planet Labs Teams Up With Stoke Space -- Just In Case SpaceX Really Retires the Falcon 9",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 794 %* — a market-crushing outperformance compared to 203 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 19, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/19/planet-labs-teams-up-with-stoke-space-just-in-case-spacex-really-retires-the-falcon-9/",
@@ -21884,13 +21890,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
         "numbers": [
           "794 %",
           "203 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -23335,7 +23341,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "將實驗室建造的火箭太空船送上火星的燒傷事件",
-      "summary": "火箭實驗室（NasdaqGS：RKLB）為美國太空總署的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
+      "summary": "Rocket Lab (NasdaqGS:RKLB) 為 NASA 的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
       "originalTitle": "The Burns That Sent Rocket Lab-Built Spacecraft to Mars",
       "originalSummary": "Rocket Lab (NasdaqGS:RKLB) completed trans-Mars injection burns for NASA's twin ESCAPADE spacecraft, enabling their journey toward Mars. The spacecraft were designed, built and operated by Rocket Lab for NASA and UC Berkeley as part of the ESCAPADE mission. The successful autonomous propulsion maneuvers extend Rocket Lab's work beyond launch vehicles into complex deep-space mission operations for a government client. The completion of the ESCAPADE trans-Mars injection burns could be a key factor to weigh alongside Rocket Lab's broader risk profile. We have also spotted 3 warning signs worth knowing about at Rocket Lab. This kind of deep-space contract exposure is not unique to Rocket Lab, and there is a wider peer group to compare against 53 AI infrastructure stocks .",
       "url": "https://finance.yahoo.com/technology/articles/does-rocket-lab-rklb-achieving-011345764.html",
@@ -23352,10 +23358,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "火箭實驗室（NasdaqGS：RKLB）為美國太空總署的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
+        "event": "Rocket Lab (NasdaqGS:RKLB) 為 NASA 的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "火箭實驗室（NasdaqGS：RKLB）為美國太空總署的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
+        "stance": "Rocket Lab (NasdaqGS:RKLB) 為 NASA 的雙 ESCAPADE 太空船完成了跨火星注入燃燒，使它們能夠前往火星。作為 ESCAPADE 任務的一部分，該太空船由美國太空總署火箭實驗室和加州大學柏克萊分校設計、建造和營運。成功的自主推進機動將火箭實驗室的工作範圍從運載火箭擴展到為政府客戶提供複雜的深空任務操作。 ESCAPADE跨火星注射燃燒的完成可能是與火箭實驗室更廣泛的風險狀況一起權衡的關鍵因素。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -26801,7 +26807,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "慧榮科技 (SIMO) 最新新聞稿及企業新聞",
-      "summary": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
+      "summary": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月內上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
       "originalTitle": "Silicon Motion Technology Corporation (SIMO) Latest Press Releases & Corporate News",
       "originalSummary": "Silicon Motion (SIMO) has recently been on Zacks.com's list of the most searched stocks. Therefore, you might want to consider some of the key factors that could influence the stock's performance in the near future. Shares of this chip company have returned -19.8% over the past month versus the Zacks S&P 500 composite's -3.1% change. The Zacks Computer - Integrated Systems industry, to which Silicon Motion belongs, has lost 14.8% over this period. Now the key question is: Where could the stock be headed in the near term?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/most-watched-stock-silicon-motion-130003891.html",
@@ -26817,14 +26823,14 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
+        "event": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月內上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
         "numbers": [
           "19.8%",
           "3.1%",
           "14.8%"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
+        "stance": "Silicon Motion (SIMO) 最近成為 Zacks.com 搜尋次數最多的股票名單。因此，您可能需要考慮一些可能影響股票近期表現的關鍵因素。這家晶片公司的股價在過去一個月內上漲了-19.8%，而 Zacks 標準普爾 500 綜合指數的漲幅為-3.1%。 Silicon Motion 所屬的 Zacks 電腦 - 整合系統產業在此期間下跌了 14.8%。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
