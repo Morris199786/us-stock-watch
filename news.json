@@ -1,11 +1,91 @@
 {
-  "updatedAt": "2026-12-02 05:20 台灣時間",
+  "updatedAt": "2026-12-02 05:25 台灣時間",
   "historyUpdatedDate": "2026-12-02",
   "historyLastAttemptAt": "2026-12-01T16:02:51.235163+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-01",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "AVGO",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Mizuho 調整 AVGO 目標價至 $475",
+      "summary": "",
+      "originalTitle": "Mizuho cuts Broadcom stock price target to $475 ahead of earnings",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0NDQzBNWVpMeGJwNnA0MGFTVE44amNvMWJNZGNWclJ5S1Fhc19rNWZPaUVKY2pDTzloUldMSTRpQ01SMnBxczhkbW91b0oxQWZwWHo4U1A0dl9abGlKMWJpWlRIemtFWEFJM2RqSGl5b2luM0l2RDVxdG1iVU5UWjFobkZsNUhYRkZJdE1Fa01fRVNHaXJwVnJUMG1jcUVGZERaUUZiN1QxamVocl9CWXY2Z2xQbDF5M0FCWVZiQ0o2cm8?oc=5",
+      "ts": "2026-12-01T21:20:09+00:00",
+      "sourceType": "broker_priority_scan",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Mizuho",
+          "analyst": "",
+          "rating": "",
+          "action": "",
+          "newTarget": "$475",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "AVGO",
+          "targetCompany": "Broadcom"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "AVGO"
+      ],
+      "eventType": "",
+      "score": 210.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Broadcom（AVGO）｜券商：Mizuho｜目標價：$475｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$475"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 4
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Marvell：第三季財報獲利快照",
+      "summary": "(美聯社) — Marvell Technology, Inc. (MRVL) 週二公佈第三財季盈利為 693 美元。",
+      "originalTitle": "Marvell: Fiscal Q3 Earnings Snapshot",
+      "originalSummary": "(AP) — Marvell Technology, Inc. (MRVL) on Tuesday reported fiscal third-quarter earnings of $693.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-fiscal-q3-earnings-snapshot-211621995.html",
+      "ts": "2026-12-01T21:16:21+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 6.030497481542807,
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 13.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "AMD",
       "group": "CPU 概念股",
@@ -156,7 +236,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "SPCX",
@@ -243,7 +323,7 @@
       "ts": "2026-12-01T20:56:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.1046722202100678,
+      "movePct": -1.0956175298804771,
       "relatedTickers": [
         "ORCL"
       ],
@@ -342,8 +422,8 @@
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MSFT",
@@ -605,7 +685,7 @@
       "group": "CPU 概念股",
       "tag": "題材",
       "title": "AMD 的 Waymo 交易：贏得策略信譽，但短期獲利影響有限",
-      "summary": "Investing.com—截至美國東部時間 12 月 1 日下午 2:48，Advanced Micro Devices (AMD) 的交易價格為 464.02 美元（+8.47%）。 52 週範圍為 188.22 美元至 658.52 美元。催化劑是為 Alphabet (GOOGL) 旗下 Waymo 的板載運算堆疊提供 x86 嵌入式處理器的多年協議。這些晶片將處理感知、規劃和即時車輛控制。了解更多（2026 年 12 月 1 日）",
+      "summary": "",
       "originalTitle": "AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact",
       "originalSummary": "Investing.com -- Advanced Micro Devices (AMD) is trading at $464.02 (+8.47%) as of Dec 1, 2:48 PM EST. The 52-week range is $188.22–$658.52. The catalyst is a multiyear deal to supply x86 embedded processors for the onboard computing stack of Alphabet (GOOGL)’s Waymo. The chips will handle perception, planning and real-time vehicle control. Read more (Dec 1, 2026)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/amd-waymo-deal-strategic-credibility-203733662.html",
@@ -618,10 +698,10 @@
       ],
       "eventType": "",
       "score": 21.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Investing.com—截至美國東部時間 12 月 1 日下午 2:48，Advanced Micro Devices (AMD) 的交易價格為 464.02 美元（+8.47%）。 52 週範圍為 188.22 美元至 658.52 美元。催化劑是為 Alphabet (GOOGL) 旗下 Waymo 的板載運算堆疊提供 x86 嵌入式處理器的多年協議。這些晶片將處理感知、規劃和即時車輛控制。了解更多（2026 年 12 月 1 日）",
+        "event": "Investing.com—截至美國東部時間 12 月 1 日下午 2:48，Advanced Micro Devices (AMD) 的交易價格為 464.02 美元（+8.47%）。 52 週範圍為 188.22 美元至 658.52 美元。催化劑是為 Alphabet (GOOGL) 旗下 Waymo 的板載運算堆疊提供 x86 嵌入式處理器的多年協議。這些晶片將處理感知、規劃和即時車輛控制。",
         "numbers": [
           "$464.02",
           "$188.22",
@@ -644,7 +724,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Marvell 效益：印刷前值得關注的關鍵指標",
-      "summary": "Investing.com—Marvell 將在今天 2026 年 12 月 1 日（官方日期）收盤後發布報告。截至美國東部時間 12 月 1 日下午 2:48，Marvell Technology Inc (MRVL) 的交易價格為 155.06 美元 (+6.99%)。該股較 1M 下跌 21.0%，較 3M 下跌 26.3%，遠低於 329.88 美元的 52 週高點。在大幅下跌之後，獲利的顯著反彈是一個謹慎的設定。",
+      "summary": "",
       "originalTitle": "Marvell earnings: key metrics to watch ahead of the print",
       "originalSummary": "Investing.com -- Marvell reports after the close today, Dec 1, 2026 (official date). Marvell Technology Inc (MRVL) trades at $155.06 (+6.99%) as of Dec 1, 2:48 PM EST. The stock is down 21.0% over 1M and 26.3% over 3M, and sits far below its 52-week high of $329.88. A notable bounce into earnings after a deep drawdown is a cautious setup.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-earnings-key-metrics-watch-203703610.html",
@@ -657,7 +737,7 @@
       ],
       "eventType": "",
       "score": 13.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Investing.com—Marvell 將在今天 2026 年 12 月 1 日（官方日期）收盤後發布報告。截至美國東部時間 12 月 1 日下午 2:48，Marvell Technology Inc (MRVL) 的交易價格為 155.06 美元 (+6.99%)。該股較 1M 下跌 21.0%，較 3M 下跌 26.3%，遠低於 329.88 美元的 52 週高點。在大幅下跌之後，獲利的顯著反彈是一個謹慎的設定。",
@@ -685,29 +765,33 @@
       "title": "馬斯克表示 SpaceX 的軌道 Nvidia 機架比標準 Vera Rubin 機架具有「顯著更高」的性能",
       "summary": "",
       "originalTitle": "Musk Says SpaceX’s Orbital Nvidia Rack Has “Significantly Higher” Performance Than a Standard Vera Rubin Rack",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/technology/articles/musk-says-spacex-orbital-nvidia-203234996.html",
+      "originalSummary": "Google's Project Suncatcher already returned the first AI output from a data-center-class TPU in orbit in October and plans a dedicated satellite launch on Blue Origin's New Glenn in early 2029, while Nvidia is offering Kyber Galaxy as a shared reference architecture to win the wider market.",
+      "url": "https://www.cryptopolitan.com/nvidia-spacex-kyber-galaxy-orbital-ai/",
       "ts": "2026-12-01T20:32:34+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": -0.3045243619489435,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
         "SPCX",
+        "GOOGL",
         "NVDA"
       ],
-      "eventType": "",
-      "score": 12.0,
+      "eventType": "跨公司事件",
+      "score": 28.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "event": "谷歌的 Suncatcher 專案已於 10 月在軌道上從資料中心級 TPU 中返回了第一個人工智慧輸出，並計劃於 2029 年初在 Blue Origin 的 New Glenn 上發射專用衛星，而 Nvidia 則提供 Kyber Galaxy 作為共享參考架構，以贏得更廣泛的市場。",
         "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "stance": "谷歌的 Suncatcher 專案已於 10 月在軌道上從資料中心級 TPU 中返回了第一個人工智慧輸出，並計劃於 2029 年初在 Blue Origin 的 New Glenn 上發射專用衛星，而 Nvidia 則提供 Kyber Galaxy 作為共享參考架構，以贏得更廣泛的市場。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -1100,7 +1184,7 @@
       "ts": "2026-12-01T20:07:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.487819732034118,
+      "movePct": 7.493909866017057,
       "relatedTickers": [
         "DELL"
       ],
@@ -1171,7 +1255,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "CRWD",
@@ -1365,7 +1449,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "META",
@@ -1975,7 +2059,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "GEV",
@@ -2390,7 +2474,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -2746,7 +2830,7 @@
       "ts": "2026-12-01T19:04:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.1046722202100678,
+      "movePct": -1.0956175298804771,
       "relatedTickers": [
         "ORCL"
       ],
@@ -2803,74 +2887,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 4
-    },
-    {
-      "ticker": "AVGO",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "摩根士丹利在財報公佈前讓英偉達替補博通",
-      "summary": "",
-      "originalTitle": "Morgan Stanley benches Nvidia for Broadcom before earnings",
-      "originalSummary": "Broadcom has lagged the chip trade this year. Morgan Stanley sees that slump as the opening, and it named the one threat it thinks investors overrate.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-benches-nvidia-broadcom-190300341.html",
-      "ts": "2026-12-01T19:03:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 5.4147394387912495,
-      "relatedTickers": [
-        "AVGO",
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 28.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "FLEX",
-      "group": "晶圓代工／封測／EMS",
-      "tag": "題材",
-      "title": "Flex股票連續跑贏市場是技巧還是運氣？",
-      "summary": "",
-      "originalTitle": "Is Flex Stock's Market-Beating Streak Skill Or Luck?",
-      "originalSummary": "Flex Ltd. builds electronics for other companies, from factory and health-care gear to the power and cooling equipment that goes into AI data centers. Its stock has beaten the S&P 500 in each of the last five years, and a record like that looks like proof of an exceptional company. Before we test that, take a guess: of nearly 490 large U.S. stocks in the S&P 500, how many did the same.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/flex-stocks-market-beating-streak-190248397.html",
-      "ts": "2026-12-01T19:02:48+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 7.466454098578468,
-      "relatedTickers": [
-        "FLEX"
-      ],
-      "eventType": "新題材",
-      "score": 19.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Flex Ltd. 為其他公司製造電子產品，從工廠和醫療保健設備到人工智慧資料中心的電源和冷卻設備。過去五年，該公司的股價每年都跑贏標準普爾 500 指數，這樣的記錄看起來像是一家傑出公司的證明。在我們進行測試之前，先猜測一下：美國近 490 家大型企業中",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Flex Ltd. 為其他公司製造電子產品，從工廠和醫療保健設備到人工智慧資料中心的電源和冷卻設備。過去五年，該公司的股價每年都跑贏標準普爾 500 指數，這樣的記錄看起來像是一家傑出公司的證明。在我們測試之前，我們先猜猜看：在標準普爾 500 指數的近 490 隻美國大型股票中，有多少只做了同樣的事情。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
+      "top10Rank": 5
     }
   ],
   "historyItems": [
@@ -4005,7 +4022,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Sandisk、Coherent、Tesla、SpaceX、Bloom Energy 以及更多解釋當今市場的股票",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
+      "summary": "当我们的分析师团队有股票提示时，他们可以付费聆听。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
       "originalTitle": "Sandisk, Coherent, Tesla, SpaceX, Bloom Energy, and More Stocks That Explain Today’s Market",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 792 %* — a market-crushing outperformance compared to 202 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 30, 2026 .",
       "url": "https://www.fool.com/investing/breakfast-news/2026/11/25/breakfast-news/",
@@ -4024,13 +4041,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
+        "event": "当我们的分析师团队有股票提示时，他们可以付费聆听。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
         "numbers": [
           "792 %",
           "202 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
+        "stance": "当我们的分析师团队有股票提示时，他们可以付费聆听。畢竟，Stock Advisor 的總平均回報率為 792%* — 與標準普爾 500 指數的 202% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 11 月 30 日回本。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -11699,7 +11716,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "擬議中的台積電位於布拉索斯縣的晶片工廠可能是多個工廠中的第一個",
-      "summary": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+      "summary": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
       "originalTitle": "Proposed TSMC chip plant in Brazos County could be first of several",
       "originalSummary": "DR. C.C. Wei of TSMC (Getty)Taiwan-based TSMC is sizing up a slice of land in Aggieland to build a $23 billion chipmaking plant. TSMC tipped their hand through a Texas Jobs, Energy, Technology and Innovation program application that revealed some details for the proposed campus. TSMC estimates that the proposed semiconductor manufacturing plant in College Station will generate $64 billion over a four decade operating period, according to the Houston Business Journal, who cited the application. I",
       "url": "https://finance.yahoo.com/technology/articles/tsmc-eyes-3k-acre-aggieland-192901231.html",
@@ -11716,7 +11733,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+        "event": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "numbers": [
           "$23 billion",
           "$64 billion",
@@ -11724,7 +11741,7 @@
           "64 billion"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
+        "stance": "博士。 C.C.台積電的魏 (Getty) 總部位於台灣的台積電正在 Aggieland 選址一塊土地，以建造一座價值 230 億美元的晶片製造工廠。台積電透過了德州就業、能源、技術和創新計畫申請，透露了擬議園區的一些細節。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -14493,7 +14510,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "如果特斯拉和 SpaceX 合併會發生什麼事？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
       "originalTitle": "What Happens If Tesla and SpaceX Merge?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 785 %* — a market-crushing outperformance compared to 200 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 26, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/24/if-spacex-and-tesla-merge-history-says-one-group-of-shareholders-usually-wins-here-s-which-side-to-be-on/",
@@ -14510,13 +14527,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
         "numbers": [
           "785 %",
           "200 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 785%* — 與標準普爾 500 指數 200% 的回報率相比，這一表現足以壓垮市場。他們剛剛透露了他們認為目前最適合投資者購買的 10 隻股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問於 2026 年 11 月 26 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -16957,7 +16974,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 股價較最高點下跌 68%，剛贏得歐洲太空總署飛行員稱號。以下是 1,000 美元的投資現在是否有意義。",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
       "originalTitle": "Planet Labs Is Down 68% From Its High and Just Won a European Space Agency Pilot. Here's Whether a $1,000 Investment Makes Sense Now.",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 719 %* — a market-crushing outperformance compared to 192 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 23, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/23/planet-labs-is-down-68-from-its-high-and-just-won/",
@@ -16974,7 +16991,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "numbers": [
           "$1,000",
           "68%",
@@ -16982,7 +16999,7 @@
           "192 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 719%*，與標準普爾 500 指數的 192% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問於 2026 年 11 月 23 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -17961,7 +17978,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "到 2035 年，投資 1,000 美元博通股票的價值是多少",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
       "originalTitle": "Here's What a $1,000 Investment in Broadcom Stock Could Be Worth By 2035",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 777 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 27, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/22/here-s-what-a-usd1-000-investment-in-broadcom-stock-could-be-worth-by-2035/",
@@ -17977,14 +17994,14 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "numbers": [
           "$1,000",
           "777 %",
           "199 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 777%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 27 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -25564,7 +25581,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 與 Stoke Space 合作——以防萬一 SpaceX 真的讓獵鷹 9 號退役",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
       "originalTitle": "Planet Labs Teams Up With Stoke Space -- Just In Case SpaceX Really Retires the Falcon 9",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 794 %* — a market-crushing outperformance compared to 203 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of November 19, 2026 .",
       "url": "https://www.fool.com/investing/2026/11/19/planet-labs-teams-up-with-stoke-space-just-in-case-spacex-really-retires-the-falcon-9/",
@@ -25581,13 +25598,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
         "numbers": [
           "794 %",
           "203 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%* — 與標準普爾 500 指數的 203% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問於 2026 年 11 月 19 日返回。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
