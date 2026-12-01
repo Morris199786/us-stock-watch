@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 17:19 台灣時間",
+  "updatedAt": "2026-12-01 17:26 台灣時間",
   "historyUpdatedDate": "2026-12-01",
   "historyLastAttemptAt": "2026-11-30T16:02:00.982741+00:00",
   "historyItemCount": 800,
@@ -7,27 +7,131 @@
   "top10Count": 10,
   "items": [
     {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+      "summary": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.",
+      "originalTitle": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+      "originalSummary": "US stock futures crept higher in premarket trading on Tuesday ahead of economic data and Nvidia CEO Jensen Huang's questioning by lawmakers.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+      "ts": "2026-12-01T09:15:13+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 1.3688617183866159,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
       "title": "SpaceX 和特斯拉即將合併鞏固馬斯克的帝國",
-      "summary": "",
+      "summary": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
       "originalTitle": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+      "originalSummary": "SpaceX and Tesla are closing in on an all-stock merger, The Wall Street Journal reported Sunday. Elon Musk has said the Tesla vote \"may or may not succeed.\" A merger needs more than half of all Tesla shares. Musk and the 10 largest institutions hold 42.1%, so unvoted shares of individual holders work as votes against. A 66-year-old who paid $2,389 on Tesla's first day holds 1,500 shares worth $600,000. HSBC's two values put that stake at $760,500 in a deal or $318,000 without one.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spacex-nearing-deal-104300520.html",
       "ts": "2026-12-01T09:07:50+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "SPCX",
         "TSLA"
       ],
-      "eventType": "",
-      "score": 21.75,
+      "eventType": "新題材",
+      "score": 38.25,
       "featured": true,
       "translated": true,
+      "investorBrief": {
+        "event": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
+        "numbers": [
+          "$2,389",
+          "$600,000.",
+          "$760,500",
+          "$318,000"
+        ],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "SpaceX and Tesla are reportedly advancing discussions over a potential all-stock merger, with an agreement possible before the end of the year or shortly afterwards, according to a Wall Street Journal report published on Sunday, citing people familiar with the matter. The proposed transaction would bring together two companies led by Elon Musk and could become the largest corporate merger in history if completed.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
+      },
+      "top10": true,
+      "top10Rank": 5,
+      "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "Intel Stock Fell Again in November. History Says What December Usually Brings.",
+      "summary": "The chipmaker's December record looks strong, but almost all of it was built on minor November dips.",
+      "originalTitle": "Intel Stock Fell Again in November. History Says What December Usually Brings.",
+      "originalSummary": "The chipmaker's December record looks strong, but almost all of it was built on minor November dips.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-fell-again-november-090102904.html",
+      "ts": "2026-12-01T09:01:02+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 3.1358885017421567,
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MSFT",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+      "summary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
+      "originalTitle": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+      "originalSummary": "Apple (AAPL) has identified at least 481 trade secrets it alleges were stolen by Microsoft-backed (M",
+      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
+      "ts": "2026-12-01T08:59:36+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -1.1463934259916875,
+      "relatedTickers": [
+        "MSFT"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -263,6 +367,39 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRWV",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "$CoreWeave (CRWV.US)$ Michael Burry Sees More Pain Ahead If Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do'.",
+      "summary": "",
+      "originalTitle": "$CoreWeave (CRWV.US)$ Michael Burry Sees More Pain Ahead If Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do'.",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTVUbnQ5SUlEVHc3V0xHSmZ4WnVTdms1cE4yeXFqZ1FUS1htdjJEdFY3RkVWeG1wM3Q2TUttcndpLVBVX0k0UW9ocnFQc1lMcXZDSTRuYldUczdTVWNrYjN2aVhTOUtGMHc4VjJrTFRGR2k3T3Z3N29QdEpRalFoWFhzSU90RDE0SjF3VnBOandCbDg0WTdpQ1lJRF9uZTUtcmdpVWtZV29UcU9WRkE?oc=5",
+      "ts": "2026-12-01T07:55:41+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": 8.629671574178932,
+      "relatedTickers": [
+        "CRWV",
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 27.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
@@ -329,7 +466,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 6,
+      "top10Rank": 7,
       "detailSource": "article_or_same_event"
     },
     {
@@ -460,7 +597,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -591,7 +728,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -632,7 +769,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7,
+      "top10Rank": 8,
       "detailSource": "article_or_same_event"
     },
     {
@@ -850,7 +987,7 @@
       "group": "CPU 概念股",
       "tag": "利多",
       "title": "AI 設計收益將如何影響 AMD 股票投資者",
-      "summary": "Advanced Micro Devices 提交了價值 142.99b 美元的擱置登記，涵蓋 336,934,324 股普通股，並通過了新的章程，收緊了代理和董事提名程序，而投資者則關注人工智能加速器和 EPYC 伺服器處理器的數據中心快速擴張，以及新的人工智慧晶片的推出和 Anthropic 合作夥伴關係。 OpenAI声称其模型帮助AMD压缩了一年的芯片设计进度",
+      "summary": "",
       "originalTitle": "How AI Design Gains Will Impact AMD Stock Investors",
       "originalSummary": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI’s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD’s...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html",
@@ -863,15 +1000,15 @@
       ],
       "eventType": "新題材",
       "score": 19.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Advanced Micro Devices 提交了價值 142.99b 美元的擱置登記，涵蓋 336,934,324 股普通股，並通過了新的章程，收緊了代理和董事提名程序，而投資者則關注人工智能加速器和 EPYC 伺服器處理器的數據中心快速擴張，以及新的人工智慧晶片的推出和 Anthropic 合作夥伴關係。 OpenAI声称其模型帮助AMD压缩了一年的芯片设计进度",
+        "event": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI’s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD’s...",
         "numbers": [
           "$142.99b"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Advanced Micro Devices 提交了價值 142.99b 美元的擱置登記，涵蓋 336,934,324 股普通股，並通過了新的章程，收緊了代理和董事提名程序，而投資者則關注人工智能加速器和 EPYC 伺服器處理器的數據中心快速擴張，以及新的人工智慧晶片的推出和 Anthropic 合作夥伴關係。 OpenAI声称其模型帮助AMD压缩了一年的芯片设计进度",
+        "stance": "Advanced Micro Devices filed a US$142.99b shelf registration covering 336,934,324 common shares and adopted new bylaws that tighten proxy and director nomination procedures, while investors focused on rapid data center expansion in AI accelerators and EPYC server processors, along with fresh AI chip launches and an Anthropic partnership. OpenAI’s claim that its models helped AMD compress a year of chip design progress into five months highlights how AI-assisted engineering could affect AMD’s...",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -887,7 +1024,7 @@
       "group": "CSP",
       "tag": "題材",
       "title": "「我們不會讓亞馬遜愚弄我們」：紐約市送貨法提案即將投票，佐蘭·馬姆達尼 (Zohran Mamdani) 採取強硬立場",
-      "summary": "週一，紐約市長 Zohran Mamdani（民主黨）加倍支持可能迫使亞馬遜公司（NASDAQ：AMZN）徹底改革其送貨業務的立法。 Mamdani 向亞馬遜發起反擊 Mamdani 在 X 網站上為擬議的送貨保護法案辯護，警告亞馬遜不要試圖透過威脅提高送貨成本來影響市議會。 「這是紐約市。我們不會被推著走",
+      "summary": "",
       "originalTitle": "'We Won't Let Amazon Play Us for Fools': Zohran Mamdani Takes Hardline Stand as Proposed New York City Delivery Law Nears Vote",
       "originalSummary": "On Monday, New York City Mayor Zohran Mamdani (D) doubled down on his support for legislation that could force Amazon.com, Inc. (NASDAQ:AMZN) to overhaul its delivery operations. Mamdani Fires Back At Amazon Mamdani took to X to defend the proposed Delivery Protection Act, warning Amazon against trying to influence the City Council by threatening higher delivery costs. “This is New York City. We don’t get pushed around. And we won’t let Amazon play us for fools,” Mamdani wrote. He added that onc",
       "url": "https://finance.yahoo.com/economy/policy/articles/wont-let-amazon-play-us-060606555.html",
@@ -900,13 +1037,13 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "週一，紐約市長 Zohran Mamdani（民主黨）加倍支持可能迫使亞馬遜公司（NASDAQ：AMZN）徹底改革其送貨業務的立法。 Mamdani 向亞馬遜發起反擊 Mamdani 在 X 網站上為擬議的送貨保護法案辯護，警告亞馬遜不要試圖透過威脅提高送貨成本來影響市議會。 「這是紐約市。我們不會被推著走",
+        "event": "On Monday, New York City Mayor Zohran Mamdani (D) doubled down on his support for legislation that could force Amazon.com, Inc. (NASDAQ:AMZN) to overhaul its delivery operations. Mamdani Fires Back At Amazon Mamdani took to X to defend the proposed Delivery Protection Act, warning Amazon against trying to influence the City Council by threatening higher delivery costs. “This is New York City.",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "週一，紐約市長 Zohran Mamdani（民主黨）加倍支持可能迫使亞馬遜公司（NASDAQ：AMZN）徹底改革其送貨業務的立法。 Mamdani 向亞馬遜發起反擊 Mamdani 在 X 網站上為擬議的送貨保護法案辯護，警告亞馬遜不要試圖透過威脅提高送貨成本來影響市議會。",
+        "stance": "On Monday, New York City Mayor Zohran Mamdani (D) doubled down on his support for legislation that could force Amazon.com, Inc. (NASDAQ:AMZN) to overhaul its delivery operations.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -921,7 +1058,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "讓開吧，英偉達。這家華爾街頂級銀行認為這是現在最值得買的人工智慧股票",
-      "summary": "摩根士丹利剛任命了晶片股新的首選股。",
+      "summary": "",
       "originalTitle": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
       "originalSummary": "Morgan Stanley just named a new top pick in chip stocks.",
       "url": "https://finance.yahoo.com/technology/ai/articles/move-over-nvidia-top-wall-055002876.html",
@@ -934,7 +1071,7 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -997,7 +1134,7 @@
       ],
       "eventType": "",
       "score": 204.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1047,8 +1184,8 @@
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10,
+      "top10": false,
+      "top10Rank": null,
       "detailSource": "article_or_same_event"
     },
     {
@@ -1085,7 +1222,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 5,
+      "top10Rank": 6,
       "detailSource": "article_or_same_event"
     },
     {
@@ -1381,9 +1518,42 @@
         "PLTR"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 5.2,
       "featured": false,
       "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CRWV",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "$CoreWeave (CRWV.US)$ should be out from nasdaq but nebius should still be in. will be known by mid dec",
+      "summary": "",
+      "originalTitle": "$CoreWeave (CRWV.US)$ should be out from nasdaq but nebius should still be in. will be known by mid dec",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPQzZuRFowVklEQkhmYlRXR2lfRWZJNHZJbjQwTlg3c3ppNU5lc3hXb2hyM2U5R3BwT1MzR2EtUlMtVURMblJERmkxN3BRSkNhZ0RRRGxwTWhjRUFSQnB0amk4OUVvUjRfeEc1QUszeUlEZVVwNmFlbTlXWi13QWF2Z3hId3dKaFc2bmtOZlQ0ZVBNMjJ6aUZjcWhHcm5jb01ldGZRU2ZzX3VHeWNEUlFIOFYzN1hPSDUyX0FhSTNaTFhHVGpITF9EbFdkNEFKX2czTHlTcTVRZHY2TTZWVkdIQnBsclFYM3VaRGliaGxHTEYxRGI1SXlFSXdHUDVZZElPT1pHZF9ER3BRQjE0cjNPa2RlSDc0b2xaTlV3UEF0YUJEU1kzSFpmeXhkUjhsWTRpN0pqLVJPdFNNbHJDZkpxU0NibUd5ODcxLXFCYmVEVW1tUnluTGMzX1JlWktlTS13ems0TWxZVm1pMGtySkpxVFIyVHlLVVdXWExvRWFxUDdKT2RxVGdxUjk1a2kyQQ?oc=5",
+      "ts": "2026-12-01T03:14:42+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": 8.629671574178932,
+      "relatedTickers": [
+        "CRWV",
+        "NBIS"
+      ],
+      "eventType": "",
+      "score": 15.6,
+      "featured": false,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -2086,8 +2256,8 @@
       "detailSource": "article_or_same_event"
     },
     {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
+      "ticker": "TSLA",
+      "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "邁克爾·伯里 (Michael Burry) 不希望參與特斯拉與 SpaceX 的合併——金博爾·馬斯克 (Kimbal Musk) 表示，這筆交易可能會創造人工智慧贏家",
       "summary": "",
@@ -2097,12 +2267,12 @@
       "ts": "2026-12-01T01:42:59+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.2412605733961986,
+      "movePct": 3.432499999999994,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "SPCX",
-        "TSLA"
+        "TSLA",
+        "SPCX"
       ],
       "eventType": "",
       "score": 23.4,
@@ -2556,201 +2726,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "利多",
-      "title": "人工智慧的激增會迫使升息嗎？華爾街警告：謹防「聯準會電話」！",
-      "summary": "",
-      "originalTitle": "Could the AI surge force more rate hikes? Wall Street warns: Beware the \"Fed Call\"!",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFBfY1ItOE05V3BsSWp5NTR4czBwNF9NMlk1UHp0Q3VtVHVEWG1SbU1jS0NZV01xSDVTWWJFQkczM0lLTHQ3eThkU2NjWEZzM0xFTTYzNjEyLVhjNm90RXR0MXpEWFZnNVBkX1I5eGJmTjhyUC05MEN3NUF3Vm5tbWtpczhPcTk5akxxU0NCR0FMallURGFMOWdwQnM?oc=5",
-      "ts": "2026-12-01T00:36:49+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 17.55,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "Morgan Stanley 調整 NVDA 目標價至 $505",
-      "summary": "Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA) . Analyst Joseph Moore set a $505 price target on Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-      "originalTitle": "Morgan Stanley adjusts investment strategy for the semiconductor sector, replacing NVIDIA with Broadcom as its top pick; a target price of $505 implies over 61% upside potential.",
-      "originalSummary": "Morgan Stanley has named Broadcom (AVGO) its new Top Pick in the chip sector, replacing Nvidia (NVDA) . Analyst Joseph Moore set a $505 price target on Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-      "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
-      "ts": "2026-12-01T00:28:04+00:00",
-      "sourceType": "major_broker_global",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Morgan Stanley",
-          "analyst": "",
-          "rating": "",
-          "action": "",
-          "newTarget": "$505",
-          "oldTarget": "",
-          "reason": "Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-          "reasonConfidence": "high",
-          "targetTicker": "NVDA",
-          "targetCompany": "NVIDIA"
-        }
-      ],
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "NVDA",
-        "AVGO"
-      ],
-      "eventType": "",
-      "score": 187.2,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：NVIDIA（NVDA）｜券商：Morgan Stanley｜目標價：$505｜調整原因：Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-        "numbers": [
-          "$505"
-        ],
-        "why": "調整原因：Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：Broadcom, which implies 61.7% upside from the November 27 closing price. In a note to clients on Monday, Moore said Broadcom has less risk from China and Chinese open-weight AI models.",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null,
-      "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "華爾街 11 月大幅下跌後，美國股指期貨上漲；英偉達成為焦點",
-      "summary": "",
-      "originalTitle": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JNFJhNGJNanN6OHZ3TlU4MHJiQ3ZXUHBKcllXY2Z0d3pEemRmQkFCaEprX3MtUlJvekFPQXEwLTljREYzU0haNldHZUEtLURJT2EteUdVZFlteV9ia1V0bEVrZk1GT045U1pyMlNEbWhXMUFBSVF5bXZyT1gzc28?oc=5",
-      "ts": "2026-12-01T00:26:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 5.85,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NXPI",
-      "group": "類比／電源／功率／RF",
-      "tag": "題材",
-      "title": "Jefferies 調整 NXPI 目標價至 $350，維持 Buy",
-      "summary": "",
-      "originalTitle": "Jefferies lowers NXP Semiconductors price target to $350, maintains Buy",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmJkVTVGeGMwZkxENkJ6UUZMaThEeVM0TWc2VlNzazJqNEU0bWhrWjZhdGZjblZ5UzZKdUFsM3ZFVjJZbWs2M0Q5T2Z6aWVyaG5ZZE9ueU1DaEtRNnJxSTJNdXBPYjVTUjBJUnNLOHZHdWdMamtZUjc0MnBfQWxnelFSM1ZCMm9CLS1pNHJ4TmhSVmdxaGF5UWxDMFFiTXNXY2VKUHVDdXlBZ3JZaHpwLVNudTJ0TElZSFF2d2tpQnM?oc=5",
-      "ts": "2026-12-01T00:14:53+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Jefferies",
-          "analyst": "",
-          "rating": "Buy",
-          "action": "重申",
-          "newTarget": "$350",
-          "oldTarget": "",
-          "reason": "Jefferies lowers NXP Semiconductors price target to $350, maintains Buy",
-          "reasonConfidence": "medium",
-          "targetTicker": "NXPI",
-          "targetCompany": "NXP"
-        }
-      ],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "NXPI"
-      ],
-      "eventType": "",
-      "score": 174.2,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：NXP（NXPI）｜券商：Jefferies｜動作：重申｜評等：Buy｜目標價：$350｜調整原因：Jefferies lowers NXP Semiconductors price target to $350, maintains Buy",
-        "numbers": [
-          "$350"
-        ],
-        "why": "調整原因：Jefferies lowers NXP Semiconductors price target to $350, maintains Buy",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：Jefferies lowers NXP Semiconductors price target to $350, maintains Buy",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "PL",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "歐洲國防合約的擴展是否只是改變了 Planet Labs PBC (PL) 的投資敘事？",
-      "summary": "",
-      "originalTitle": "Did European Defense Contract Expansion Just Shift Planet Labs PBC's (PL) Investment Narrative?",
-      "originalSummary": "Planet Labs PBC disclosed that a European defense and intelligence customer expanded a prior 7-figure, 1-year contract, extending use of PlanetScope Monitoring and high resolution tasking to support maritime and land monitoring and protection of critical infrastructure. The enlarged engagement signals deeper operational reliance on Planet Labs PBC data and AI tools within European defense workflows, where persistent imagery and rapid tasking can be hard to replicate through in house...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/did-european-defense-contract-expansion-001419410.html",
-      "ts": "2026-12-01T00:14:19+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.910714285714302,
-      "relatedTickers": [
-        "PL"
-      ],
-      "eventType": "",
-      "score": 9.1,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Planet Labs PBC disclosed that a European defense and intelligence customer expanded a prior 7-figure, 1-year contract, extending use of PlanetScope Monitoring and high resolution tasking to support maritime and land monitoring and protection of critical infrastructure. The enlarged engagement signals deeper operational reliance on Planet Labs PBC data and AI tools within European defense workflows, where persistent imagery and rapid tasking can be hard to replicate through in house...",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Planet Labs PBC disclosed that a European defense and intelligence customer expanded a prior 7-figure, 1-year contract, extending use of PlanetScope Monitoring and high resolution tasking to support maritime and land monitoring and protection of critical infrastructure. The enlarged engagement signals deeper operational reliance on Planet Labs PBC data and AI tools within European defense workflows, where persistent imagery and rapid tasking can be hard to replicate through in house...",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
