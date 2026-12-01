@@ -1,11 +1,44 @@
 {
-  "updatedAt": "2026-12-02 06:18 台灣時間",
+  "updatedAt": "2026-12-02 06:23 台灣時間",
   "historyUpdatedDate": "2026-12-02",
   "historyLastAttemptAt": "2026-12-01T16:02:51.235163+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-01",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "BE",
+      "group": "電力／儲能／資料中心能源",
+      "tag": "題材",
+      "title": "道瓊期貨：市場出清關鍵水平，英偉達、Bloom Energy 引領人工智慧反彈",
+      "summary": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
+      "originalTitle": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "originalSummary": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
+      "ts": "2026-12-01T22:13:12+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 18.08543810414718,
+      "relatedTickers": [
+        "BE",
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 36.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "NVDA",
       "group": "AI 運算／AI 晶片",
@@ -37,73 +70,59 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MRVL",
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
-      "title": "Marvell Technology 第三季業績符合資料中心成長的最高預期",
+      "title": "Citi 調整 MRVL 目標價至 $284",
       "summary": "Marvell Technology (MRVL) 公佈第三財季業績優於預期，因資料中心重新調整",
       "originalTitle": "Marvell Technology Third-Quarter Results Top Estimates on Data Center Growth",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/technology/articles/marvell-technology-third-quarter-results-220601647.html",
+      "originalSummary": "Shares of Bloom Energy are up 18% after Bloomberg reported that SpaceX will use the company's systems to power a super-compute facility at its main hub in Texas. The facility's fuel cells would have a capacity of about 4.3 gigawatts, equivalent to more than four traditional nuclear reactors. Wall Street analysts see the move as a strong sign for the company. In its Monday note, Citi said, \"We expect the rally from today to continue.\" The bank has set a $284 price target, implying about 48% upside from Monday's close. RBC called the reported development a strong sign of growing demand and set a $335 target, implying about 74% upside. BE YTD mountain Bloom Energy - YTD — Deena Zaidi",
+      "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
       "ts": "2026-12-01T22:06:01+00:00",
       "sourceType": "ticker_feed",
-      "analystPriority": false,
+      "analystPriority": true,
       "movePct": 6.030497481542807,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "MRVL"
+        "MRVL",
+        "SPCX",
+        "BE"
       ],
-      "eventType": "",
-      "score": 10.5,
+      "eventType": "跨公司事件",
+      "score": 222.0,
       "featured": true,
       "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "BE",
-      "group": "電力／儲能／資料中心能源",
-      "tag": "題材",
-      "title": "道瓊期貨：市場出清關鍵水平，英偉達、Bloom Energy 引領人工智慧反彈",
-      "summary": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
-      "originalTitle": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
-      "originalSummary": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-01T21:59:54+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 18.08543810414718,
-      "relatedTickers": [
-        "BE",
-        "NVDA"
+      "analystDetails": [
+        {
+          "broker": "Citi",
+          "analyst": "",
+          "rating": "",
+          "action": "",
+          "newTarget": "$284",
+          "oldTarget": "",
+          "reason": "彭博社報導 SpaceX 將使用該公司的系統為其德州主要中心的超級運算設施提供動力後，Bloom Energy 的資料中心增長股上漲了 18%。",
+          "reasonConfidence": "high",
+          "targetTicker": "MRVL",
+          "targetCompany": "Marvell"
+        }
       ],
-      "eventType": "",
-      "score": 36.0,
-      "featured": true,
-      "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "event": "被評級公司：Marvell（MRVL）｜券商：Citi｜目標價：$284｜調整原因：彭博社報導 SpaceX 將使用該公司的系統為其德州主要中心的超級運算設施提供動力後，Bloom Energy 的資料中心增長股上漲了 18%。",
+        "numbers": [
+          "$284"
+        ],
+        "why": "調整原因：彭博社報導 SpaceX 將使用該公司的系統為其德州主要中心的超級運算設施提供動力後，Bloom Energy 的資料中心增長股上漲了 18%。",
         "stance": "",
         "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "takeaway": "調整原因：彭博社報導 SpaceX 將使用該公司的系統為其德州主要中心的超級運算設施提供動力後，Bloom Energy 的資料中心增長股上漲了 18%。",
+        "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 1
     },
     {
       "ticker": "MARKET",
@@ -168,8 +187,8 @@
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "AMZN",
@@ -234,7 +253,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "MARKET",
@@ -301,6 +320,41 @@
       "top10Rank": null
     },
     {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "由於擔心利益衝突，川普關注英偉達股份",
+      "summary": "川普總統領導下的美國政府累積了從小型礦業公司到英特爾等各種企業的股份。批評人士稱，這些持股可能引發利益衝突。",
+      "originalTitle": "Trump eyes Nvidia stake amid concerns about conflict of interest",
+      "originalSummary": "The U.S. government under President Trump has amassed stakes in everything from small mining firms to Intel. Critics say those holdings could raise conflicts of interest.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-eyes-nvidia-stake-amid-214949656.html",
+      "ts": "2026-12-01T21:49:49+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 5.6418918918918814,
+      "relatedTickers": [
+        "INTC",
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 25.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "川普總統領導下的美國政府累積了從小型礦業公司到英特爾等各種企業的股份。批評人士稱，這些持股可能引發利益衝突。",
+        "numbers": [],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "川普總統領導下的美國政府累積了從小型礦業公司到英特爾等各種企業的股份。批評人士稱，這些持股可能引發利益衝突。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "CRDO",
       "group": "高速傳輸",
       "tag": "題材",
@@ -335,7 +389,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 1,
+      "top10Rank": 2,
       "detailSource": "article_or_same_event"
     },
     {
@@ -443,6 +497,74 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "亞馬遜與人工智慧新創公司 Lila Sciences 合作，以 1 億美元的價格尋找新材料",
+      "summary": "",
+      "originalTitle": "Amazon taps AI startup Lila Sciences to find new materials in $100 million deal",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
+      "ts": "2026-12-01T21:43:33+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 15.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "META",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "Meta 的新 Charm 設備能做什麼、不能做什麼",
+      "summary": "Meta Platforms 推出了一款售價 299 美元的全新 Muse Charm。這是一個專門的人工智慧代理，可以接管人們在 iPhone 上所做的一些事情。 Charm 於週二開始發售，但彭博社的 Mark Gurman 已經拿到了一款，並發布了這份報告。",
+      "originalTitle": "Here's What Meta's New Charm Device Can and Can't Do",
+      "originalSummary": "Meta Platforms is out with a new $299 Muse Charm. It's a dedicated ai agent that could take over some of the things people do on their iPhone. The Charm went on sale Tuesday, but Bloomberg's Mark Gurman already got his hands on one and has this report.",
+      "url": "https://finance.yahoo.com/video/heres-metas-charm-device-cant-214205691.html",
+      "ts": "2026-12-01T21:42:05+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 2.28897974647575,
+      "relatedTickers": [
+        "META"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Meta Platforms 推出了一款售價 299 美元的全新 Muse Charm。這是一個專門的人工智慧代理，可以接管人們在 iPhone 上所做的一些事情。 Charm 於週二開始發售，但彭博社的 Mark Gurman 已經拿到了一款，並發布了這份報告。",
+        "numbers": [
+          "$299 M"
+        ],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "Meta Platforms 推出了一款售價 299 美元的全新 Muse Charm。這是一個專門的人工智慧代理，可以接管人們在 iPhone 上所做的一些事情。 Charm 於週二開始發售，但彭博社的 Mark Gurman 已經拿到了一款，並發布了這份報告。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "NVDA",
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
@@ -486,7 +608,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "MU",
@@ -614,7 +736,7 @@
       ],
       "eventType": "",
       "score": 210.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Broadcom（AVGO）｜券商：Mizuho｜目標價：$475｜調整原因：來源未提供具體理由",
@@ -628,17 +750,17 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "SPCX",
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "SpaceX 計畫每年向太空發射價值 190 億美元的晶片",
-      "summary": "早安.平日早上，我會用 3 分鐘總結前一天晚上的紐約市場，但到了週末，我會稍微休息一下，挑選一個有趣的經濟主題與大家分享。本週，稍微改變一下節奏，我想介紹一下 Elon Musk 的同事之間的有趣衝突。",
+      "summary": "",
       "originalTitle": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "originalSummary": "Good morning. On weekday mornings, I deliver a 3-minute summary of the previous night's NY market, but on weekends, I kick back a bit and pick out one intriguing economic topic to share with you.This week, for a slight change of pace, I'd like to introduce an amusing clash between Elon Musk's gr",
-      "url": "https://note.com/glossy_pika5564/n/n86799f0a9f7c?hl=en",
+      "originalSummary": "SpaceX is gearing up for a massive leap, planning to launch up to one million satellites in the coming years. To power this mega network, if the company meets Musk's expectation of deploying 1 GW of compute at an annual rate by the end of 2027, the annual cost of chips alone would be something like $19 billion. The goal? Take their satellite game to the next level. SpaceX seeks $40B debt for GPUs. With FCC approval in hand, SpaceX plans to send up 4,500 satellites every year if the company meets Musk's expectation of deploying 1 GW of compute at an annual rate by the end of 2027. They're teaming up with Tesla and Intel on a new semiconductor plant and planning a Texas data center focused on AI for their satellite network. Still, there are hurdles: regulators want all old satellites safely removed from orbit, and Secure World Foundation is raising concerns about such a huge space project. Despite this, SpaceX is raising $40 billion in debt to purchase GPUs and hopes these moves will help secure even more funding down the line.",
+      "url": "https://www.newsbytesapp.com/news/business/spacex-eyes-up-to-1-million-satellites-19b-chips-possible/tldr",
       "ts": "2026-12-01T21:31:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
@@ -646,24 +768,28 @@
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "SPCX"
+        "SPCX",
+        "INTC",
+        "TSLA"
       ],
-      "eventType": "",
-      "score": 3.0,
-      "featured": true,
+      "eventType": "跨公司事件",
+      "score": 34.5,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "早安.平日早上，我會用 3 分鐘總結前一天晚上的紐約市場，但到了週末，我會稍微休息一下，挑選一個有趣的經濟主題與大家分享。本週，稍微改變一下節奏，我想介紹一下 Elon Musk 的同事之間的有趣衝突。",
+        "event": "SpaceX 正準備實現巨大飛躍，計劃在未來幾年發射多達 100 萬顆衛星。為了為這個巨型網路提供動力，如果該公司達到馬斯克的預期，即到 2027 年底每年部署 1 GW 的運算能力，那麼每年僅晶片的成本就將達到 190 億美元左右。 SpaceX 為 GPU 尋求 400 億美元債務。儘管如此，SpaceX 仍在籌集 400 億美元的債務來購買 GPU，並希望這些舉措有助於確保未來獲得更多資金。",
         "numbers": [
           "$19 billion",
-          "19 billion"
+          "$40B",
+          "$40 billion",
+          "1 GW"
         ],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "早安.平日早上，我會用 3 分鐘總結前一天晚上的紐約市場，但到了週末，我會稍微休息一下，挑選一個有趣的經濟主題與大家分享。本週，稍微改變一下節奏，我想介紹一下 Elon Musk 的同事之間的有趣衝突。",
+        "why": "真正的投資重點是 AI 資料中心的電力需求正在變成算力擴張瓶頸。大型科技公司若開始直接參與電力供給，通常對核電、電網、電力設備與資料中心基礎建設需求偏正面。",
+        "stance": "SpaceX 正準備實現巨大飛躍，計劃在未來幾年發射多達 100 萬顆衛星。為了為這個巨型網路提供動力，如果該公司達到馬斯克的預期，即到 2027 年底每年部署 1 GW 的運算能力，那麼每年僅晶片的成本就將達到 190 億美元左右。目標？將他們的衛星遊戲提升到一個新的水平。 SpaceX 為 GPU 尋求 400 億美元債務。在獲得 FCC 批准後，SpaceX 計畫每年發射 4,500 顆衛星，前提是該公司能夠達到馬斯克的預期，即到 2027 年底每年部署 1 GW 的運算能力。他們正在與特斯拉和英特爾合作建造一座新的半導體工廠，並計劃在德克薩斯州建立一個專注於衛星網路人工智慧的資料中心。儘管如此，仍然存在障礙：監管機構希望將所有舊衛星安全地移出軌道，而安全世界基金會則對如此龐大的太空計畫表示擔憂。",
         "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "takeaway": "真正的投資重點是 AI 資料中心的電力需求正在變成算力擴張瓶頸。大型科技公司若開始直接參與電力供給，通常對核電、電網、電力設備與資料中心基礎建設需求偏正面。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -697,6 +823,41 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "隨著 AI 晶片股延續三天漲勢，Marvell 上調營收前景結束鐘聲",
+      "summary": "",
+      "originalTitle": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
+      "originalSummary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec.",
+      "url": "https://finance.yahoo.com/video/marvell-raises-revenue-outlook-ai-212759223.html",
+      "ts": "2026-12-01T21:27:59+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 6.030497481542807,
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "Romaine Bostick、Carol Massar 和 Tim Stenovec 在彭博電視、彭博廣播電台和 YouTube 上對美國市場進行全面跨平台報道。",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Romaine Bostick、Carol Massar 和 Tim Stenovec 在彭博電視、彭博廣播電台和 YouTube 上對美國市場進行全面跨平台報道。",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -1054,8 +1215,8 @@
       "title": "受 SpaceX 合併傳聞推動，特斯拉股價收在 5 個月高點",
       "summary": "",
       "originalTitle": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-      "originalSummary": "Tesla shares jump on unconfirmed word of a SpaceX deal, yet one number is worrying both bulls and skeptics. Whether shareholders cash in or get shortchanged depends on terms that nobody has seen.",
-      "url": "https://247wallst.com/investing/2026/11/27/tesla-rallies-5-amid-spacex-merger-speculation-rivian-and-spacex-rise-3-is-teslas-439x-p-e-a-warning-sign/",
+      "originalSummary": "Tesla Inc (NASDAQ:TSLA) shares rose as much as 4% to $417 on Monday, while SpaceX Corp (NASDAQ:SPCX) gained 3%, as reports of an impending merger between Elon Musk's two companies lifted both stocks. The Wall Street Journal reported that Tesla, the electric carmaker, and SpaceX, the rocket launch and satellite internet operator, were advancing towards an all-stock merger.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-rally-spacex-merger-164400418.html",
       "ts": "2026-12-01T21:10:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
@@ -1066,19 +1227,23 @@
         "SPCX",
         "TSLA"
       ],
-      "eventType": "",
-      "score": 18.0,
+      "eventType": "跨公司事件",
+      "score": 34.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "特斯拉股價因 SpaceX 交易未經證實的消息而上漲，但有一個數字令看多者和懷疑者都感到擔憂。股東是套現還是被騙，取決於沒有人見過的條款。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "特斯拉股價因 SpaceX 交易未經證實的消息而上漲，但有一個數字令看多者和懷疑者都感到擔憂。股東是套現還是被騙，取決於沒有人見過的條款。",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
+        "event": "週一，特斯拉公司 (NASDAQ:TSLA) 股價上漲 4%，至 417 美元，而 SpaceX 公司 (NASDAQ:SPCX) 則上漲 3%，因有關 Elon Musk 的兩家公司即將合併的報道提振了這兩家公司的股價。 《華爾街日報》報道稱，電動車製造商特斯拉和火箭發射和衛星網路營運商 SpaceX 正在推動全股票合併。",
+        "numbers": [
+          "$417",
+          "4%",
+          "3%"
         ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "stance": "週一，特斯拉公司 (NASDAQ:TSLA) 股價上漲 4%，至 417 美元，而 SpaceX 公司 (NASDAQ:SPCX) 則上漲 3%，因有關 Elon Musk 的兩家公司即將合併的報道提振了這兩家公司的股價。 《華爾街日報》報道稱，電動車製造商特斯拉和火箭發射和衛星網路營運商 SpaceX 正在推動全股票合併。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -1656,7 +1821,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 3
     },
     {
       "ticker": "CRM",
@@ -2248,7 +2413,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "DELL",
@@ -2333,7 +2498,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "CRWD",
@@ -2546,7 +2711,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "MARKET",
@@ -2711,148 +2876,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NBIS",
-      "group": "NeoCloud／AI 算力",
-      "tag": "題材",
-      "title": "Nebius 股價因多年 GPU 交易和合作夥伴擴張而上漲 12.54%",
-      "summary": "",
-      "originalTitle": "Nebius Stocks Jump 12.54% on Multiyear GPU Deal and Partner Expansion",
-      "originalSummary": "Nebius Group ( NASDAQ:NBIS ) shares jumped 12.54% to $107.28 at 10:50 a.m. ET in regular trading on Tuesday, December 1, after the AI cloud provider announced an expanded partner network that lets enterprises buy its AI cloud through IT resellers, along with a multiyear GPU agreement signed through that channel.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-jump-12-54-194157955.html",
-      "ts": "2026-12-01T19:41:57+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 8.717088010070295,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "NBIS"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Nebius Group（納斯達克股票代碼：NBIS）股價於美國東部時間 12 月 1 日星期二上午 10:50 常規交易中上漲 12.54%，至 107.28 美元，此前這家 AI 雲提供商宣布擴大合作夥伴網絡，允許企業透過 IT 經銷商購買其 AI 雲，並透過 GPU 通路協議簽署了一項多年。",
-        "numbers": [
-          "$107.28",
-          "12.54%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Nebius Group（納斯達克股票代碼：NBIS）股價於美國東部時間 12 月 1 日星期二上午 10:50 常規交易中上漲 12.54%，至 107.28 美元，此前這家 AI 雲提供商宣布擴大合作夥伴網絡，允許企業透過 IT 經銷商購買其 AI 雲，並透過 GPU 通路協議簽署了一項多年。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "Meta 的人工智慧眼鏡很快就會直接與一些梅賽德斯-奔馳汽車集成",
-      "summary": "",
-      "originalTitle": "Meta's AI Glasses Will Soon Integrate Directly With Some Mercedes-Benz Vehicles",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczNYNjRsQ3ZEOTd3eEJuUHVSQkdNeFdmYkVsbU9IUW4ydUxJTTBIZXYtZFFsNzhXeEhGeWhYT0sxR3lRTHRoZFVCME5ocGNtcl9TNXFGOUxOeDZLOFJ4UHhVSm5JYkRBdE5wV1RiSU9Zb2c1ZW9nN0ZKdUh0NUE0bEoydXZ3RUEtLUlQeUpPeENBcUNOZ1lURG8wU2x2Um00cDRUbVJ6V2xPVkk2TlZocHh3?oc=5",
-      "ts": "2026-12-01T19:37:44+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 15.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "SpaceX 和特斯拉即將合併鞏固馬斯克的帝國",
-      "summary": "",
-      "originalTitle": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-      "ts": "2026-12-01T19:35:56+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 21.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRM",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "廉價的 Salesforce 股票能否觸及 290 美元？",
-      "summary": "",
-      "originalTitle": "Can Cheap Salesforce Stock Hit $290?",
-      "originalSummary": "Salesforce shares closed at $193.56 on Monday, down about 14% over the past year with dividends counted, while the S&P 500 gained about 9%. At that price you pay about 16 times the company's profit of the past year, against about 22 times for the typical S&P 500 company. The question is whether that is a good business on sale or a fair price for one that has changed, and the company's report on Wednesday, Dec 2 is the next test.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cheap-salesforce-stock-hit-290-193417888.html",
-      "ts": "2026-12-01T19:34:17+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.48047117172969056,
-      "relatedTickers": [
-        "CRM"
-      ],
-      "eventType": "新題材",
-      "score": 13.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "週一，Salesforce 股價收在 193.56 美元，計算股息後，過去一年下跌約 14%，而標準普爾 500 指數上漲約 9%。以這個價格，你支付的價格約為該公司去年利潤的 16 倍，而標準普爾 500 指數公司的平均價格約為 22 倍。問題是，這是否是一筆好的待售業務，還是對於已經發生變化的業務而言，這是一個公平的價格，該公司 12 月 2 日星期三的報告是下一個考驗。",
-        "numbers": [
-          "$290",
-          "$193.56",
-          "14%",
-          "9%"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "週一，Salesforce 股價收在 193.56 美元，計算股息後，過去一年下跌約 14%，而標準普爾 500 指數上漲約 9%。以這個價格，你支付的價格約為該公司去年利潤的 16 倍，而標準普爾 500 指數公司的平均價格約為 22 倍。問題是，這是否是一筆好的待售業務，還是對於已經發生變化的業務而言，這是一個公平的價格，該公司 12 月 2 日星期三的報告是下一個考驗。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
