@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 20:52 台灣時間",
+  "updatedAt": "2026-12-01 21:01 台灣時間",
   "historyUpdatedDate": "2026-12-01",
   "historyLastAttemptAt": "2026-11-30T16:02:00.982741+00:00",
   "historyItemCount": 800,
@@ -15,7 +15,7 @@
       "originalTitle": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
       "originalSummary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-      "ts": "2026-12-01T12:43:44+00:00",
+      "ts": "2026-12-01T12:51:30+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
@@ -28,6 +28,86 @@
       "score": 21.75,
       "featured": true,
       "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "PLTR",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "Bernstein 初評 PLTR Outperform，目標價 $274",
+      "summary": "Investing.com -- Bernstein initiated coverage of Palantir Technologies at Outperform with a $274 price target in a new note, telling investors the company could reach more than $100 billion in annual recurring revenue within 10 years.",
+      "originalTitle": "Bernstein initiated coverage on Palantir Technologies with a new price target",
+      "originalSummary": "Investing.com -- Bernstein initiated coverage of Palantir Technologies at Outperform with a $274 price target in a new note, telling investors the company could reach more than $100 billion in annual recurring revenue within 10 years.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-gets-bullish-palantir-sees-123118440.html",
+      "ts": "2026-12-01T12:46:44+00:00",
+      "sourceType": "broker_priority_scan",
+      "analystPriority": true,
+      "detailSource": "ticker_feed_match",
+      "analystDetails": [
+        {
+          "broker": "Bernstein",
+          "analyst": "",
+          "rating": "Outperform",
+          "action": "初評",
+          "newTarget": "$274",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "PLTR",
+          "targetCompany": "Palantir"
+        }
+      ],
+      "relatedTickers": [
+        "PLTR"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "被評級公司：Palantir（PLTR）｜券商：Bernstein｜動作：初評｜評等：Outperform｜目標價：$274｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$274"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "利多",
+      "title": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement",
+      "summary": "Cerebras stock was being lifted by a partnership with one of its fiercest rivals.",
+      "originalTitle": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement",
+      "originalSummary": "Cerebras stock was being lifted by a partnership with one of its fiercest rivals.",
+      "url": "https://www.barrons.com/articles/cerebras-stock-price-nvidia-df5b9e09?siteid=yhoof2&yptr=yahoo",
+      "ts": "2026-12-01T12:44:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 1.3688617183866159,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 9.0,
+      "featured": true,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -192,8 +272,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "AMD",
+      "group": "CPU 概念股",
       "tag": "題材",
       "title": "根據 SemiAnalysis 的數據，亞馬遜的 Trainium3 的單位美元表現比 Nvidia 的 GB300 高出 2.28 倍",
       "summary": "關鍵要點在 SemiAnalysis 的代理推理基準測試中，亞馬遜 (AMZN:NASDAQ) Trainium3 的性價比是 Nvidia (NVDA:NASDAQ) GB300 NVL72 和 B300 以及 AMD MI355 的 2. 28 倍。",
@@ -203,11 +283,11 @@
       "ts": "2026-12-01T12:31:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3688617183866159,
+      "movePct": 0.7631789701794789,
       "relatedTickers": [
-        "NVDA",
+        "AMD",
         "AMZN",
-        "AMD"
+        "NVDA"
       ],
       "eventType": "",
       "score": 21.0,
@@ -309,7 +389,7 @@
       "top10Rank": null
     },
     {
-      "ticker": "NVDA",
+      "ticker": "CBRS",
       "group": "AI 運算／AI 晶片",
       "tag": "利多",
       "title": "CBRS 股價因 Nvidia 交易而上漲：晶片製造商也在華盛頓 GTC 上推出了 SpaceX 太空計算機",
@@ -320,15 +400,16 @@
       "ts": "2026-12-01T12:29:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3688617183866159,
+      "movePct": 5.645161290322598,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "NVDA",
-        "SPCX"
+        "CBRS",
+        "SPCX",
+        "NVDA"
       ],
       "eventType": "跨公司事件",
-      "score": 34.5,
+      "score": 39.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -351,7 +432,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "早晨風險報告：Nvidia 擴大國家安全、出口管制合規計劃",
-      "summary": "",
+      "summary": "Plus: Amodei calls for ‘speed limits’ on self-improving AI and traders, in a U-turn, are now sending tons of copper from the U.S. to China.",
       "originalTitle": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
       "originalSummary": "Plus: Amodei calls for ‘speed limits’ on self-improving AI and traders, in a U-turn, are now sending tons of copper from the U.S. to China.",
       "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?siteid=yhoof2&yptr=yahoo",
@@ -364,7 +445,7 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": false,
+      "featured": true,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -694,7 +775,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "在 ASML 達到 600 億美元之前，台積電年收入將突破 2,000 億美元——使代工規模成為更快現金成長的賭注",
-      "summary": "Both companies ride the same AI wave, yet one sells the chips and the other sells the machines that make them. After back-to-back October earnings, a single quarter from one now dwarfs the other's entire year. Which layer pays off faster?",
+      "summary": "",
       "originalTitle": "Taiwan Semiconductor Will Cross $200B in Annual Revenue Before ASML Reaches $60B—Making Foundry Scale the Faster Cash-Growth Bet",
       "originalSummary": "Both companies ride the same AI wave, yet one sells the chips and the other sells the machines that make them. After back-to-back October earnings, a single quarter from one now dwarfs the other's entire year. Which layer pays off faster?",
       "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-cross-200b-annual-121515537.html",
@@ -707,7 +788,7 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Both companies ride the same AI wave, yet one sells the chips and the other sells the machines that make them. After back-to-back October earnings, a single quarter from one now dwarfs the other's entire year. Which layer pays off faster?",
@@ -731,7 +812,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "遵循 Ray Dalio 和 Bridgewater 在 Broadcom 上的策略——持有核心股票，在 310-325 美元之間買入",
-      "summary": "儘管 Ray Dalio 的基金減持了微軟、Alphabet、亞馬遜和 NVIDIA 的股票，但其持有的博通股份幾乎沒有受到影響。隨著人工智慧銷量成長兩倍、內部人士拋售以及財報即將到來，一個狹窄的價格區間可能會決定誰是正確的。",
+      "summary": "",
       "originalTitle": "Follow Ray Dalio and Bridgewater’s Playbook on Broadcom—Hold Core Shares, Buy Between $310-$325",
       "originalSummary": "While Ray Dalio's fund trimmed Microsoft, Alphabet, Amazon, and NVIDIA, it left its Broadcom stake nearly untouched. With AI sales tripling, insiders selling, and earnings days away, one narrow price band could decide who is right.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ray-dalio-bridgewater-playbook-broadcom-121506769.html",
@@ -747,16 +828,16 @@
       ],
       "eventType": "",
       "score": 27.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "儘管 Ray Dalio 的基金減持了微軟、Alphabet、亞馬遜和 NVIDIA 的股票，但其持有的博通股份幾乎沒有受到影響。隨著人工智慧銷量成長兩倍、內部人士拋售以及財報即將到來，一個狹窄的價格區間可能會決定誰是正確的。",
+        "event": "While Ray Dalio's fund trimmed Microsoft, Alphabet, Amazon, and NVIDIA, it left its Broadcom stake nearly untouched. With AI sales tripling, insiders selling, and earnings days away, one narrow price band could decide who is right.",
         "numbers": [
           "$310",
           "$325"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "儘管 Ray Dalio 的基金減持了微軟、Alphabet、亞馬遜和 NVIDIA 的股票，但其持有的博通股份幾乎沒有受到影響。隨著人工智慧銷量成長兩倍、內部人士拋售以及財報即將到來，一個狹窄的價格區間可能會決定誰是正確的。",
+        "stance": "While Ray Dalio's fund trimmed Microsoft, Alphabet, Amazon, and NVIDIA, it left its Broadcom stake nearly untouched. With AI sales tripling, insiders selling, and earnings days away, one narrow price band could decide who is right.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -813,7 +894,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "MaxLinear 預計隨著 1.6T 產能的臨近，資料中心光學訂單將延續到 2028 年",
-      "summary": "MaxLinear（納斯達克股票代碼：MXL）財務長兼首席策略長 Steve Litchfield 在公司新聞發布會上表示，MaxLinear（納斯達克股票代碼：MXL）正在為 2027 年下一代資料中心光學產品的成長做準備，客戶將在 2028 年下訂單，並且需求沒有顯示出明顯放緩的跡象。荔枝",
+      "summary": "",
       "originalTitle": "MaxLinear Sees Data Center Optical Orders Stretching Into 2028 as 1.6T Ramp Nears",
       "originalSummary": "MaxLinear (NASDAQ:MXL) is preparing for a ramp in next-generation data center optical products in 2027, with customers placing orders into 2028 and demand showing no significant signs of slowing, Chief Financial Officer and Chief Strategy Officer Steve Litchfield said at a company news event. Litch",
       "url": "https://finance.yahoo.com/technology/articles/maxlinear-sees-data-center-optical-121225356.html",
@@ -826,13 +907,13 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "MaxLinear（納斯達克股票代碼：MXL）財務長兼首席策略長 Steve Litchfield 在公司新聞發布會上表示，MaxLinear（納斯達克股票代碼：MXL）正在為 2027 年下一代資料中心光學產品的成長做準備，客戶將在 2028 年下訂單，並且需求沒有顯示出明顯放緩的跡象。荔枝",
+        "event": "MaxLinear (NASDAQ:MXL) is preparing for a ramp in next-generation data center optical products in 2027, with customers placing orders into 2028 and demand showing no significant signs of slowing, Chief Financial Officer and Chief Strategy Officer Steve Litchfield said at a company news event. Litch",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "MaxLinear（納斯達克股票代碼：MXL）財務長兼首席策略長 Steve Litchfield 在公司新聞發布會上表示，MaxLinear（納斯達克股票代碼：MXL）正在為 2027 年下一代資料中心光學產品的成長做準備，客戶將在 2028 年下訂單，並且需求沒有顯示出明顯放緩的跡象。荔枝",
+        "stance": "MaxLinear (NASDAQ:MXL) is preparing for a ramp in next-generation data center optical products in 2027, with customers placing orders into 2028 and demand showing no significant signs of slowing, Chief Financial Officer and Chief Strategy Officer Steve Litchfield said at a company news event.",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -950,6 +1031,39 @@
         ],
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market",
+      "summary": "",
+      "originalTitle": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today’s Market",
+      "originalSummary": "AI stocks rally, with Bloom Energy leading the way after a report says SpaceX will use its fuel-cell systems to power a data center in Texas.",
+      "url": "https://www.barrons.com/articles/stock-movers-e0a41580?siteid=yhoof2&yptr=yahoo",
+      "ts": "2026-12-01T12:09:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 3.123665860253322,
+      "relatedTickers": [
+        "MRVL",
+        "NVDA"
+      ],
+      "eventType": "跨公司事件",
+      "score": 28.5,
+      "featured": false,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1318,6 +1432,38 @@
       "score": 19.5,
       "featured": false,
       "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "Micron Stock Shrugs Off Rising Chinese Memory Competition",
+      "summary": "",
+      "originalTitle": "Micron Stock Shrugs Off Rising Chinese Memory Competition",
+      "originalSummary": "Micron stock is rising even as China's YMTC claims more of the flash memory market.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-china-97a32516?siteid=yhoof2&yptr=yahoo",
+      "ts": "2026-12-01T11:53:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 6.725403817914821,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -2818,130 +2964,6 @@
       },
       "top10": true,
       "top10Rank": 3
-    },
-    {
-      "ticker": "DELL",
-      "group": "AI Server／資料中心硬體",
-      "tag": "題材",
-      "title": "戴爾股價下跌 46%。這就是為什麼要在 2027 年之前購買。",
-      "summary": "",
-      "originalTitle": "Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027.",
-      "originalSummary": "Dell just raised its outlook on record AI demand, yet the stock keeps falling, and that gap looks like an opportunity.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-stock-down-46-heres-103502151.html",
-      "ts": "2026-12-01T10:35:02+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.609288238263497,
-      "relatedTickers": [
-        "DELL"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "今日股市：投資人關注黃仁勳聽證會，道瓊斯指數、標準普爾 500 指數和納斯達克 100 指數期貨上漲",
-      "summary": "",
-      "originalTitle": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOVZId3A1ejVYcW11VEJNaFBlNk9PWlU3TVlfYk85S2oySnBKWDVZb2pSQm4wMXlzNUpIaHoxTFNIdmZlck5sdkVTMF9BUHdRSFhESWtldDVOTUlNelI5NktSVVNBZnhlVmo1V2Ric192eFpKZC1Cem84WWRSTVU3cDhmeUJsQjJwUjdieVg1RTgtVHZsSXlFeGVKOGdPR2NSQXJIbGJzOEVHVmpia2V6V0g3NnRCX0twSkR4VHRPNktTcU5JXy1kaHc1N3JfWHJ1RGtzRnBIZVRrQ2FGcFFVSEs3S09XNm5XYUp6bE5zamFNb3gzZVVmbjlkTEZNWUFkTmZSeS1mVVVYMHVOU0xqajlaOF8?oc=5",
-      "ts": "2026-12-01T10:33:38+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MRVL",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "11 月人工智慧交易波動較大後，股票期貨走高——NVDA、MRVL、RBRK、NLST 成為焦點",
-      "summary": "",
-      "originalTitle": "Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus",
-      "originalSummary": "Brent crude and WTI futures climbed more than 1% as new attacks in the Strait of Hormuz raised supply concerns.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-tick-higher-november-103317382.html",
-      "ts": "2026-12-01T10:33:17+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.123665860253322,
-      "relatedTickers": [
-        "MRVL"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "2026 年 11 月 30 日標準普爾 500 指數期貨價格",
-      "summary": "",
-      "originalTitle": "S&P 500 futures price on November 30, 2026",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHRsTDl4WHdpanBfTTl2Z2tDNG9wNUgyaTdmSHZyaENLQVFNY2dlbFh6MzRUbjYwN25UX2dnRXQ5d3V2Yi1TbVRYZF9QM0EwNUhxamVSMUc2aFEtVnVId2JYLXVNb2JWRmhMN05Rc1NDS0dlYWVYU0cxakhIdnVKNF9wZVhuai1valhOQkxaaWg5cnJtNnhMN2tPRHBpZEJudDU0aTV4VFZiaE9Jek41Y2w2aGU4TFZ3?oc=5",
-      "ts": "2026-12-01T10:32:08+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
     }
   ],
   "historyItems": [
