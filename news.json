@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 19:08 台灣時間",
+  "updatedAt": "2026-12-02 19:14 台灣時間",
   "historyUpdatedDate": "2026-12-02",
   "historyLastAttemptAt": "2026-12-01T16:02:51.235163+00:00",
   "historyItemCount": 800,
@@ -7,34 +7,144 @@
   "top10Count": 10,
   "items": [
     {
-      "ticker": "MARKET",
-      "group": "市場重點",
+      "ticker": "ADI",
+      "group": "類比／電源／功率／RF",
       "tag": "題材",
-      "title": "隨著人工智慧股降溫和聯準會押注轉變，納斯達剋期貨下跌",
+      "title": "摩根大通將 ADI 全球分銷評級從中性下調至減持，目標價為 10 美元",
       "summary": "",
-      "originalTitle": "Nasdaq Futures Slide As AI Shares Cool And Fed Bets Shift",
+      "originalTitle": "JPMorgan Downgrades ADI Global Distribution to Underweight From Neutral, Price Target is $10",
       "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbTc1dE5EZGdfXzZmOGlRM3BaemhBLTFnUWtVRmtMa3R3Z1ZBWGQ3MnJxczdQTlVMNVlkdHd5MjFqSlB4NGZsWGpSQWJITjh5LXJoSlBnc0t1QzNQamhoWVI4QTVPWDg3VzFRVmM1VmE5RGRzcjByTWlDVXptUzZtVV9CVmo0QVNVYWlfZWtfaw?oc=5",
-      "ts": "2026-12-02T11:00:36+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMno2MTNhSWpUd3FvQUtxY1dvazNyY25BNll0cTNnUGlHM0E4UFIyRjZrT0lrS1dYenVFUTh4V3laUzRUVHpBengwblhqeDBYM2piMmdQMGRlTWh0cmxyS2tremozNHhzVWwwdXlvbE9neGJEa3Q2YzhBMjdvM1RsU1Ntb09zUGlNTWxQLVJJM2FHbFFSOERPS0tvMzJia2ZfSVVsQ0NORnM2UFF1Nzg3cXpmazVWN0txdFNKYmVmeERJWk5nOV9RblVFY3doTHpXTFBKTWdTa3NLSms?oc=5",
+      "ts": "2026-12-02T11:08:22+00:00",
+      "sourceType": "major_broker_global",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "JPMorgan",
+          "analyst": "",
+          "rating": "Underweight",
+          "action": "",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "ADI",
+          "targetCompany": "Analog Devices"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "ADI"
+      ],
       "eventType": "",
-      "score": 20.25,
+      "score": 202.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "event": "被評級公司：Analog Devices（ADI）｜券商：JPMorgan｜評等：Underweight｜調整原因：來源未提供具體理由",
         "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
         "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 5
+    },
+    {
+      "ticker": "AVGO",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Mizuho 調整 AVGO 目標價至 $475",
+      "summary": "",
+      "originalTitle": "Mizuho trims Broadcom’s late-2027 price target to $475 but keeps its Outperform rating.",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjVlQjU5d3RQR1BFbU5LOVI2dTRkaWlCaFlzYmlNTDhhTmY1eERPd2wwdmN6ZUxUODNZWjNzWE9MTmowbGJ3ai1YZFBRT1JkNXdJeTJyTmFJOG1WMVl6RkFvUXhKTWlWa19EbjhzNTFKeVQ5bW5vQXZPTldjYmRfeElqRzI1Sm5ieDdMNEh3?oc=5",
+      "ts": "2026-12-02T11:07:01+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Mizuho",
+          "analyst": "",
+          "rating": "Outperform",
+          "action": "",
+          "newTarget": "$475",
+          "oldTarget": "",
+          "reason": "瑞穗將博通 2027 年底的目標價下調至 475 美元，但維持跑贏大盤評級。",
+          "reasonConfidence": "medium",
+          "targetTicker": "AVGO",
+          "targetCompany": "Broadcom"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "AVGO"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Broadcom（AVGO）｜券商：Mizuho｜評等：Outperform｜目標價：$475｜調整原因：瑞穗將博通 2027 年底的目標價下調至 475 美元，但維持跑贏大盤評級。",
+        "numbers": [
+          "$475"
+        ],
+        "why": "調整原因：瑞穗將博通 2027 年底的目標價下調至 475 美元，但維持跑贏大盤評級。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：瑞穗將博通 2027 年底的目標價下調至 475 美元，但維持跑贏大盤評級。",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 10
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "利多",
+      "title": "UBS 上修 MRVL 目標價至 $210",
+      "summary": "",
+      "originalTitle": "Marvell stock price target raised to $210 by UBS on data center strength",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXJ6NUNqcy00cWkxbWtWX2cxUjc3LTNmS1hnUC0xUjRPREFqN3dfV0g5WEgyTm5uYWFuY0N5aVMweXE4bF9DVVBIQ3lZcU9DblREeUljUUZUa0F4VnZKN3UtLVRRT2otUFVJWm5PZzI4NERWSEtWVkViUXpZdno3QWVRbkZsbUxqbnloQXJYcjlEdDdNRUwwcUdEY1ZRUjVBTEMtQkVJT2xsNHhQNTloVGVMWHVlbi05RGFGSkdfTXVQRGgxVnJpMFNqWDc?oc=5",
+      "ts": "2026-12-02T11:06:44+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "UBS",
+          "analyst": "",
+          "rating": "",
+          "action": "上修",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "MRVL",
+          "targetCompany": "Marvell"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 205.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Marvell（MRVL）｜券商：UBS｜動作：上修｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 3
     },
     {
       "ticker": "CRDO",
@@ -44,8 +154,8 @@
       "summary": "",
       "originalTitle": "Credo Tech stock price target cut to $140 by BofA on margin pressure",
       "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGJJNENCOEFWMDNVdWZRZExjUmEzSGVRRUU0dVBrOEtqVEhpMXdtc0U5R2M2eG9pU0dGRFdUMEhQQTBxMFFRRkExbUhTVzlGQzNuLXhWN2dvdlNNa19qQ2ZrNXBUaDZGc2dxYzBtYzFSN0pqbjhSek9TQ25XNlhjcklyeXFNTzZpZmVwa0UzUHJvakI4SVo3WlNpeWhNd0ZKVXJZVGg5OGZLN21JUkZyRTE1VTZBaGs1dmJhaGxzWlU2UG10MmpV?oc=5",
-      "ts": "2026-12-02T11:00:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDNFVUktSm43bHZhQ1BEQm1hdTRHUVB4NWFoMTMySlRDenk5cUs5QnUzYWU0M19IejFDazNmLWpmZkQzVno0aE5vR0xLdkFCSmVBN1RLX3FsU2htY0pLcHRrM1Q3U3poMU1TYnkyLWc1cFVla3J2QTNDSVFUODU4aVFPMGxUWDZuMTJrZkdET2hldUY2ZVZqQXUtYnZzNUZwRWppMXdubmozNXRkU2laZk5pa1JaTFUyaUJmMHVyNlEybHc0cFZR?oc=5",
+      "ts": "2026-12-02T11:06:44+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
       "analystDetails": [
@@ -80,7 +190,37 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 6
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "隨著人工智慧股降溫和聯準會押注轉變，納斯達剋期貨下跌",
+      "summary": "",
+      "originalTitle": "Nasdaq Futures Slide As AI Shares Cool And Fed Bets Shift",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbTc1dE5EZGdfXzZmOGlRM3BaemhBLTFnUWtVRmtMa3R3Z1ZBWGQ3MnJxczdQTlVMNVlkdHd5MjFqSlB4NGZsWGpSQWJITjh5LXJoSlBnc0t1QzNQamhoWVI4QTVPWDg3VzFRVmM1VmE5RGRzcjByTWlDVXptUzZtVV9CVmo0QVNVYWlfZWtfaw?oc=5",
+      "ts": "2026-12-02T11:00:36+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 20.25,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MRVL",
@@ -128,8 +268,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 5
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MRVL",
@@ -218,8 +358,8 @@
       "summary": "",
       "originalTitle": "Marvell stock price target cut by Wells Fargo amid LITE acquisition update",
       "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFN1cnRVVHd4bk9GUVpwbE9URXJlbjNTU0pNOWJRbEZtMWh0UVBqbVpMVnNiN2ljZDBBTXZIbXdpeEhDS0lJazR1bDFOa1F6ODNzQXA3aUo3RGY1UW9YNjBnbEZTcHo5VjlObDUtVFpWYUNOU1FCUF85RlNETWJkdnVqS0NrbVZWMXhSMGJTTmV0YzVNS2dXcjZQVXRZN1BwOHdQa0RMeW8yOTZXSWZ1NU5LXzB1OXR2ajBvc1VFa2g2NU9mSG1MYVlXVE5MNDQ?oc=5",
-      "ts": "2026-12-02T10:47:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2FMZWtLcFVZWHR1LUpTcmxjeE5PM1FDSXBndURhcjRmNEk3cms1bUgzWi1WeGhfR2ZPeWlxY1hjYzRFZFItN2E3TEg4RUNkSWFfb1dxSUdzWC1wSW04UFV5bEVJdEo3ODlTeldHQm5KZlZvNGN5M19sTHNERlZwYkc3VDM1T1JxZTBQMmJyc1dCaE43amVYZW9HOS1ua281RXRzbFVPaDNpTEFxS3pmRVR3WDlQWXNjc2c1bHlFU3l5QURXcTRhTGx5VDEtMWdt?oc=5",
+      "ts": "2026-12-02T10:50:23+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
       "analystDetails": [
@@ -286,8 +426,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 9
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MRVL",
@@ -435,8 +575,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MRVL",
@@ -502,7 +642,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "CBRS",
@@ -550,7 +690,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "NVDA",
@@ -659,7 +799,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "MaxLinear (MXL) 提升了看似仍被低估的敘事的光學前景",
-      "summary": "MaxLinear (MXL) 上調了 2026 年光學收入預期，理由是供應改善、到 2028 年的堅定客戶承諾以及下一代資料中心 DSP 產品的更高利潤潛力，該公司重新成為焦點。這項指導方針的轉變是伴隨著股價的劇烈波動而出現的。 MaxLinear 的股價 1 天股價回報率上漲 4.9%，過去一周上漲 18.1%，但 30 天股價回報率",
+      "summary": "",
       "originalTitle": "MaxLinear (MXL) Lifts Optical Outlook On A Narrative That Still Looks Undervalued",
       "originalSummary": "MaxLinear (MXL) is back in focus after the company lifted its 2026 optical revenue expectations, citing improved supply, firm customer commitments into 2028, and higher margin potential from its next generation data center DSP products. That guidance shift has arrived alongside sharp share price swings. MaxLinear’s stock has climbed 4.9% on a 1-day share price return and 18.1% over the past week, yet the 30-day share price return is down 26.7%. This hints at fragile short-term momentum on top...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/maxlinear-mxl-lifts-optical-outlook-100858533.html",
@@ -672,10 +812,10 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "MaxLinear (MXL) 上調了 2026 年光學收入預期，理由是供應改善、到 2028 年的堅定客戶承諾以及下一代資料中心 DSP 產品的更高利潤潛力，該公司重新成為焦點。這項指導方針的轉變是伴隨著股價的劇烈波動而出現的。 MaxLinear 的股價 1 天股價回報率上漲 4.9%，過去一周上漲 18.1%，但 30 天股價回報率",
+        "event": "MaxLinear (MXL) 上調了 2026 年光學收入預期，理由是供應改善、到 2028 年的堅定客戶承諾以及下一代資料中心 DSP 產品的更高利潤潛力，該公司重新成為焦點。這項指導方針的轉變是伴隨著股價的劇烈波動而出現的。 MaxLinear 的股票 1 天股價回報率上漲了 4.9%，過去一周上漲了 18.1%，但 30 天股價回報率卻下跌了 26.7%。這暗示短期動能脆弱......",
         "numbers": [
           "4.9%",
           "18.1%",
@@ -699,7 +839,7 @@
       "group": "AI Server／資料中心硬體",
       "tag": "題材",
       "title": "HPE 和 Nvidia 擴展 AI 代理管理和成本視覺工具",
-      "summary": "隨著企業在關鍵工作流程中擴展自主人工智慧代理，新功能增加了治理、成本監控和復原控制。",
+      "summary": "",
       "originalTitle": "HPE and Nvidia expand AI agent management and cost visibility tools",
       "originalSummary": "New capabilities add governance, cost monitoring, and recovery controls as enterprises scale autonomous AI agents across critical workflows.",
       "url": "https://finance.yahoo.com/news/hpe-nvidia-expand-ai-agent-100537721.html",
@@ -713,7 +853,7 @@
       ],
       "eventType": "",
       "score": 25.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -732,7 +872,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "Nvidia 財務長表示，它必須對 Neoclouds 進行「選擇性」。這對 CoreWeave 來說是個壞消息",
-      "summary": "關鍵要點 Nvidia 財務長 Colette Kress 在 12 月 1 日表示，Nvidia 必須對 Neocloud 進行選擇性，因為更高的資本成本讓每個人都重新考慮他們的計劃。",
+      "summary": "",
       "originalTitle": "Nvidia’s CFO Says It Has to “Be Selective” With Neoclouds. That’s Bad News for CoreWeave",
       "originalSummary": "Key TakeawaysNvidia CFO Colette Kress said on Dec. 1 that Nvidia has to be selective with neoclouds, as a higher cost of capital has everyone rethinking their plans.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-cfo-says-selective-neoclouds-100526757.html",
@@ -746,7 +886,7 @@
       ],
       "eventType": "",
       "score": 25.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "關鍵要點 Nvidia 財務長 Colette Kress 在 12 月 1 日表示，Nvidia 必須對 Neocloud 進行選擇性，因為更高的資本成本讓每個人都重新考慮他們的計劃。",
@@ -1438,7 +1578,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -1682,7 +1822,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "NVDA",
@@ -2681,109 +2821,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "立法者就涉嫌間諜關係向黃提出質疑，英偉達試圖安撫投資者",
-      "summary": "",
-      "originalTitle": "Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties",
-      "originalSummary": "WASHINGTON/NEW YORK, Dec 1 (Reuters) - US lawmakers on Tuesday said they remained unconvinced by Nvidia CEO Jensen Huang's explanations about his affair with an alleged Chinese spy, as the chipmaker moved to reassure investors that tighter export controls and recent executive turmoil would not derail its growth. Shares of the world's leading AI chipmaker ended nearly 3% higher on Tuesday, ‌after Chief Financial Officer Colette Kress said growth plans remain intact despite new US export controls",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-cfo-says-everything-intact-181825881.html",
-      "ts": "2026-12-02T06:25:56+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 2.7007538511963025,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "華盛頓/紐約，12 月 1 日（路透社）—美國立法者週二表示，他們仍然不相信英偉達首席執行官黃仁勳關於他與一名涉嫌中國間諜的戀情的解釋，因為該晶片製造商採取行動向投資者保證，更嚴格的出口管制和最近的高管動盪不會破壞其增長。財務長 Colette Kress 表示，儘管美國實施了新的出口管制，但成長計畫仍保持不變，這家全球領先的人工智慧晶片製造商的股價週二收高近 3%",
-        "numbers": [
-          "3%"
-        ],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "華盛頓/紐約，12 月 1 日（路透社）—美國立法者週二表示，他們仍然不相信英偉達首席執行官黃仁勳關於他與一名涉嫌中國間諜的戀情的解釋，因為該晶片製造商採取行動向投資者保證，更嚴格的出口管制和最近的高管動盪不會破壞其增長。財務長 Colette Kress 表示，儘管美國實施了新的出口管制，但成長計畫仍保持不變，這家全球領先的人工智慧晶片製造商的股價週二收高近 3%",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "微軟詳細介紹了人工智慧輔助的 ISP 攻擊，該攻擊在 13 分鐘內破壞了三台對等伺服器",
-      "summary": "",
-      "originalTitle": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GY1ZiNjNweWI0QnBjUWdoWmFHQ2EzZHkxVUJOV0dKWmJiSF8xcFh0ZlhIM1hNbTE3NzJ3Y19uX0lJYXhkZ21CMXdjemF1WnNnWlR0cGN1Ykl5UDR1RFNVYmV4NnVUYTd1MFBvcmNjZXBYU3Z5eFJTOFp2bjA?oc=5",
-      "ts": "2026-12-02T06:22:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "MSFT"
-      ],
-      "eventType": "",
-      "score": 15.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ARM",
-      "group": "CPU 概念股",
-      "tag": "利多",
-      "title": "Arm Holdings (ARM) 入股 AI CPU 新創公司",
-      "summary": "",
-      "originalTitle": "Arm Holdings (ARM) Takes A Stake In AI CPU Startup",
-      "originalSummary": "Arm Holdings (NasdaqGS:ARM) has taken an equity stake in CPU design start-up Nuvacore as part of a new collaboration. The two businesses agreed a broader technology partnership to co-develop next generation CPUs tailored for artificial intelligence workloads. Arm plans to align Nuvacore's designs with its CPU architecture so potential clients can integrate AI focused compute blocks more easily. Arm's investment in Nuvacore and its AI centric CPU partnership only tells part of the story for...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-takes-stake-061230252.html",
-      "ts": "2026-12-02T06:12:30+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.763016577165535,
-      "relatedTickers": [
-        "ARM"
-      ],
-      "eventType": "",
-      "score": 16.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "作為新合作的一部分，Arm Holdings（納斯達克股票代碼：ARM）已入股 CPU 設計新創公司 Nuvacore。兩家公司同意建立更廣泛的技術合作夥伴關係，共同開發專為人工智慧工作負載量身定制的下一代 CPU。 Arm 計劃將 Nuvacore 的設計與其 CPU 架構保持一致，以便潛在客戶可以更輕鬆地整合專注於 AI 的運算模組。 Arm 對 Nuvacore 的投資及其以 AI 為中心的 CPU 合作夥伴關係僅說明了故事的一部分...",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "作為新合作的一部分，Arm Holdings（納斯達克股票代碼：ARM）已入股 CPU 設計新創公司 Nuvacore。兩家公司同意建立更廣泛的技術合作夥伴關係，共同開發專為人工智慧工作負載量身定制的下一代 CPU。 Arm 計劃將 Nuvacore 的設計與其 CPU 架構保持一致，以便潛在客戶可以更輕鬆地整合專注於 AI 的運算模組。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
