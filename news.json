@@ -1,11 +1,43 @@
 {
-  "updatedAt": "2026-12-03 06:45 台灣時間",
+  "updatedAt": "2026-12-03 06:56 台灣時間",
   "historyUpdatedDate": "2026-12-03",
   "historyLastAttemptAt": "2026-12-02T16:11:47.469870+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-02",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check",
+      "summary": "",
+      "originalTitle": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
+      "ts": "2026-12-02T22:38:01+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 6.75,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "MARKET",
       "group": "市場重點",
@@ -32,6 +64,48 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "利多",
+      "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
+      "summary": "Marvell Technology (NASDAQ:MRVL), a provider of data-infrastructure semiconductors for AI and high-speed networking, closed at $153.92, up 0.16%. Shares edged higher after record revenue and a raised outlook, while investors are watching data-center growth and AI spending. Trading volume reached 48.3 million shares, coming in about 91% above its three-month average of 25.3 million shares. Marvell Technology IPO'd in",
+      "originalTitle": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
+      "originalSummary": "Marvell Technology (NASDAQ:MRVL), a provider of data-infrastructure semiconductors for AI and high-speed networking, closed at $153.92, up 0.16%. Shares edged higher after record revenue and a raised outlook, while investors are watching data-center growth and AI spending. Trading volume reached 48.3 million shares, coming in about 91% above its three-month average of 25.3 million shares. Marvell Technology IPO'd in 2000 and has grown 987% since going public.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-223004472.html",
+      "ts": "2026-12-02T22:30:04+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.16268627578577277,
+      "detailSource": "yahoo_or_article_metadata",
+      "analystDetails": [],
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Marvell Technology (NASDAQ:MRVL), a provider of data-infrastructure semiconductors for AI and high-speed networking, closed at $153.92, up 0.16%. Shares edged higher after record revenue and a raised outlook, while investors are watching data-center growth and AI spending. Trading volume reached 48.3 million shares, coming in about 91% above its three-month average of 25.3 million shares. Marvell Technology IPO'd in",
+        "numbers": [
+          "$153.92,",
+          "0.16%",
+          "91%",
+          "987%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Marvell Technology (NASDAQ:MRVL), a provider of data-infrastructure semiconductors for AI and high-speed networking, closed at $153.92, up 0.16%. Shares edged higher after record revenue and a raised outlook, while investors are watching data-center growth and AI spending.",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -327,30 +401,38 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "Snowflake Posts Earnings Miss While Guidance Tops Views",
-      "summary": "Snowflake stock climbed amid Q3 earnings that missed estimates while revenue guidance beat on strong AI product growth.",
+      "summary": "Product revenue accelerated for a fourth straight quarter, up 45% year over year, and management raised full-year product revenue guidance to $6.23 billion. Adjusted earnings missed expectations, end…",
       "originalTitle": "Snowflake Posts Earnings Miss While Guidance Tops Views",
-      "originalSummary": "",
-      "url": "https://www.investors.com/news/technology/snowflake-stock-earnings-snow-q32026/?src=A00220&yptr=yahoo",
+      "originalSummary": "Product revenue accelerated for a fourth straight quarter, up 45% year over year, and management raised full-year product revenue guidance to $6.23 billion. Adjusted earnings missed expectations, end…",
+      "url": "https://247wallst.com/cards/snowflake-q3-2027-earnings-snow-01m8w9kea2t2hex49m78as5crh",
       "ts": "2026-12-02T21:58:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": -0.32363539303350564,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
         "SNOW"
       ],
       "eventType": "",
-      "score": 9.0,
+      "score": 12.0,
       "featured": true,
       "translated": false,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "Product revenue accelerated for a fourth straight quarter, up 45% year over year, and management raised full-year product revenue guidance to $6.23 billion. Adjusted earnings missed expectations, end…",
+        "numbers": [
+          "$6.23 billion",
+          "45%",
+          "6.23 billion"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Product revenue accelerated for a fourth straight quarter, up 45% year over year, and management raised full-year product revenue guidance to $6.23 billion.",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -681,7 +763,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
-      "summary": "The software company said it now expects full-year product revenue of $6.23 billion, up from its previous guidance for $6.07 billion.",
+      "summary": "",
       "originalTitle": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
       "originalSummary": "The software company said it now expects full-year product revenue of $6.23 billion, up from its previous guidance for $6.07 billion.",
       "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc?siteid=yhoof2&yptr=yahoo",
@@ -694,7 +776,7 @@
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -755,7 +837,7 @@
       "group": "太空／國防／無人系統",
       "tag": "利多",
       "title": "SpaceX 與 Nvidia 深化合作，推出 Orbit-Ready AI 平台。但這會花多少錢？",
-      "summary": "關鍵要點 Nvidia 推出了 Kyber Galaxy，這是一款與 SpaceX 一起重新設計的用於軌道運行的 Vera Rubin NVL72 機架，將於 2027 年開始發射。此次合作将 Nvidia 2027 年的更多业务与 SpaceX 联系在一起，据报道野村证券称 SpaceX 是其最大客户。",
+      "summary": "",
       "originalTitle": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
       "originalSummary": "",
       "url": "https://www.investors.com/news/spacex-nvidia-partnership-kyber-galaxy-ai-chips-orbital-data-centers-starmind-costs-ark-invest/?src=A00220&yptr=yahoo",
@@ -770,7 +852,7 @@
       ],
       "eventType": "跨公司事件",
       "score": 34.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -2701,79 +2783,6 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MRVL",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "華爾街錯過了 Marvell Technology 人工智慧浪潮的大局",
-      "summary": "",
-      "originalTitle": "Wall Street Is Missing the Bigger Picture on Marvell Technology's AI Surge",
-      "originalSummary": "Marvell Technology posted record third-quarter results and hiked its fiscal 2028 revenue outlook above $22 billion, yet shares slipped as Wall Street focused on its pending Lumentum buyout.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-missing-bigger-picture-193902633.html",
-      "ts": "2026-12-02T19:39:02+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.16268627578577277,
-      "relatedTickers": [
-        "MRVL",
-        "LITE"
-      ],
-      "eventType": "",
-      "score": 15.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Marvell Technology posted record third-quarter results and hiked its fiscal 2028 revenue outlook above $22 billion, yet shares slipped as Wall Street focused on its pending Lumentum buyout.",
-        "numbers": [
-          "$22 billion",
-          "22 billion"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Marvell Technology posted record third-quarter results and hiked its fiscal 2028 revenue outlook above $22 billion, yet shares slipped as Wall Street focused on its pending Lumentum buyout.",
-        "watch": [
-          "下一季／全年財測是否再次上修或下修",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "SpaceX 與特斯拉的合併可能即將到來。這是阻礙其發展的兩個最大障礙",
-      "summary": "",
-      "originalTitle": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-merger-could-coming-193626658.html",
-      "ts": "2026-12-02T19:36:26+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 1.7236363636363716,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 18.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
