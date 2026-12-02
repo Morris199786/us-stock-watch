@@ -1,11 +1,41 @@
 {
-  "updatedAt": "2026-12-02 22:40 台灣時間",
+  "updatedAt": "2026-12-02 22:45 台灣時間",
   "historyUpdatedDate": "2026-12-02",
   "historyLastAttemptAt": "2026-12-01T16:02:51.235163+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-02",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "人工智慧反彈失敗，標普 500 指數和納斯達克指數低開，聯準會成為焦點",
+      "summary": "",
+      "originalTitle": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTdwVEM4RHNib3pUbGk5YXFTYllISHNrdmpOQlBtcTN6RUpEb0NjTUhDOXZOX0VxeEtXdjQzeWFjVVJPRnE5RkgtOFRpeUlZelV0YXlKejFNQllVX0hrTmxLeThRcEFIdFpKbFBmWnd0ZndhSzhfZHVUdUVtaDV2eUNhdldJdE1NWFdhQUhFS1g0M3R2Rm41TjRzVmpvZDZ0NldhUDhvdw?oc=5",
+      "ts": "2026-12-02T14:37:46+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 20.25,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "AVGO",
       "group": "AI 運算／AI 晶片",
@@ -52,6 +82,55 @@
       "top10Rank": 6
     },
     {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "瑞銀將 Marvell Technology 的目標股價從 200 美元調整至 210 美元，維持買入評級",
+      "summary": "",
+      "originalTitle": "UBS Adjusts Price Target on Marvell Technology to $210 From $200, Keeps Buy Rating",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc3dfczRPREdMVUNiWmVKNGZ0REhndm0tb1ozRUh1N0ROdUFlRmNXTlVFeGFBcFlyMm9PdFg4Ul8yVXBFVlBDRWQzeTZxazNQakM5RDRaVHp6S3pjZWdPSEJzWjBqZVhZanhBcHpuLUItNlhldEhFR2J4VXNlNlBReFBGQ2o0bDN0NDZaMWFreDlrRldQOHpKcE54RWhwSlN3U21ibmdJYWVRcXA0cE1za2NGMFk3TGdjWkwxWlFLc0MyV0NqUFpVcmgtMUs?oc=5",
+      "ts": "2026-12-02T14:28:59+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "UBS",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "上修",
+          "newTarget": "$210",
+          "oldTarget": "$200",
+          "reason": "瑞銀將 Marvell Technology 的目標股價從 200 美元調整至 210 美元，維持買入評級",
+          "reasonConfidence": "medium",
+          "targetTicker": "MRVL",
+          "targetCompany": "Marvell"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Marvell（MRVL）｜券商：UBS｜動作：上修｜評等：Buy｜目標價：$210（原 $200）｜調整原因：瑞銀將 Marvell Technology 的目標股價從 200 美元調整至 210 美元，維持買入評級",
+        "numbers": [
+          "$200",
+          "$210"
+        ],
+        "why": "調整原因：瑞銀將 Marvell Technology 的目標股價從 200 美元調整至 210 美元，維持買入評級",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：瑞銀將 Marvell Technology 的目標股價從 200 美元調整至 210 美元，維持買入評級",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MSFT",
       "group": "CSP",
       "tag": "題材",
@@ -63,7 +142,7 @@
       "ts": "2026-12-02T14:28:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8823034534976681,
+      "movePct": -1.301897110166994,
       "relatedTickers": [
         "MSFT"
       ],
@@ -101,7 +180,7 @@
       "ts": "2026-12-02T14:27:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.3627413374248794,
+      "movePct": -3.6472318117887648,
       "relatedTickers": [
         "NVDA"
       ],
@@ -133,7 +212,7 @@
       "ts": "2026-12-02T14:26:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.7221881920557847,
+      "movePct": -1.8329171182207893,
       "relatedTickers": [
         "TSLA"
       ],
@@ -169,7 +248,7 @@
       "ts": "2026-12-02T14:23:55+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.9029640353550583,
+      "movePct": 1.0057909174032265,
       "analystDetails": [
         {
           "broker": "Rosenblatt",
@@ -217,7 +296,7 @@
       "ts": "2026-12-02T14:22:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.9029640353550583,
+      "movePct": 1.0057909174032265,
       "relatedTickers": [
         "AMZN"
       ],
@@ -249,7 +328,7 @@
       "ts": "2026-12-02T14:21:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.7818181818181724,
+      "movePct": -0.552654545454534,
       "relatedTickers": [
         "SPCX",
         "TSLA"
@@ -318,6 +397,44 @@
       "top10": false,
       "top10Rank": null,
       "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "ASTS",
+      "group": "太空／國防／無人系統",
+      "tag": "題材",
+      "title": "AST SpaceMobile 股票的風險是否比人們想像的要高？",
+      "summary": "如果您持有 AST SpaceMobile 股票，過去的一周可能會讓您鬆一口氣。該股上漲約 15%，標普 500 指數上漲約 2%，12 月 1 日星期二收在 29.55 美元。這樣的一週會讓人們感覺風險比實際情況還要小。",
+      "originalTitle": "Is AST SpaceMobile Stock Riskier Than It Feels?",
+      "originalSummary": "If you own AST SpaceMobile stock, the past week probably felt like relief. The shares gained about 15% while the S&P 500 rose about 2%, and they closed at $29.55 on Tuesday, December 1. A week like that can make the risk feel smaller than it is.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-stock-riskier-feels-142045521.html",
+      "ts": "2026-12-02T14:20:45+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -1.6920473773265665,
+      "relatedTickers": [
+        "ASTS"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "如果您持有 AST SpaceMobile 股票，過去的一周可能會讓您鬆一口氣。該股上漲約 15%，標普 500 指數上漲約 2%，12 月 1 日星期二收在 29.55 美元。這樣的一週會讓人們感覺風險比實際情況還要小。",
+        "numbers": [
+          "$29.55",
+          "15%",
+          "2%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "如果您持有 AST SpaceMobile 股票，過去的一周可能會讓您鬆一口氣。該股上漲約 15%，標普 500 指數上漲約 2%，12 月 1 日星期二收在 29.55 美元。這樣的一週會讓人們感覺風險比實際情況還要小。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "NVDA",
@@ -396,7 +513,7 @@
       "ts": "2026-12-02T14:15:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.655040020823829,
+      "movePct": -0.7678792217088448,
       "relatedTickers": [
         "MRVL",
         "NVDA"
@@ -469,7 +586,7 @@
       ],
       "eventType": "",
       "score": 15.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -495,7 +612,7 @@
       "ts": "2026-12-02T14:14:13+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.655040020823829,
+      "movePct": -0.7678792217088448,
       "relatedTickers": [
         "MRVL"
       ],
@@ -574,7 +691,7 @@
       "ts": "2026-12-02T14:12:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -8.677859762293993,
+      "movePct": -9.461847744443963,
       "relatedTickers": [
         "ALAB"
       ],
@@ -611,7 +728,7 @@
       "ts": "2026-12-02T14:11:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2033407146176733,
+      "movePct": -1.4839798791656533,
       "relatedTickers": [
         "MU",
         "NVDA",
@@ -642,24 +759,56 @@
       "top10Rank": null
     },
     {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "報告 Teraf 後英特爾股價下跌",
+      "summary": "",
+      "originalTitle": "Intel Shares Pare Declines After Report Teraf",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWZERkZGNTJyWUpTai0wbEpqa2N5cXpIdjh0dGxwWnp1aFZMdVpvTmw4VmxTUFZmRlBnUGczTHhqUTJteVBsRnAwcUtFMzRGbXpGUG02ZXZCTWJUb2FILTNuVW1PZ3ZXX2E0WXE5bWNvZzdBczdNaHBZZVBoMHZ2TGNxaVU2a1VGRnpjemFJdTlnTnk4RDZVNXpHSDd3cVhyMVdWWEdWNmxSYTg?oc=5",
+      "ts": "2026-12-02T14:09:58+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -4.165334186120873,
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "",
+      "score": 7.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "TXN",
       "group": "類比／電源／功率／RF",
       "tag": "題材",
       "title": "德州儀器 (TI) 股票三年後價值多少？",
-      "summary": "如果對本文或基礎研究有疑問，請發送電子郵件至 help@trefis.com。",
+      "summary": "",
       "originalTitle": "What Could Texas Instruments Stock Be Worth In Three Years?",
       "originalSummary": "For questions about this article or underlying research, email help@trefis.com.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/could-texas-instruments-stock-worth-140945783.html",
       "ts": "2026-12-02T14:09:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.4644067796610094,
+      "movePct": -1.6474576271186536,
       "relatedTickers": [
         "TXN"
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -678,7 +827,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Unusual Machines 執行長在投資者日之前購買 100,000 股股票，股價上漲 7%；紅貓和昂達斯幻燈片 2%",
-      "summary": "Unusual Machines (NYSEAMERICAN:UMAC) 執行長在 12 月 3 日投資者日之前個人購買了股票，這使得這家無人機零件製造商在其行業中脫穎而出。 Unusual Machines 股價為 11.75 美元，早盤交易中上漲 7%。儘管該股今年仍下跌 8%，但這一漲幅延續了 11 月底的大幅反彈 [...]",
+      "summary": "",
       "originalTitle": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
       "originalSummary": "A personal stock purchase by the CEO of Unusual Machines (NYSEAMERICAN:UMAC) is setting the drone components maker apart from its sector ahead of the company’s Investor Day on December 3. Unusual Machines stock is at $11.75, up 7% in morning trading. The gain extends a sharp late-November rebound, though the stock remains down 8% year […]",
       "url": "https://finance.yahoo.com/markets/stocks/articles/unusual-machines-climbs-7-ceo-140903179.html",
@@ -692,7 +841,7 @@
       ],
       "eventType": "",
       "score": 15.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Unusual Machines (NYSEAMERICAN:UMAC) 執行長在 12 月 3 日投資者日之前個人購買了股票，這使得這家無人機零件製造商在其行業中脫穎而出。 Unusual Machines 股價為 11.75 美元，早盤交易中上漲 7%。儘管該股今年仍下跌 8%，但這一漲幅延續了 11 月底的大幅反彈 [...]",
@@ -805,7 +954,7 @@
       "ts": "2026-12-02T14:05:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.1838248763509824,
+      "movePct": -2.491298772669004,
       "relatedTickers": [
         "ORCL"
       ],
@@ -837,7 +986,7 @@
       "ts": "2026-12-02T14:02:40+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -2.655040020823829,
+      "movePct": -0.7678792217088448,
       "analystDetails": [
         {
           "broker": "Jefferies",
@@ -918,7 +1067,7 @@
       "ts": "2026-12-02T13:56:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2033407146176733,
+      "movePct": -1.4839798791656533,
       "relatedTickers": [
         "MU"
       ],
@@ -950,7 +1099,7 @@
       "ts": "2026-12-02T13:55:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.655040020823829,
+      "movePct": -0.7678792217088448,
       "relatedTickers": [
         "MRVL",
         "LITE"
@@ -991,7 +1140,7 @@
       "ts": "2026-12-02T13:53:06+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.655040020823829,
+      "movePct": -0.7678792217088448,
       "relatedTickers": [
         "MRVL",
         "ALAB"
@@ -1029,7 +1178,7 @@
       "ts": "2026-12-02T13:50:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.24812004606734606,
+      "movePct": 0.0,
       "relatedTickers": [
         "CAT"
       ],
@@ -1056,16 +1205,56 @@
       "title": "ADP 就業報告穩健，聯準會、石油擔憂測試標普 500 指數反彈",
       "summary": "",
       "originalTitle": "ADP Jobs Report Is Solid As Fed, Oil Worries Test S&P 500 Rally",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHpBX2NUcy1rQ0lCYkJ2c1FOa0JsVEVvb09OMC0zeU9kRk5uSnJkQXg2NlhpUS0zbXJmbjJWOHc3RlBxb1ZjRS1JZGFUa2sxXzlmT1Zmb3VxWlNKRUpfWWZrdEV0dUhZb0xDMFN3U3d5WGFDVHNnSmlKNXhlSUp1V1RwRUtVa0FKa0pReQ?oc=5",
+      "originalSummary": "Employers added 76,000 jobs in November, in line with expectations, private payroll firm ADP said on Wednesday.Analysts had forecast a gain of 75,000, following an increase of 86,000 in October that was downwardly revised to 67,000.Education and health led the gains, with 40,000 jobs added, while leisure and hospitality also posted gains of 18,000.“The job market is following a familiar script, and in the short run that’s a good thing,” ADP Chief Economist Nela Richardson said in a statement. “Longer term, we’d like to see more dynamism in the job market.”The ADP report was the second this week to show an expanding labor market. On Tuesday, the Bureau of Labor Statistics said there were 7.7 million job openings in October, an increase over the upwardly revised 7.5 million recorded in September. Gains came in finance and insurance (with an addition of 162,000) and the federal government (up 28,000), although they fell by 69,000 in state and local government.Taken together, the twin reports show a balanced labor market, analysts say.“Workers are confident enough to leave their jobs, and employers are opening roles to backfill the newly vacant positions,” Nicole Bachaud, economist at ZipRecruiter, wrote on Tuesday. “That matters because confident workers are the engine of a healthy labor market: they move, they spend, and they push employers to compete. The risk is that more Fed rate hikes could slow this momentum just as it starts to build.”The Federal Reserve meets next week and is widely expected to raise interest rates by a quarter point. Market watchers also expect additional hikes in 2027.On Friday, the BLS will issue its monthly jobs report for November with forecasts for a gain of 85,000 after October’s surprising 165,000 increase.“One area that the market will likely scrutinize closely is wage growth,” BeiChen Lin, senior investment strategist at Russell Investments, wrote on Tuesday. “For now, wage growth has been relatively modest, not yet at a pace that could start pressuring input costs. But we’ll need to see if that trend holds.”",
+      "url": "https://www.usnews.com/news/national-news/articles/2026-12-02/adp-employers-add-76k-jobs-in-november",
       "ts": "2026-12-02T13:50:00+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [],
       "eventType": "新題材",
-      "score": 24.75,
+      "score": 27.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "私人薪資公司ADP週三表示，11月雇主增加了76,000個工作崗位，符合預期。分析師預計10月增加86,000個工作崗位，之後將增加75,000個工作崗位，下調至67,000個。教育和醫療保健領漲，增加了40,000個工作崗位，而休閒和酒店業也增加了18,000個工作崗位。 ADP 首席經濟學家 Nela Richardson 在一份聲明中表示：「這是一個熟悉的劇本，從短期來看這是一件好事。」週二，該局",
+        "numbers": [
+          "7.7 million",
+          "7.5 million"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "私人薪資公司ADP週三表示，11月雇主增加了76,000個工作崗位，符合預期。分析師預計10月增加86,000個工作崗位，之後將增加75,000個工作崗位，下調至67,000個。教育和醫療保健領漲，增加了40,000個工作崗位，而休閒和酒店業也增加了18,000個工作崗位。",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null,
+      "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "$閃迪(SNDK.US)$$特斯拉(TSLA.US)$策略一貫審慎，分析邏輯清晰，對市場變化有著敏銳的洞察力。最近遵循他的做法已經產生了豐厚的回報，我很期待他的未來策略",
+      "summary": "",
+      "originalTitle": "$SanDisk (SNDK.US)$$Tesla (TSLA.US)$ His strategy is consistently prudent, his analytical logic is clear, and he possesses a sharp insight into market shifts. Following his approach recently has yielded solid returns, and I’m looking forward to his future strate",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTdtUGlxdzVEMFFXWHI3LXVYUlFFNGM3NU9OMXZ6Zlo4V25xYjRnbmUzTlpsMkZLLXVVbUJGUHQzSXZiTDI0NWNFVjFQQTg2Wjd4UVhOblJBYlZwZXpVZHNEaFFpQU5uSUJIUnFYVVJpWmVuWlI1WlVDRU9ZQWhvV3pzeGhVeWM1aF9ZN3FfdE50U0IxYXdWNGg1T3g0Z0JPYmJIYUdBbmcxYzc4ZC1GV1Vn?oc=5",
+      "ts": "2026-12-02T13:48:08+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -6.540960903377013,
+      "relatedTickers": [
+        "SNDK",
+        "TSLA"
+      ],
+      "eventType": "",
+      "score": 16.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1192,7 +1381,7 @@
       "ts": "2026-12-02T13:45:34+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.0540337711069334,
+      "movePct": -2.2634146341463435,
       "relatedTickers": [
         "ASML"
       ],
@@ -1227,7 +1416,7 @@
       "ts": "2026-12-02T13:45:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.526293513913879,
+      "movePct": -1.5606814093746757,
       "relatedTickers": [
         "TSM"
       ],
@@ -1264,12 +1453,45 @@
       "ts": "2026-12-02T13:44:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.7013232514177634,
+      "movePct": -0.9451795841209809,
       "relatedTickers": [
         "RKLB"
       ],
       "eventType": "",
       "score": 6.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CRWD",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "利空",
+      "title": "CrowdStrike 的下一步發展可能不僅取決於其 440 億美元的收購",
+      "summary": "",
+      "originalTitle": "CrowdStrike’s Next Leg Higher Could Depend on More Than Its $44 Billion Acquisition",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3VJOVA5RUhkZEZIaHlKTkMwUWVBMzF2R0dCakxmUXRwbGNaTjRFOXdYS2FhT09tVGlTMElnUThINjE3b0tZaXdwa090bzlxVy1QNmp2QjU5cVUtWG9VVEdRTVU1S3ExSHFSNENCbDJNbFVrVl8tMV9WSDVPNmFBZS1hcXRrTjhjLTUwa0FrOHpSQlZXMUl4bWE3MnB0cFlWWVA1LUdueHBkMUp3NjRqZHBBcFJwLTJtRWc?oc=5",
+      "ts": "2026-12-02T13:42:50+00:00",
+      "sourceType": "active_search",
+      "movePct": -4.429754904064898,
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CRWD"
+      ],
+      "eventType": "",
+      "analystPriority": false,
+      "score": 15.75,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1327,7 +1549,7 @@
       "ts": "2026-12-02T13:36:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -6.511707400444355,
+      "movePct": -5.601606562980677,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [
         {
@@ -1455,7 +1677,7 @@
       "ts": "2026-12-02T13:35:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2194715623229824,
+      "movePct": -1.2161396728084473,
       "relatedTickers": [
         "SNOW"
       ],
@@ -1591,7 +1813,7 @@
       "ts": "2026-12-02T13:31:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.7221881920557847,
+      "movePct": -1.8329171182207893,
       "relatedTickers": [
         "TSLA"
       ],
@@ -1623,7 +1845,7 @@
       "ts": "2026-12-02T13:30:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.3627413374248794,
+      "movePct": -3.6472318117887648,
       "relatedTickers": [
         "NVDA",
         "AMZN"
@@ -1656,7 +1878,7 @@
       "ts": "2026-12-02T13:30:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.7818181818181724,
+      "movePct": -0.552654545454534,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
@@ -1689,7 +1911,7 @@
       "ts": "2026-12-02T13:28:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.511707400444355,
+      "movePct": -5.601606562980677,
       "relatedTickers": [
         "CRDO"
       ],
@@ -1708,6 +1930,38 @@
         ],
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CRWD",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "利空",
+      "title": "$CrowdStrike (CRWD.US)$ 他的建議一直非常有價值；我最近按照他的建議買的股票都表現不錯，就是這只跌了。",
+      "summary": "",
+      "originalTitle": "$CrowdStrike (CRWD.US)$ His tips have always been quite valuable; the stocks I bought recently based on his suggestions have performed well—it’s just this one that has fallen.",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGFyVlVESmJpN01JS1VKNmpGNldGZUJJU3d4LUJHQjVZd1A1aUVDWGhfTk53WTMxRVRSNkJzdlQ1TDNqQjhyTVE1M3lkOHNSdmtxSUZMUFJkd0xHak5ES1R4MVo0QlhZSUxHVU5uWEF4VmlyRjZPdnBMQmlPaTVONUkwTHpicG8wbDhNb0dfcVBhcjd4Rk1TbXpyaHk3Q3FnWF9TakFPSnlnaEtKMG1CY2gyNVM?oc=5",
+      "ts": "2026-12-02T13:27:55+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -4.429754904064898,
+      "relatedTickers": [
+        "CRWD"
+      ],
+      "eventType": "",
+      "score": 7.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1851,7 +2105,7 @@
       "ts": "2026-12-02T13:17:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.511707400444355,
+      "movePct": -5.601606562980677,
       "relatedTickers": [
         "CRDO"
       ],
@@ -1948,7 +2202,7 @@
       "ts": "2026-12-02T13:12:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.6878236425506778,
+      "movePct": -0.3230260886718961,
       "relatedTickers": [
         "VRT"
       ],
@@ -1983,7 +2237,7 @@
       "ts": "2026-12-02T13:12:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.2414466248844116,
+      "movePct": 0.9298263639165638,
       "analystDetails": [],
       "relatedTickers": [
         "CRM"
@@ -2022,7 +2276,7 @@
       "ts": "2026-12-02T13:11:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2739918050463594,
+      "movePct": -1.681043778304947,
       "relatedTickers": [
         "AMD"
       ],
@@ -2278,7 +2532,7 @@
       "ts": "2026-12-02T12:59:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.31570822076419,
+      "movePct": -3.1117329216518663,
       "relatedTickers": [
         "NBIS",
         "NVDA",
@@ -2312,7 +2566,7 @@
       "ts": "2026-12-02T12:59:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.5292495907641923,
+      "movePct": -0.26535711208754975,
       "relatedTickers": [
         "LITE",
         "MRVL"
@@ -2337,6 +2591,39 @@
       "top10Rank": null
     },
     {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "異常期權活動：SanDisk 盤前下跌 5.9%。最活躍的看跌合約飆漲39%，有2張合約成交。",
+      "summary": "",
+      "originalTitle": "Unusual Options Activity: SanDisk Down 5.9% Premarket. The Most Active Put Contract Surges 39%, With 2 Contracts Traded.",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFdJUFcyeFpLN2VjS3hOb21Yd01VeFdXNDVuZXhLUmZERmdXZXVDM0g3VFBTNURMS0NURHZmeDNLa05kSlY4alg3SUJIMk1BMWNMMEdmdTk1MjE3a2wxdTlRc09FdzRIbmZRNmpyNjFNelpjWEF6VlZYQ3FmNUdDMl9pY0dsVEE1OHVjOTJJR0xYQWdDNm1rdW5fWVY3ZE9PZE5DTjNnUQ?oc=5",
+      "ts": "2026-12-02T12:57:20+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -6.540960903377013,
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "eventType": "",
+      "score": 7.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "AVGO",
       "group": "AI 運算／AI 晶片",
       "tag": "利空",
@@ -2348,7 +2635,7 @@
       "ts": "2026-12-02T12:57:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.48748610542327375,
+      "movePct": -1.3514304101094,
       "relatedTickers": [
         "AVGO"
       ],
@@ -2385,7 +2672,7 @@
       "ts": "2026-12-02T12:56:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.511707400444355,
+      "movePct": -5.601606562980677,
       "relatedTickers": [
         "CRDO"
       ],
@@ -2423,7 +2710,7 @@
       "ts": "2026-12-02T12:52:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.3627413374248794,
+      "movePct": -3.6472318117887648,
       "relatedTickers": [
         "NVDA"
       ],
@@ -2455,7 +2742,7 @@
       "ts": "2026-12-02T12:48:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.511707400444355,
+      "movePct": -5.601606562980677,
       "relatedTickers": [
         "CRDO"
       ],
@@ -2489,7 +2776,7 @@
       "ts": "2026-12-02T12:47:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.4644067796610094,
+      "movePct": -1.6474576271186536,
       "relatedTickers": [
         "TXN"
       ],
@@ -2622,304 +2909,6 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRDO",
-      "group": "高速傳輸",
-      "tag": "題材",
-      "title": "Needham 調整 CRDO 目標價至 $200",
-      "summary": "",
-      "originalTitle": "Needham cuts Credo Tech stock price target to $200 on soft guidance",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONHJQRFRfWXN4Zy1mOWxyQjV4eVJKNnE1VW04dGk2REhycFgydVdRZGxOQXZ5dXJjOHYyM2Z3OHJJMTFKRkYxTVNKTVRUbFBJZDIyV3R6REtnMUJhdE1xUDdxX0VIdHBmNURXRFlqU3Rrcm9LSlprY1UzZnh5d05DY0NjNlFvZGtNcGxtbEtxclZjSXBjN0FESHc4TWUxQktYVWVtS09hMkR1M2tESjd1TmNLemhULWdPSkc2Rnd1d0F2LXFGLUE?oc=5",
-      "ts": "2026-12-02T12:42:57+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Needham",
-          "analyst": "",
-          "rating": "",
-          "action": "",
-          "newTarget": "$200",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "CRDO",
-          "targetCompany": "Credo"
-        }
-      ],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "CRDO"
-      ],
-      "eventType": "",
-      "score": 198.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Credo（CRDO）｜券商：Needham｜目標價：$200｜調整原因：來源未提供具體理由",
-        "numbers": [
-          "$200"
-        ],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "Lynx 表示，隨著詹森通過國會審查，英偉達股價可能會反彈",
-      "summary": "",
-      "originalTitle": "Nvidia stock could rebound as Jensen survives congressional scrutiny, Lynx says",
-      "originalSummary": "Investing.com -- Nvidia (NASDAQ: NVDA) may be approaching a turning point as CEO Jensen Huang emerges relatively unscathed from an 11-hour congressional hearing, potentially easing concerns that the company’s leadership could become collateral damage in Washington’s escalating scrutiny of AI chip exports to China.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-could-rebound-jensen-124056091.html",
-      "ts": "2026-12-02T12:40:56+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 2.7007538511963025,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Investing.com——英偉達（納斯達克股票代碼：NVDA）可能正在接近一個轉折點，因為首席執行官黃仁勳在長達 11 小時的國會聽證會上相對毫髮無傷，這可能會緩解人們的擔憂，即該公司的領導層可能會因華盛頓對中國人工智能晶片出口的審查不斷升級而受到附帶損害。",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Investing.com——英偉達（納斯達克股票代碼：NVDA）可能正在接近一個轉折點，因為首席執行官黃仁勳在長達 11 小時的國會聽證會上相對毫髮無傷，這可能會緩解人們的擔憂，即該公司的領導層可能會因華盛頓對中國人工智能晶片出口的審查不斷升級而受到附帶損害。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ADI",
-      "group": "類比／電源／功率／RF",
-      "tag": "題材",
-      "title": "JP Morgan 調整 ADI 目標價至 $10",
-      "summary": "",
-      "originalTitle": "JP Morgan downgrades ADI Global Distribution to Underweight from Neutral, sets price target at $10",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmhURElLbW1NWlJvZ0dNNDhyb09jU3BQeDJVSVlGd0k3NXNObzFBbnZsdElBZ3JyWGJ5VHp6YkViU1hqV1ZOZ0lUWmFjRHJtcXhRRzd0RUFSV20xdkRCZlpCcUJOMlB1cXFKMFhUSTVQa1BmbnlHVEtMR0cxbl8wOHMzQ3kxV3I1ZS1zWTFnMkx0QVB6Tkd0YVltdkM2eTRSaEMzQTZRNFlpaWstXy1wT0tHbmI5bG1uUGFmUUdTNkFpZ2xDN3ZmYk9LUjhPVVZRai1zWjdQdlMzaklvZndwczhqWklHRkxod3JSRzBLRQ?oc=5",
-      "ts": "2026-12-02T12:38:57+00:00",
-      "sourceType": "major_broker_global",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "JP Morgan",
-          "analyst": "",
-          "rating": "Underweight",
-          "action": "",
-          "newTarget": "$10",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "ADI",
-          "targetCompany": "Analog Devices"
-        }
-      ],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "ADI"
-      ],
-      "eventType": "",
-      "score": 202.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Analog Devices（ADI）｜券商：JP Morgan｜評等：Underweight｜目標價：$10｜調整原因：來源未提供具體理由",
-        "numbers": [
-          "$10"
-        ],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MRVL",
-      "group": "AI 運算／AI 晶片",
-      "tag": "利空",
-      "title": "Summit Insights 下調 Marvell 評級",
-      "summary": "",
-      "originalTitle": "Marvell downgraded by Summit Insights",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOW9NUkl6LXpNTVV6Q180enJPWU1LTjRsTVhwa2thYmVwbGx6OGRnTjlldS1QYnVSaHlhZEN5cjlacEVHeUczV2ZEb0UwdFRoQTlJR21Rb1ZlOUdtQXAyMVVJOTlwSzVxU3g2aVltYkVtZTBKWXBwbFR5MjFIeGJEcFd3?oc=5",
-      "ts": "2026-12-02T12:37:33+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "MRVL"
-      ],
-      "eventType": "",
-      "score": 202.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "AMZN",
-      "group": "CSP",
-      "tag": "利多",
-      "title": "ServiceNow 擴大了 AWS 在 AI 代理治理方面的合作夥伴關係",
-      "summary": "",
-      "originalTitle": "ServiceNow expands AWS partnership for AI agent governance",
-      "originalSummary": "US software firm ServiceNow has announced new capabilities with Amazon Web Services (AWS) to manage and govern enterprise AI agents across operating environments through its Super Intelligence Control Tower. The integration is part of an expanded partnership between ServiceNow and AWS, linking the Super Intelligence Control Tower with Amazon Bedrock AgentCore.",
-      "url": "https://finance.yahoo.com/news/servicenow-expands-aws-partnership-ai-123456926.html",
-      "ts": "2026-12-02T12:34:56+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.9029640353550583,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "AMZN"
-      ],
-      "eventType": "",
-      "score": 18.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "美國軟體公司 ServiceNow 宣布與 Amazon Web Services (AWS) 合作推出新功能，透過其超級智慧控制塔跨營運環境管理和治理企業人工智慧代理。此次整合是 ServiceNow 與 AWS 之間擴大合作夥伴關係的一部分，將 Super Intelligence Control Tower 與 Amazon Bedrock AgentCore 連接起來。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "美國軟體公司 ServiceNow 宣布與 Amazon Web Services (AWS) 合作推出新功能，透過其超級智慧控制塔跨營運環境管理和治理企業人工智慧代理。此次整合是 ServiceNow 與 AWS 之間擴大合作夥伴關係的一部分，將 Super Intelligence Control Tower 與 Amazon Bedrock AgentCore 連接起來。",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "英偉達的潛在崩潰，人工智慧可能比安然更糟：作者",
-      "summary": "",
-      "originalTitle": "Potential implosion of Nvidia, AI could be worse than Enron: Author",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDZGVZSkFQYmxfNk1JdEZ4eEZ6WEpxa0N3NG1ueGxtSWt2TWhiR05tWk9WX1VtajRaaHd1dUJlQWp2bFJqOVJUMjZ6MTc2UU1acDFDSXFJU0hTOHUzTGt0NGFTVk5TLXAzZUxZc1M5akXSAXZBVV95cUxNVFNOcjBFbURzcE1odENNMjlvYlFIVVNNZHpCLTd6OFZXaXg3bHNXUTNZQ3kwbi1QbXFxMnhtNHFxQmItNjU3RFh2czQ0TGhVWlZkdW5uOXBLYjhidTZyekVKVzdPc0w0d3l2U0VYcWVHZUR1TVZ3?oc=5",
-      "ts": "2026-12-02T12:34:34+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 15.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRDO",
-      "group": "高速傳輸",
-      "tag": "題材",
-      "title": "Credo 的營收翻了一番，但股價仍下跌",
-      "summary": "",
-      "originalTitle": "Credo's Revenue Doubles, but the Stock Still Falls",
-      "originalSummary": "Fiscal second-quarter revenue rose 101.5% from a year earlier",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/credos-revenue-doubles-stock-still-123400798.html",
-      "ts": "2026-12-02T12:34:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -6.511707400444355,
-      "relatedTickers": [
-        "CRDO"
-      ],
-      "eventType": "",
-      "score": 7.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ADI",
-      "group": "類比／電源／功率／RF",
-      "tag": "利空",
-      "title": "分析師下調 ADI Global Distribution 評級並設定新目標價",
-      "summary": "",
-      "originalTitle": "ADI Global Distribution downgraded by Analyst with a new price target",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1oyN0pMUHpYM1FPTWVUNFREMUN6VGVNT3ZoQ2Vld3pXWnVHMGQ5aUU1Q1lxUFo1QjdFVnJfdF9RQi11eTFURFVHSjE3dFRveXRtTHN3bEd5QlpJM2luanBjb0dIalNIYU9sLTBvYUVzM1J1MURZeDA0d3RUZ180ejIxN2hGMldZRjBhZHhqUG03TlhmZ251djd0WUwtcURsc1hsSUd0WG4?oc=5",
-      "ts": "2026-12-02T12:32:06+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "ADI"
-      ],
-      "eventType": "",
-      "score": 202.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
