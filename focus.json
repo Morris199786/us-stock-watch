@@ -1,6 +1,6 @@
 {
   "digestVersion": "focus-catalysts-20261004",
-  "updatedAt": "2026-12-02 22:10 台灣時間",
+  "updatedAt": "2026-12-03 08:02 台灣時間",
   "schedule": {
     "pre": "美東 09:00（開盤前 30 分鐘，自動依 DST/EST）",
     "post": "台灣 08:00"
@@ -15,6 +15,15 @@
     "7 超大異動但催化待確認"
   ],
   "sessions": [
+    {
+      "key": "2026-12-02:post",
+      "session": "post",
+      "sessionLabel": "盤後焦點",
+      "marketDate": "2026-12-02",
+      "generatedAt": "2026-12-03 08:02 台灣時間",
+      "generatedAtIso": "2026-12-03T00:02:07.682666+00:00",
+      "items": []
+    },
     {
       "key": "2026-12-02:pre",
       "session": "pre",
@@ -3367,15 +3376,6 @@
           "score": 931.17
         }
       ]
-    },
-    {
-      "key": "2026-11-18:post",
-      "session": "post",
-      "sessionLabel": "盤後焦點",
-      "marketDate": "2026-11-18",
-      "generatedAt": "2026-11-19 08:00 台灣時間",
-      "generatedAtIso": "2026-11-19T00:00:13.308362+00:00",
-      "items": []
     }
   ]
 }
