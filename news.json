@@ -1,11 +1,43 @@
 {
-  "updatedAt": "2026-12-03 16:16 台灣時間",
+  "updatedAt": "2026-12-03 16:36 台灣時間",
   "historyUpdatedDate": "2026-12-03",
   "historyLastAttemptAt": "2026-12-02T16:11:47.469870+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-03",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "SNOW",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "SNOW Stock Heads For Second Green Week: Snowflake’s AI Business Takes Off, But Analyst Flags Valuation Concerns",
+      "summary": "Morningstar warns that high expectations and strong competition could limit future gains for Snowflake.",
+      "originalTitle": "SNOW Stock Heads For Second Green Week: Snowflake’s AI Business Takes Off, But Analyst Flags Valuation Concerns",
+      "originalSummary": "Morningstar warns that high expectations and strong competition could limit future gains for Snowflake.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/snow-stock-heads-second-green-080446355.html",
+      "ts": "2026-12-03T08:04:46+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -0.32363539303350564,
+      "relatedTickers": [
+        "SNOW"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "PLTR",
       "group": "Cloud／Software／AI 應用",
@@ -597,7 +629,7 @@
       ],
       "eventType": "",
       "score": 9.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1294,7 +1326,7 @@
       "analystPriority": false,
       "relatedTickers": [],
       "eventType": "",
-      "score": 15.75,
+      "score": 13.65,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1326,7 +1358,7 @@
         "BE"
       ],
       "eventType": "",
-      "score": 3.0,
+      "score": 2.6,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1358,7 +1390,7 @@
         "IBM"
       ],
       "eventType": "",
-      "score": 9.0,
+      "score": 7.8,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1423,28 +1455,37 @@
       "title": "OpenAI 與 SpaceX 達成新協議後扭轉了 Cursor 中斷的局面",
       "summary": "",
       "originalTitle": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-reverses-cursor-cutoff-deal-021036278.html",
+      "originalSummary": "SpaceX (SPCX) paid $42.5 billion for Cursor, then added $23.4 billion in equity awards, so stock compensation and dilution will keep coming for years. Cursor's Grok branding could read as lock-in to developers who chose it for neutrality, while rival Google and others each control their own models. The fourth-quarter report is the test: climbing AI revenue and open OpenAI access strengthen the case, while ending access and stalled growth weaken it. On Monday, November 30, 2026, SpaceX ( NASDAQ:SPCX ) retired the Cursor name. SpaceXSI (Grok Build account on X) posted: \"Today, Cursor becomes Grok Build. We also rewrote it from scratch. It's 3-10x faster and uses less memory.\"",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cursor-name-gone-spacex-just-180245367.html",
       "ts": "2026-12-03T02:10:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": 1.7236363636363716,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "SPCX"
+        "SPCX",
+        "GOOGL"
       ],
-      "eventType": "",
-      "score": 5.2,
+      "eventType": "跨公司事件",
+      "score": 24.7,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "SpaceX (SPCX) paid $42.5 billion for Cursor, then added $23.4 billion in equity awards, so stock compensation and dilution will keep coming for years. Cursor's Grok branding could read as lock-in to developers who chose it for neutrality, while rival Google and others each control their own models. The fourth-quarter report is the test: climbing AI revenue and open OpenAI access strengthen the case, while ending access and stalled growth weaken it. On Monday, November 30, 2026, SpaceX ( NASDAQ:SPCX ) retired the Cu",
+        "numbers": [
+          "$42.5 billion",
+          "$23.4 billion",
+          "42.5 billion",
+          "23.4 billion"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "SpaceX (SPCX) paid $42.5 billion for Cursor, then added $23.4 billion in equity awards, so stock compensation and dilution will keep coming for years. Cursor's Grok branding could read as lock-in to developers who chose it for neutrality, while rival Google and others each control their own models.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -1520,13 +1561,14 @@
       "title": "SPCX 股價一夜暴跌：AT&T 詢問 Grain 是否是 SpaceX 在 8B 美元電波競購中的“走馬”",
       "summary": "",
       "originalTitle": "SPCX Stock Slips Overnight: AT&T Asks If Grain Was SpaceX’s ‘Stalking Horse’ In $8B Airwaves Bid",
-      "originalSummary": "",
+      "originalSummary": "Grain agreed to sell T-Mobile's airwaves to SpaceX for a reported $8 billion just 59 days after buying them for $3.6 billion. AT&T wants SpaceX to explain how it will meet the FCC's coverage targets and whether it plans to use a ground network or connect phones directly to satellites. The carrier warned that if a nationwide network proves too expensive to build, SpaceX could leave the airwaves unused or sell them for a profit.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-slips-overnight-t-014737824.html",
       "ts": "2026-12-03T01:47:37+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": 1.7236363636363716,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
         "SPCX"
       ],
@@ -1535,13 +1577,20 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "Grain agreed to sell T-Mobile's airwaves to SpaceX for a reported $8 billion just 59 days after buying them for $3.6 billion. AT&T wants SpaceX to explain how it will meet the FCC's coverage targets and whether it plans to use a ground network or connect phones directly to satellites. The carrier warned that if a nationwide network proves too expensive to build, SpaceX could leave the airwaves unused or sell them for a profit.",
+        "numbers": [
+          "$8B",
+          "$8 billion",
+          "$3.6 billion",
+          "8 billion"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "Grain agreed to sell T-Mobile's airwaves to SpaceX for a reported $8 billion just 59 days after buying them for $3.6 billion. AT&T wants SpaceX to explain how it will meet the FCC's coverage targets and whether it plans to use a ground network or connect phones directly to satellites.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -2712,36 +2761,6 @@
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "道瓊指數期貨連續七日下跌，交易員為就業數據和聯準決定做好準備",
-      "summary": "",
-      "originalTitle": "Dow Futures Slip After Seven-Day Streak as Traders Brace for Payrolls, Fed Decision",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cWpmNHFSMFNXbWVldUlLLUR0QmczYVdLOHFXY1RuUVJ3c0o1Q3NmQ3ZNMzBFUzl2ZE1TMUZ3NllKRFNiWGhSMnRiM0JOQUtuSDhXT2NZblA5OHNGbjVvaTNQYTVNZnBSVTFfTU12d1g0aHdUVUE?oc=5",
-      "ts": "2026-12-02T23:35:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 14.95,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
