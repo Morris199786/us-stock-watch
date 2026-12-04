@@ -1,6 +1,6 @@
 {
   "digestVersion": "focus-catalysts-20261004",
-  "updatedAt": "2026-12-04 08:00 台灣時間",
+  "updatedAt": "2026-12-04 22:07 台灣時間",
   "schedule": {
     "pre": "美東 09:00（開盤前 30 分鐘，自動依 DST/EST）",
     "post": "台灣 08:00"
@@ -15,6 +15,15 @@
     "7 超大異動但催化待確認"
   ],
   "sessions": [
+    {
+      "key": "2026-12-04:pre",
+      "session": "pre",
+      "sessionLabel": "盤前焦點",
+      "marketDate": "2026-12-04",
+      "generatedAt": "2026-12-04 22:07 台灣時間",
+      "generatedAtIso": "2026-12-04T14:07:49.899988+00:00",
+      "items": []
+    },
     {
       "key": "2026-12-03:post",
       "session": "post",
@@ -3638,156 +3647,6 @@
             }
           ],
           "score": 551.54
-        }
-      ]
-    },
-    {
-      "key": "2026-11-20:pre",
-      "session": "pre",
-      "sessionLabel": "盤前焦點",
-      "marketDate": "2026-11-20",
-      "generatedAt": "2026-11-20 22:09 台灣時間",
-      "generatedAtIso": "2026-11-20T14:09:58.482690+00:00",
-      "items": [
-        {
-          "ticker": "MRVL",
-          "name": "Marvell",
-          "group": "AI 運算／AI 晶片",
-          "headline": "Stifel 下修 MRVL 目標價至 $280，維持 Buy",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -4.665270455694381,
-          "movePrice": 132.01,
-          "regularChangePct": -4.857771059502536,
-          "preMarketChangePct": -4.665270455694381,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDRGaUFMOU81VFYzZGQtWXFsNG5NZnpaYVFBV3R0dFc5N3gxWE9LSjFmSTFsM1Y5RmZMNDJ3RnM2Y3hzbVdzT3NQUUFnSFJPSTBJcy1oeUppenQxNlFpT1hONDNicHIzNGxDVkYyTFduek0yMnNiRUhkQkRJaE9WUG8tcmh5ZDFkd0N4b05QZEVVMEpDbTVqcEZKTnkyTjRsRjNfcV9iN1dtVUd5bllDdWw2Q0FMTm44X2MycWRpTWxaMlZoZWZKNUdhN0xpQ3ZOYmhlTG9qTQ?oc=5"
-            }
-          ],
-          "score": 952.02
-        },
-        {
-          "ticker": "CRWV",
-          "name": "CoreWeave",
-          "group": "NeoCloud／AI 算力",
-          "headline": "富國銀行維持 CoreWeave(CRWV.US) 買入評級，維持目標價 115 美元",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -4.478957915831661,
-          "movePrice": 42.8985,
-          "regularChangePct": -6.104955049132343,
-          "preMarketChangePct": -4.478957915831661,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3hDN00tTmhZNTNCMk5SblQ1TkgzZWtlUS10elY0Rk9HcEhqSFh1dTktZW9UbkFOanA3OEhKMEh3aHFoek5yUnJ6eDlEeWFkdFJVTnBDd202X0pLMllJcWRTeU1TT1p5QjBvTERBM3dfeVJLR0lsWk5lekFrMTluN3lfMlFQOU1xbTN5ZXB2YjZzejNwNEtlTWFKUFUzcVBoeHZmOWlCdEp6M3FDUldjMG9mb2RxQQ?oc=5"
-            }
-          ],
-          "score": 950.2
-        },
-        {
-          "ticker": "SNOW",
-          "name": "Snowflake",
-          "group": "Cloud／Software／AI 應用",
-          "headline": "美銀證券將 Snowflake 的目標價從 470 美元下調至 400 美元，維持買入評級",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -2.5131240924829656,
-          "movePrice": 261.84,
-          "regularChangePct": -3.944639153136409,
-          "preMarketChangePct": -2.5131240924829656,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://www.marketscreener.com/news/bofa-securities-cuts-price-target-on-snowflake-to-400-from-470-keeps-buy-rating-ce785ed3db8af223"
-            }
-          ],
-          "score": 939.19
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon",
-          "group": "CSP",
-          "headline": "Oppenheimer 上修 AMZN 目標價至 $310",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -2.140886661227026,
-          "movePrice": 251.86,
-          "regularChangePct": -3.8731605288713,
-          "preMarketChangePct": -2.140886661227026,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVVU0VnhGbThxZ0VnRHdhelA3bzVtUWdZM0xPWnJhUUNaR3FfN0NqNUE0WEF5Ym9oblpiQVNmbEduTGN5NjZwVzJRX0x1SE9vbnFIX21hOUxjb1JzZUZxZ2VQOEpLcTF3QWVnTWU4M25DVlo3UWJBTEVRUWdNR0RWazEtOGpsbUpfbXJfVFdVXzY0XzA5VWFpbmZ5aWpHbkdydHI1WmFTYUs3QjhrV1p1V0pGSXVjZVpCNjRJUUtId2xDdTU5NGZlT2JwSFRONVNTa0Z1UFR2M1FQckJt?oc=5"
-            }
-          ],
-          "score": 937.26
-        },
-        {
-          "ticker": "AEP",
-          "name": "American Electric Power",
-          "group": "電力／儲能／資料中心能源",
-          "headline": "摩根士丹利將美國電力目標價從 130 美元調整至 139 美元",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": 0.8642074097783503,
-          "movePrice": 126.05,
-          "regularChangePct": -1.2094861660079115,
-          "preMarketChangePct": 0.8642074097783503,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-american-electric-power-to-139-from-130-ce785ed3db89f62c"
-            }
-          ],
-          "score": 928.42
         }
       ]
     }
