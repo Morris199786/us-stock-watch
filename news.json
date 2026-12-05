@@ -1,11 +1,98 @@
 {
-  "updatedAt": "2026-12-06 02:08 台灣時間",
+  "updatedAt": "2026-12-06 02:20 台灣時間",
   "historyUpdatedDate": "2026-12-06",
   "historyLastAttemptAt": "2026-12-05T16:02:12.098295+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-05",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "利多",
+      "title": "Goldman Sachs 升評 MU 至 Buy，目標價下修至 $1,100（原 $1,250）",
+      "summary": "Micron Technology ( MU ) stockholders finally caught a break on Thursday, December 3. After a rough two-month stretch left the memory chipmaker around 39% below its June peak of $1,255, shares shot up 5.78% to close at $761.10 after a striking split decision from Goldman Sachs. The bank's veteran analyst James Schneider just upgraded Micron to Buy from Neutral while slashing his 12-month price target by 12%, from $1,",
+      "originalTitle": "Goldman Sachs breaks from Micron’s CEO with a blunt 2028 verdict",
+      "originalSummary": "Micron Technology ( MU ) stockholders finally caught a break on Thursday, December 3. After a rough two-month stretch left the memory chipmaker around 39% below its June peak of $1,255, shares shot up 5.78% to close at $761.10 after a striking split decision from Goldman Sachs. The bank's veteran analyst James Schneider just upgraded Micron to Buy from Neutral while slashing his 12-month price target by 12%, from $1,250 to $1,100.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-breaks-micron-ceo-180700471.html",
+      "ts": "2026-12-05T18:07:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": -4.469846275128098,
+      "detailSource": "yahoo_or_article_metadata",
+      "analystDetails": [
+        {
+          "broker": "Goldman Sachs",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "升評",
+          "newTarget": "$1,100",
+          "oldTarget": "$1,250",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "MU",
+          "targetCompany": "Micron"
+        }
+      ],
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 207.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜動作：升評｜評等：Buy｜目標價：$1,100（原 $1,250）｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$1,250",
+          "$1,100"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 4
+    },
+    {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+      "summary": "Key TakeawaysElon Musk said every announced US chip fab, Samsung’s included, adds up to roughly 10% of Asia’s chipmaking at best. That gap is the case for Intel’s foundry, which lost $10.",
+      "originalTitle": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+      "originalSummary": "Key TakeawaysElon Musk said every announced US chip fab, Samsung’s included, adds up to roughly 10% of Asia’s chipmaking at best. That gap is the case for Intel’s foundry, which lost $10.",
+      "url": "https://finance.yahoo.com/technology/articles/musk-says-us-chip-fabs-175104958.html",
+      "ts": "2026-12-05T17:51:04+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -7.215350459879488,
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Key TakeawaysElon Musk said every announced US chip fab, Samsung’s included, adds up to roughly 10% of Asia’s chipmaking at best. That gap is the case for Intel’s foundry, which lost $10.",
+        "numbers": [
+          "$10.",
+          "10%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "Key TakeawaysElon Musk said every announced US chip fab, Samsung’s included, adds up to roughly 10% of Asia’s chipmaking at best.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "NVDA",
       "group": "AI 運算／AI 晶片",
@@ -649,7 +736,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "利多",
       "title": "為什麼布魯姆能源股本週飆升",
-      "summary": "Bloom's $6 billion backlog could soar higher if this potential partnership pans out.",
+      "summary": "",
       "originalTitle": "Why Bloom Energy Stock Surged This Week",
       "originalSummary": "Bloom's $6 billion backlog could soar higher if this potential partnership pans out.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-surged-154510564.html",
@@ -662,7 +749,7 @@
       ],
       "eventType": "",
       "score": 13.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -692,7 +779,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1017,7 +1104,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "TSLA",
@@ -2464,7 +2551,7 @@
       "analystPriority": false,
       "relatedTickers": [],
       "eventType": "",
-      "score": 15.75,
+      "score": 13.65,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2496,7 +2583,7 @@
         "META"
       ],
       "eventType": "",
-      "score": 12.0,
+      "score": 10.4,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2530,7 +2617,7 @@
         "SK HYNIX"
       ],
       "eventType": "",
-      "score": 16.5,
+      "score": 14.3,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2566,7 +2653,7 @@
         "CRWV"
       ],
       "eventType": "",
-      "score": 13.5,
+      "score": 11.7,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2606,7 +2693,7 @@
         "MSFT"
       ],
       "eventType": "新題材",
-      "score": 25.5,
+      "score": 22.1,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2641,7 +2728,7 @@
         "MU"
       ],
       "eventType": "",
-      "score": 10.5,
+      "score": 9.1,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2724,78 +2811,6 @@
       },
       "top10": false,
       "top10Rank": null
-    },
-    {
-      "ticker": "AXTI",
-      "group": "光通訊／網通",
-      "tag": "題材",
-      "title": "AXTI 261204 21.50P (AXTI261204P21500) 股票選擇權鏈 |行情與新聞",
-      "summary": "",
-      "originalTitle": "AXTI 261204 21.50P (AXTI261204P21500) Stock Options Chain | Quotes & News",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTkJoVFkxSjJQakQwTmt3ZTBGVjVybWxVdm82ZHRDSHp6Zi1QU3lIRko4OWRVY0k4a3NyMHJhMkVxYmZYZW9rUTRYeE1kUGNjSnBQWVJDZjA4QzgtLWswelZhbjJsUGZrSWNqcmRnV1k5NXpJT252VDRHT3Z5LWtHNXRudVV1TGlwOTBkWHNwaVZmV3I3RVNXRXRiVGFvSUY0aTlGR2w0OEU0QTBEMEV3UzBGcURReFhWSVRyakt0ZFJlS3BlN1FYZzFjOERSTUdkLUE0VVRTaklkeVNySmdzdERjcFB5bW5TQnl5bVJzT3hEX1kzaDY1SWVFRWJudGlHdHlCWTlhTEExb1hjWVBhX1Jyb0JZMzBxQjBDSnhRd3JzMGNWbGx0X29oQmhWNFhhQW1KeC1rSTVFYTNRZnc?oc=5",
-      "ts": "2026-12-05T11:59:42+00:00",
-      "sourceType": "moomoo_public",
-      "analystPriority": false,
-      "movePct": -11.288373217307212,
-      "relatedTickers": [
-        "AXTI"
-      ],
-      "eventType": "",
-      "score": 11.7,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ORCL",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "利多",
-      "title": "Cerebras 一週內上漲 12%。與英偉達的交易真的那麼好嗎？",
-      "summary": "",
-      "originalTitle": "Cerebras Is Up 12% in a Week. Is Its Nvidia Deal Really That Good?",
-      "originalSummary": "Key TakeawaysCerebras is up 12% in the past week after a multiyear inference partnership with Nvidia, despite an almost 18% drop on Friday. OpenAI made up 34% of Cerebras’s third-quarter revenue, so a report that it’s behind its revenue plan hit Cerebras, and Oracle too.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-12-week-nvidia-deal-115350310.html",
-      "ts": "2026-12-05T11:53:50+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -9.443773795152755,
-      "relatedTickers": [
-        "ORCL",
-        "NVDA"
-      ],
-      "eventType": "跨公司事件",
-      "score": 35.1,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Key TakeawaysCerebras is up 12% in the past week after a multiyear inference partnership with Nvidia, despite an almost 18% drop on Friday. OpenAI made up 34% of Cerebras’s third-quarter revenue, so a report that it’s behind its revenue plan hit Cerebras, and Oracle too.",
-        "numbers": [
-          "12%",
-          "18%",
-          "34%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Key TakeawaysCerebras is up 12% in the past week after a multiyear inference partnership with Nvidia, despite an almost 18% drop on Friday. OpenAI made up 34% of Cerebras’s third-quarter revenue, so a report that it’s behind its revenue plan hit Cerebras, and Oracle too.",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": true,
-      "top10Rank": 5
     }
   ],
   "historyItems": [
