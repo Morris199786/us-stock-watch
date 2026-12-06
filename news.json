@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 17:44 台灣時間",
+  "updatedAt": "2026-12-06 17:53 台灣時間",
   "historyUpdatedDate": "2026-12-06",
   "historyLastAttemptAt": "2026-12-05T16:02:12.098295+00:00",
   "historyItemCount": 800,
@@ -42,11 +42,11 @@
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "題材",
-      "title": "Goldman Sachs Upgrades Micron as 2028 Supply Risks Emerge",
-      "summary": "",
+      "title": "Goldman Sachs 升評 MU 至 Buy，目標價至 $1,100",
+      "summary": "Micron sank 6% and AMD 9% as OpenAI's revenue miss revived AI spending fears, yet Goldman still sees Micron's pullback as a buying chance. Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand. Goldman cut its Micron target to $1,100 from $1,250 yet upgraded to Buy, betting DRAM supply stays tight through 202",
       "originalTitle": "Goldman Sachs Upgrades Micron as 2028 Supply Risks Emerge",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNlVPM29xaVNnWFFtQi1GU041NVhORlJBb2ZENnN1aTE4bzlFQWdRVFppc3R2MzF2SHhyaHhLLVV5dlFqdngwbFZ2TC1qdGdoZU4yMEhhTzltLW5BX25nRmFLRGxjdEw0SC1xOHFhWU44UQ?oc=5",
+      "originalSummary": "Micron sank 6% and AMD 9% as OpenAI's revenue miss revived AI spending fears, yet Goldman still sees Micron's pullback as a buying chance. Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand. Goldman cut its Micron target to $1,100 from $1,250 yet upgraded to Buy, betting DRAM supply stays tight through 2027 while 2028 demand remains the risk. Goldman Sachs called the recent slump in Micron Technology ( NASDAQ:MU ) a chance for buyers to step in, and the AI chip selloff is testing that view a day later. Micron stock is at $711.66 in morning trading, down 6%. That decline still leaves Micron up 152% year to date (YTD).",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-says-micron-pullback-150356139.html",
       "ts": "2026-12-06T09:00:39+00:00",
       "sourceType": "major_broker_global",
       "analystPriority": true,
@@ -54,27 +54,33 @@
         {
           "broker": "Goldman Sachs",
           "analyst": "",
-          "rating": "",
+          "rating": "Buy",
           "action": "升評",
-          "newTarget": "",
-          "oldTarget": "",
+          "newTarget": "$1,100",
+          "oldTarget": "$1,250",
           "reason": "",
           "reasonConfidence": "none",
           "targetTicker": "MU",
           "targetCompany": "Micron"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "MU"
+        "MU",
+        "AMZN",
+        "AMD",
+        "SK HYNIX"
       ],
-      "eventType": "",
-      "score": 202.5,
+      "eventType": "跨公司事件",
+      "score": 228.0,
       "featured": true,
       "translated": false,
       "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜動作：升評｜調整原因：來源未提供具體理由",
-        "numbers": [],
+        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜動作：升評｜評等：Buy｜目標價：$1,100（原 $1,250）｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$1,250",
+          "$1,100"
+        ],
         "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
         "watch": [],
@@ -82,7 +88,8 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 1
+      "top10Rank": 1,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MARKET",
@@ -698,6 +705,38 @@
       "top10Rank": null
     },
     {
+      "ticker": "NBIS",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "Nebius Group CDR (CAD Hedged)(NBIS) Stock Prices, News, Quotes and Charts - FUTUBULL",
+      "summary": "",
+      "originalTitle": "Nebius Group CDR (CAD Hedged)(NBIS) Stock Prices, News, Quotes and Charts - FUTUBULL",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LQ1liXzZCVzhkSXRtVERTdElfeDdSTUhhM2N6V3VlLXd5UE9hX1ctTWxPWXpsRGNGV3AxbXl2ZHZITllXZ2c0WlRDbkJpWUlY?oc=5",
+      "ts": "2026-12-06T04:40:20+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -11.49325206791466,
+      "relatedTickers": [
+        "NBIS"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "TSLA",
       "group": "EV／AI／機器人",
       "tag": "題材",
@@ -854,7 +893,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 18.0,
+      "score": 15.6,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -886,7 +925,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 17.25,
+      "score": 14.95,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1148,7 +1187,7 @@
       ],
       "eventType": "",
       "score": 11.7,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -2365,7 +2404,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "The U.S. economy already needs hundreds of thousands of skilled trades workers, with the shortfall expected to reach millions as more baby boomers retire, and that's translating to hefty pay for those with the needed expertise. During the Reagan National Defense Forum on Saturday, JPMorgan CEO Jamie Dimon said top defense contractors don't suffer from a lack of capital, which his bank is providing through a $1.5 trillion initiative . Instead, it's the lack of skilled workers that's holding them back.",
+        "event": "美國經濟已經需要數十萬熟練技工，隨著越來越多的嬰兒潮世代退休，缺口預計將達到數百萬，這意味著擁有所需專業知識的人將獲得高薪。在周六的里根國防論壇上，摩根大通首席執行官傑米·戴蒙表示，頂級國防承包商不會遭受資金短缺的困擾，摩根大通正在通過一項 1.5 兆美元的計劃提供資金。相反，缺乏熟練工人阻礙了他們的發展。",
         "numbers": [
           "$1.5"
         ],
@@ -2654,36 +2693,6 @@
       "title": "人工智慧股票拋售暴露集中風險，標普 500 指數下跌",
       "summary": "",
       "originalTitle": "S&P 500 Falls as AI Stock Selloff Exposes Concentration Risk",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUtTXzRuZ1BRSkgxNVJLeDFjcFZ5T1FTRHFKWmZJX1dhSDcxVF9RdGstWm9RRG9qSEMyMEZmY2N4VlMtYmMzYVpHTll2UncySTlEOWI4a1JXMUxuYWxDa0R5WFM0RXMteW5RUnlsRjJHQm5pVDkwWDI5dmZfeW1rVHk5aEdvNm12dGpGdVNQbVNOWGNkZkpOYTNobEZyZDFSZWZyV1E2YTk3b1ZMbkVnSEY5cGNBdw?oc=5",
-      "ts": "2026-12-05T20:45:54+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 7.15,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "儘管大多數股票上漲，標準普爾 500 指數仍下跌：人工智慧集中度是否會成為市場風險？",
-      "summary": "",
-      "originalTitle": "S&P 500 Falls Despite Most Stocks Rising: Is AI Concentration Becoming a Market Risk?",
       "originalSummary": "",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUtTXzRuZ1BRSkgxNVJLeDFjcFZ5T1FTRHFKWmZJX1dhSDcxVF9RdGstWm9RRG9qSEMyMEZmY2N4VlMtYmMzYVpHTll2UncySTlEOWI4a1JXMUxuYWxDa0R5WFM0RXMteW5RUnlsRjJHQm5pVDkwWDI5dmZfeW1rVHk5aEdvNm12dGpGdVNQbVNOWGNkZkpOYTNobEZyZDFSZWZyV1E2YTk3b1ZMbkVnSEY5cGNBdw?oc=5",
       "ts": "2026-12-05T20:45:54+00:00",
