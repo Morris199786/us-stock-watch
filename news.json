@@ -1,11 +1,41 @@
 {
-  "updatedAt": "2026-12-07 06:44 台灣時間",
+  "updatedAt": "2026-12-07 06:49 台灣時間",
   "historyUpdatedDate": "2026-12-07",
   "historyLastAttemptAt": "2026-12-06T16:01:59.365217+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-06",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Meta 希望深化人工智慧硬體推動",
+      "summary": "",
+      "originalTitle": "Meta looks to deepen AI hardware push",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWxEeWVnVXUxN21HbngxVWFBUHNOdWNINmROck1MbTdweEJDcThvYV9HSG9HME5COWVYUG1wZl84aG1aSVo4c2RtWnpHdXc0NTR1NGpITWlIenZMdnBHWlJZT0VCOEVXZGJKV05TRy1FR1NKNm5OV2lpMnNwOFVNeUtVVzZDdHc?oc=5",
+      "ts": "2026-12-06T22:41:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 15.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "ANET",
       "group": "光通訊／網通",
@@ -230,7 +260,7 @@
       ],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1875,7 +1905,7 @@
       "analystPriority": false,
       "relatedTickers": [],
       "eventType": "",
-      "score": 17.25,
+      "score": 14.95,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2446,11 +2476,11 @@
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "利多",
-      "title": "高盛上調 MU 股票回檔後評級，分析師認為 DRAM 供應緊張支撐 2027 年前景",
-      "summary": "",
+      "title": "Goldman Sachs 下修 MU 目標價至 $1,100（原 $1,250）",
+      "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell’s record AI backlog backs up.",
       "originalTitle": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ2RMUVcyOXVlQUdiOHVUak45U3lOWHFyaU5sYW1ZT28ydEwzQnVlVmgyQXRJVU5leUhNYjl5S0NYRVlYX3NSTVZCV2dPcm1tOGk0OTk3QWJjU0x1anVnUnNlNVlaY0NWUnhTOUlLbVJSUi1XUlpLTG9Nb25fM1h6T3BjUUVBNnZuOGN0YkZ0am91YnAwNUpPV1lZMWlaOVBOZFc2dlJ2di1uRkJycmVVQVZJSERTdTU3ZWE3WnRPS1phUzRPcnRYU3BCYXdadlEySGs2dlBzYURFTTBfOTRPX3FQY194dVFGbXY3RHRVOGtQTWQ2RzljLU40Smo?oc=5",
+      "originalSummary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell’s record AI backlog backs up.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-soars-5-goldman-upgrade-183742770.html",
       "ts": "2026-12-06T15:30:26+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -2458,35 +2488,39 @@
         {
           "broker": "Goldman Sachs",
           "analyst": "",
-          "rating": "",
-          "action": "升評",
-          "newTarget": "",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
+          "rating": "Buy",
+          "action": "下修",
+          "newTarget": "$1,100",
+          "oldTarget": "$1,250",
+          "reason": "高盛預計 2027 年 DRAM 供應將吃緊，伺服器需求將保持彈性，戴爾創紀錄的 AI 積壓訂單也證實了這一點。",
+          "reasonConfidence": "high",
           "targetTicker": "MU",
           "targetCompany": "Micron"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "MU"
       ],
       "eventType": "",
-      "score": 175.5,
+      "score": 178.1,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜動作：升評｜調整原因：來源未提供具體理由",
-        "numbers": [],
-        "why": "調整原因：來源未提供具體調整理由",
+        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜動作：下修｜評等：Buy｜目標價：$1,100（原 $1,250）｜調整原因：高盛預計 2027 年 DRAM 供應將吃緊，伺服器需求將保持彈性，戴爾創紀錄的 AI 積壓訂單也證實了這一點。",
+        "numbers": [
+          "$1,250",
+          "$1,100"
+        ],
+        "why": "調整原因：高盛預計 2027 年 DRAM 供應將吃緊，伺服器需求將保持彈性，戴爾創紀錄的 AI 積壓訂單也證實了這一點。",
         "stance": "",
         "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
+        "takeaway": "調整原因：高盛預計 2027 年 DRAM 供應將吃緊，伺服器需求將保持彈性，戴爾創紀錄的 AI 積壓訂單也證實了這一點。",
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 2,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "NVDA",
@@ -2724,40 +2758,6 @@
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "AMZN",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "財富稅辯論使亞馬遜股票和消費者可自由支配支出成為焦點",
-      "summary": "",
-      "originalTitle": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
-      "originalSummary": "Politics is suddenly colliding with portfolios as a proposed federal wealth tax on billionaires moves from talking point to real policy risk, and that debate could reshape where discretionary dollars eventually get spent. Investors watching this tug of war over taxation and redistribution may find fresh angles in consumer-facing stocks exposed to any future shift in household cash flow. This article examines three U.S. Consumer Discretionary stocks from our screener that appear aligned with...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html",
-      "ts": "2026-12-06T15:09:28+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.6461859494551256,
-      "relatedTickers": [
-        "AMZN"
-      ],
-      "eventType": "",
-      "score": 10.4,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "隨著擬議的針對億萬富翁的聯邦財富稅從討論話題轉變為真正的政策風險，政治突然與投資組合發生衝突，而這場辯論可能會重塑可自由支配資金的最終支出方向。關注這場稅收和再分配拉鋸戰的投資者可能會在面臨家庭現金流未來變化的面向消費者的股票中找到新的角度。本文研究了我們篩選器中的三隻美國非必需消費品股票，這些股票似乎與…",
-        "numbers": [],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "隨著擬議的針對億萬富翁的聯邦財富稅從討論話題轉變為真正的政策風險，政治突然與投資組合發生衝突，而這場辯論可能會重塑可自由支配資金的最終支出方向。關注這場稅收和再分配拉鋸戰的投資者可能會在面臨家庭現金流未來變化的面向消費者的股票中找到新的角度。本文研究了我們篩選器中的三隻美國非必需消費品股票，這些股票似乎與…",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
       },
       "top10": false,
