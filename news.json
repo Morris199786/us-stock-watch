@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 11:50 台灣時間",
+  "updatedAt": "2026-12-07 11:58 台灣時間",
   "historyUpdatedDate": "2026-12-07",
   "historyLastAttemptAt": "2026-12-06T16:01:59.365217+00:00",
   "historyItemCount": 800,
@@ -10,11 +10,11 @@
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "利空",
-      "title": "Goldman Sachs 下修 MU 目標價至 $1,100",
-      "summary": "",
+      "title": "Goldman Sachs 升評 MU 至 Buy，目標價下修至 $1,100",
+      "summary": "Micron sank 6% and AMD 9% as OpenAI's revenue miss revived AI spending fears, yet Goldman still sees Micron's pullback as a buying chance. Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand. Goldman cut its Micron target to $1,100 from $1,250 yet upgraded to Buy, betting DRAM supply stays tight through 2027 while 2028 demand remains the risk. Goldman Sachs called the recent slump in Micron Technology ( N",
       "originalTitle": "Goldman Sachs Upgrades Micron to Buy but Cuts Price Target to $1,100",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc19xY3ZzVU5xR1NWUmZQT0Z0eWl3M2h0QWQxdGhuci15ZDZ3bGxOVENDZjl3R1hDcmVoWW1BTzlQUUo1ZzRJTFBUWHFsZlFHT24yZmhGM25MNmpzRllxYjBIbEdETkNWMGNNTGd2VHFvaDFfWFZQLXI4R05wOUVReVlTcw?oc=5",
+      "originalSummary": "Micron sank 6% and AMD 9% as OpenAI's revenue miss revived AI spending fears, yet Goldman still sees Micron's pullback as a buying chance. Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand. Goldman cut its Micron target to $1,100 from $1,250 yet upgraded to Buy, betting DRAM supply stays tight through 2027 while 2028 demand remains the risk. Goldman Sachs called the recent slump in Micron Technology ( NASDAQ:MU ) a chance for buyers to step in, and the AI chip selloff is testing that view a day later. Micron stock is at $711.66 in morning trading, down 6%. That decline still leaves Micron up 152% year to date (YTD).",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-says-micron-pullback-150356139.html",
       "ts": "2026-12-07T03:39:27+00:00",
       "sourceType": "major_broker_global",
       "analystPriority": true,
@@ -26,33 +26,37 @@
           "action": "",
           "newTarget": "$1,100",
           "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
+          "reason": "Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand.",
+          "reasonConfidence": "medium",
           "targetTicker": "MU",
           "targetCompany": "Micron"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "MU"
+        "MU",
+        "AMZN",
+        "AMD",
+        "SK HYNIX"
       ],
-      "eventType": "",
-      "score": 202.5,
+      "eventType": "跨公司事件",
+      "score": 228.0,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜評等：Buy｜目標價：$1,100｜調整原因：來源未提供具體理由",
+        "event": "被評級公司：Micron（MU）｜券商：Goldman Sachs｜評等：Buy｜目標價：$1,100｜調整原因：Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand.",
         "numbers": [
           "$1,100"
         ],
-        "why": "調整原因：來源未提供具體調整理由",
+        "why": "調整原因：Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand.",
         "stance": "",
         "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
+        "takeaway": "調整原因：Bears cite TrendForce's forecast of falling NAND prices and Samsung and SK Hynix competing for Amazon's HBM business, but bulls say peak pricing trails peak demand.",
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 2,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "NVDA",
@@ -72,6 +76,37 @@
       ],
       "eventType": "",
       "score": 18.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "2026 year-end volatility outlook: S&P 500, Russell 2000 and the VIX",
+      "summary": "",
+      "originalTitle": "2026 year-end volatility outlook: S&P 500, Russell 2000 and the VIX",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFMZFl2WlZoS2FxR05tbU9ETFpMQ2hiSGRQb2RYZlNxQXlUUnNZZVBfcGV4dkdZdFNDZzNXMms3eGU2dHdSeGQzUmJQYzRva2Zab3BmZEFBa29kNmVLc0pTY1Q1MkpWc1F2bkhGZnhIeDgxRXZPaEtqeHQ0UnRUQzY4Rk9XOHB3Q2pyZHE2bkh3enhkeHdLMjlCYldQYjBveFZKbjA5N0xJaXc?oc=5",
+      "ts": "2026-12-07T03:34:57+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "hasArticleBody": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
       "featured": true,
       "translated": false,
       "investorBrief": {
@@ -269,7 +304,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1396,7 +1431,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 3
     },
     {
       "ticker": "MARKET",
@@ -1621,7 +1656,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "NVDA",
@@ -1741,7 +1776,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 6.75,
+      "score": 5.85,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2688,38 +2723,6 @@
       },
       "top10": true,
       "top10Rank": 10
-    },
-    {
-      "ticker": "CRWD",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "利空",
-      "title": "CRWD 股票警報：網路安全漲勢尚未結束。這才剛開始。",
-      "summary": "",
-      "originalTitle": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started.",
-      "originalSummary": "CrowdStrike shares surge as U.S. agencies warn of encryption risks, while record earnings and a $43.9 billion Zscaler deal add to its growth story.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/crwd-stock-alert-cybersecurity-rally-183003680.html",
-      "ts": "2026-12-06T18:30:03+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.5867756424416513,
-      "relatedTickers": [
-        "CRWD"
-      ],
-      "eventType": "",
-      "score": 7.8,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
     }
   ],
   "historyItems": [
