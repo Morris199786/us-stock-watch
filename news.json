@@ -1,11 +1,43 @@
 {
-  "updatedAt": "2026-12-08 00:12 台灣時間",
+  "updatedAt": "2026-12-08 00:17 台灣時間",
   "historyUpdatedDate": "2026-12-08",
   "historyLastAttemptAt": "2026-12-07T16:07:10.614994+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-07",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Telia 如何在 Amazon Bedrock AgentCore 上擴展團隊擁有的 AI 代理",
+      "summary": "",
+      "originalTitle": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMTl5TEF3cFU1ajFSQUZTeHBPam5lN2xTMi1jWWg4WjF3Q20wWXBKUW1SRkg0LU1ubmprYVppZmstM2J0OUZLbWNpOWlzcC1DbVROMjFXb1dKbERVeUdTbXBkc3M5VzBVQUlXM2VGSDlOWlZaM0hHMzNTZkRmb2NfY1JwTE96WGVEN0UwQXMzR2NiZ3pQZmxNaFFwcDlxOVpsNmc3aXNVa0p5Y3JIam9Hb1pR?oc=5",
+      "ts": "2026-12-07T16:04:49+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 15.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "GEV",
       "group": "電力／儲能／資料中心能源",
@@ -53,6 +85,41 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRM",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "Salesforce 剛停止申報 Agentforce 營收。這對股東意味著什麼",
+      "summary": "Salesforce 的獲利超出了預期，但在一個數字從報告中悄悄消失後，該公司股價下跌。投資人現在面臨一個更棘手的問題：人工智慧引擎是否仍在加速，或者新的報告是否掩蓋了放緩？",
+      "originalTitle": "Salesforce Just Stopped Reporting Agentforce Revenue. Here’s What It Means for Shareholders",
+      "originalSummary": "Salesforce beat earnings estimates, yet the stock sank after one number quietly vanished from the report. Investors now face a harder question: is the AI engine still accelerating, or is the new reporting hiding a slowdown?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-just-stopped-reporting-agentforce-160323124.html",
+      "ts": "2026-12-07T16:03:23+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.5603950507684807,
+      "relatedTickers": [
+        "CRM"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Salesforce 的獲利超出了預期，但在一個數字從報告中悄悄消失後，該公司股價下跌。投資人現在面臨一個更棘手的問題：人工智慧引擎是否仍在加速，或者新的報告是否掩蓋了放緩？",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Salesforce 的獲利超出了預期，但在一個數字從報告中悄悄消失後，該公司股價下跌。投資人現在面臨一個更棘手的問題：人工智慧引擎是否仍在加速，或者新的報告是否掩蓋了放緩？",
+        "watch": [
+          "評級是否持續，以及後續是否有其他大型券商跟進",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
@@ -87,10 +154,10 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "利空",
       "title": "摩根大通下調 GE Vernova 評級，因電力設備訂單達到頂峰",
-      "summary": "",
+      "summary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565492\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":nu",
       "originalTitle": "JPMorgan downgrades GE Vernova as it sees power-equipment orders peaking",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHpWVFdRdDNtaTZyOENwTXdGcUFMZ0xSYXBOQm5ZUmRtc25OaXlaazE0WDMzWTJ4MWRXbWUwbEJJRGRTRVNNM1FwbmxUekdwcFJGTkJTdkl1X3llV3BSNkgtUTRobVU4SnR4OUxmZzZZSE50Y1BuQWFZdXphUUNXNjBWRHlPZUVlbzZrSTE4MEN1dWtjazdRNll3SkRyUmljdjB2aXZNRWpuZw?oc=5",
+      "originalSummary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565492\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":107389564,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"investing|stocks\",\"additionalSectionContentFormattedFull\":\"investing|stocks\",\"authorFormatted\":\"liz napolitano\",\"authorFormattedFull\":\"liz napolitano\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-12-07T13:02:53+0000\",\"dateLastPublished\":\"2026-12-07T13:02:53+0000\",\"datePublished\":\"2026-12-07T13:02:53+0000\",\"description\":\"GE Vernova shares may slow down over the next few years as spending on the AI buildout peaks and then slows down, JPMorgan says.\",\"expires\":null,\"headline\":\"JPMorgan downgrades GE Vernova, citing expected peak in AI capex\",\"id\":108565492,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html\",\"native\":false,\"pageName\":\"108565492|2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex\",\"premium\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"investment stra|stock markets|ge vernova inc\",\"relatedTagsFilteredFormattedFull\":\"investment strategy|stock markets|ge vernova inc\",\"sectionHierarchyFormatted\":\"pro home|cnbc pro|pro analyst cal\",\"sectionHierarchyFormattedFull\":\"pro home|cnbc pro|pro analyst calls\",\"seoTitle\":\"JPMorgan downgrades GE Vernova, citing expected peak in AI capex\",\"shortDateFirstPublished\":\"12\\u002F07\\u002F2026\",\"shortDateLastPublished\":\"12\\u002F07\\u002F2026\",\"shortDatePublished\":\"12\\u002F07\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4Axb6S4\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4AFWiAL\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jZ3eD0\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jZ3fqy\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4AqEIAx\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4AxboZa\"}],\"slug\":\"JPMorgan downgrades GE Vernova, citing expected peak in AI capex\",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"JPMorgan downgrades GE Vernova, citing expected peak in AI capex\",\"tagNameFormatted\":\"jpmorgan downgr\",\"tagNameFormattedFull\":\"jpmorgan downgrades ge vernova citing expected peak in ai capex\",\"template\":\"Regular Article\",\"timeToReadInMinutes\":2,",
+      "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html",
       "ts": "2026-12-07T15:59:04+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -102,28 +169,71 @@
           "action": "降評",
           "newTarget": "",
           "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
+          "reason": "人工智慧的預期峰值資本支出\",\"id\":108565492,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citi ng-expected-peak-in-ai-capex.html\",\"native\":false,\"pageName\":\"108565492|2026\\u002F12\\u002F07\\u002Fjp摩根降級-ge-vernova-引用 ai-capex中的預期峰值\",\"溢價\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFo",
+          "reasonConfidence": "high",
           "targetTicker": "GEV",
           "targetCompany": "GE Vernova"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "GEV"
+        "GEV",
+        "META"
       ],
-      "eventType": "",
-      "score": 202.5,
+      "eventType": "跨公司事件",
+      "score": 228.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：GE Vernova（GEV）｜券商：JPMorgan｜動作：降評｜調整原因：來源未提供具體理由",
+        "event": "被評級公司：GE Vernova（GEV）｜券商：JPMorgan｜動作：降評｜調整原因：人工智慧的預期峰值資本支出\",\"id\":108565492,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citi ng-expected-peak-in-ai-capex.html\",\"native\":false,\"pageName\":\"108565492|2026\\u002F12\\u002F07\\u002Fjp摩根降級-ge-vernova-引用 ai-capex中的預期峰值\",\"溢價\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFo",
         "numbers": [],
-        "why": "調整原因：來源未提供具體調整理由",
+        "why": "調整原因：人工智慧的預期峰值資本支出\",\"id\":108565492,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citi ng-expected-peak-in-ai-capex.html\",\"native\":false,\"pageName\":\"108565492|2026\\u002F12\\u002F07\\u002Fjp摩根降級-ge-vernova-引用 ai-capex中的預期峰值\",\"溢價\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFo",
         "stance": "",
         "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
+        "takeaway": "調整原因：人工智慧的預期峰值資本支出\",\"id\":108565492,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fjpmorgan-downgrades-ge-vernova-citi ng-expected-peak-in-ai-capex.html\",\"native\":false,\"pageName\":\"108565492|2026\\u002F12\\u002F07\\u002Fjp摩根降級-ge-vernova-引用 ai-capex中的預期峰值\",\"溢價\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFo",
         "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 3,
+      "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "NBIS",
+      "group": "NeoCloud／AI 算力",
+      "tag": "利空",
+      "title": "CoreWeave 財務長 Nitin Agrawal 表示「我們花了數年時間開發和證明這個模型。」在發行 30 億美元的股票後，該公司股價下跌 3%，Nebius 下跌 5%",
+      "summary": "CoreWeave（納斯達克股票代碼：CRWV）的財務主管整個週末都在為該公司如何為其增長支付費用進行辯護。現在，市場正在權衡這種防禦措施與新股發售的關係。在 LinkedIn 上關於上週貸款的貼文中，財務長 Nitin Agrawal 寫道：「我們 43 億美元的延遲提取定期貸款 (DDTL) 看到了來自 [...] 的巨大需求。",
+      "originalTitle": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+      "originalSummary": "The finance chief of CoreWeave (NASDAQ:CRWV) spent the weekend defending how the company pays for its growth. Now the market is weighing that defense against a new stock sale. In a LinkedIn post about last week's loan, Chief Financial Officer Nitin Agrawal wrote, \"Our $4.3 billion delayed draw term loan (DDTL) saw incredible demand from […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html",
+      "ts": "2026-12-07T15:58:23+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -6.999508116084607,
+      "relatedTickers": [
+        "NBIS",
+        "CRWV"
+      ],
+      "eventType": "",
+      "score": 19.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "CoreWeave（納斯達克股票代碼：CRWV）的財務主管整個週末都在為該公司如何為其增長支付費用進行辯護。現在，市場正在權衡這種防禦措施與新股發售的關係。在 LinkedIn 上關於上週貸款的貼文中，財務長 Nitin Agrawal 寫道：「我們 43 億美元的延遲提取定期貸款 (DDTL) 看到了來自 [...] 的巨大需求。",
+        "numbers": [
+          "$3 Billion",
+          "$4.3 billion",
+          "3%",
+          "5%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "CoreWeave（納斯達克股票代碼：CRWV）的財務主管整個週末都在為該公司如何為其增長支付費用進行辯護。現在，市場正在權衡這種防禦措施與新股發售的關係。在 LinkedIn 上關於上週貸款的貼文中，財務長 Nitin Agrawal 寫道：「我們 43 億美元的延遲提取定期貸款 (DDTL) 看到了來自 [...] 的巨大需求。",
+        "watch": [
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -132,11 +242,11 @@
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "利空",
-      "title": "伯恩斯坦下調美光評級並設定新目標價",
-      "summary": "",
+      "title": "Bernstein 降評 MU 至 market-perform",
+      "summary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565464\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":nu",
       "originalTitle": "Micron downgraded by Bernstein with a new price target",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdy0tSEY3YlF5S2tVMjBaSE54bmZqRXFCNUU0ek9RbDF2dGJwQTg1ejM3VmFIRFVPWXA4bklqZzZyQUdSdGtmQzdqQWUwRi1zeHBtOG0ySGNycHJ6TDJaZkVKUnNZQmU2WUxIY05iSmZGSnpYVHZNM0d0cTB4aFlfeUZpaW5pdS1Na3hQM3daYWVoOEFOcURSa3BJa0Z5QQ?oc=5",
+      "originalSummary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565464\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1510707,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"investing|stocks\",\"additionalSectionContentFormattedFull\":\"investing|stocks\",\"authorFormatted\":\"liz napolitano\",\"authorFormattedFull\":\"liz napolitano\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-12-07T11:48:22+0000\",\"dateLastPublished\":\"2026-12-07T11:48:22+0000\",\"datePublished\":\"2026-12-07T11:48:22+0000\",\"description\":\"Micron Technology was cut to market-perform from outperform at Bernstein, which said some memory prices are likely soften, an analyst note said.\",\"expires\":null,\"headline\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"id\":108565464,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fmicron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html\",\"native\":false,\"pageName\":\"108565464|2026\\u002F12\\u002F07\\u002Fmicron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-\",\"premium\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"investment stra|stock markets|micron technolo|ishares semicon\",\"relatedTagsFilteredFormattedFull\":\"investment strategy|stock markets|micron technology inc|ishares semiconductor etf\",\"sectionHierarchyFormatted\":\"pro home|cnbc pro|pro analyst cal\",\"sectionHierarchyFormattedFull\":\"pro home|cnbc pro|pro analyst calls\",\"seoTitle\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"shortDateFirstPublished\":\"12\\u002F07\\u002F2026\",\"shortDateLastPublished\":\"12\\u002F07\\u002F2026\",\"shortDatePublished\":\"12\\u002F07\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3VkKEvT\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jmOygV\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4CSZGtJ\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3Xqz9DN\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3XTLf8u\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jz0Ym5\"}],\"slug\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"tagNameFormatted\":\"micron downgrad\",\"tagNameFormattedFull\":\"micron downgraded by bernstein on expect",
+      "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
       "ts": "2026-12-07T15:56:15+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -144,8 +254,8 @@
         {
           "broker": "Bernstein",
           "analyst": "",
-          "rating": "",
-          "action": "降評",
+          "rating": "outperform",
+          "action": "",
           "newTarget": "",
           "oldTarget": "",
           "reason": "",
@@ -154,22 +264,98 @@
           "targetCompany": "Micron"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "MU"
+        "MU",
+        "META"
       ],
-      "eventType": "",
-      "score": 202.5,
+      "eventType": "跨公司事件",
+      "score": 228.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Bernstein｜動作：降評｜調整原因：來源未提供具體理由",
+        "event": "被評級公司：Micron（MU）｜券商：Bernstein｜評等：outperform｜調整原因：來源未提供具體理由",
         "numbers": [],
         "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
         "watch": [],
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 4,
+      "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "CLS",
+      "group": "晶圓代工／封測／EMS",
+      "tag": "題材",
+      "title": "天弘股票剛剛發生了什麼事？",
+      "summary": "天弘股票於 2026 年 12 月 4 日星期五下跌 10.9%。標普 500 指數當天下跌 1.5%。該公司本身在秋季前後沒有發布收益報告或美國證券交易委員會的文件。當天，ChatGPT 的製造商 OpenAI 警告稱，其營收成長正在放緩，人工智慧公司股價下跌。如果你擁有 Celestica，這一天更說明了該股現在與人工智慧支出的情緒有多密切。",
+      "originalTitle": "What Just Happened To Celestica Stock?",
+      "originalSummary": "Celestica stock fell 10.9% on Friday, December 4, 2026. The S&P 500 index lost 1.5% the same day. The company itself put out no earnings report or SEC filing around the fall. The drop came on a day when shares of AI companies slid after OpenAI, the maker of ChatGPT, warned that its revenue growth was slowing. If you own Celestica, the day says more about how closely the stock now tracks the mood around AI spending than about anything the company did.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-celestica-stock-155425862.html",
+      "ts": "2026-12-07T15:54:25+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -8.6396879570941,
+      "relatedTickers": [
+        "CLS"
+      ],
+      "eventType": "",
+      "score": 18.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "天弘股票於 2026 年 12 月 4 日星期五下跌 10.9%。標普 500 指數當天下跌 1.5%。該公司本身在秋季前後沒有發布收益報告或美國證券交易委員會的文件。當天，ChatGPT 的製造商 OpenAI 警告稱，其營收成長正在放緩，人工智慧公司股價下跌。如果你擁有 Celestica，這一天更說明了該股現在與人工智慧支出的情緒有多密切。",
+        "numbers": [
+          "10.9%",
+          "1.5%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "天弘股票於 2026 年 12 月 4 日星期五下跌 10.9%。標普 500 指數當天下跌 1.5%。該公司本身在秋季前後沒有發布收益報告或美國證券交易委員會的文件。當天，ChatGPT 的製造商 OpenAI 警告稱，其營收成長正在放緩，人工智慧公司股價下跌。如果你擁有 Celestica，這一天更說明了該股現在與人工智慧支出的情緒有多密切。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "SPCX",
+      "group": "太空／國防／無人系統",
+      "tag": "題材",
+      "title": "SpaceX 和特斯拉取消史上最大規模合併談判",
+      "summary": "馬斯克 (Elon Musk) 領導的特斯拉和 SpaceX 在兩家公司未能就交易條款達成協議後結束了合併談判。馬斯克同時也是兩家公司的最大股東，他在 10 月表示，兩家公司已成立特別委員會來探討合作。但周一，兩家公司宣布，他們「未能就估值等條款達成一致」。",
+      "originalTitle": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+      "originalSummary": "Tesla and SpaceX, both led by Elon Musk, have ended merger talks after the two firms failed to agree on the terms for a deal. Musk, who is also the biggest shareholder in both companies, said in October the two firms had set up special committees to explore a tie-up. But on Monday, the companies announced that they \"have been unable to reach agreement on the terms, including among other things, with respect to valuation\".",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-tesla-spacex-call-121158255.html",
+      "ts": "2026-12-07T15:54:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -1.242330126505553,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
+      "relatedTickers": [
+        "SPCX",
+        "TSLA"
+      ],
+      "eventType": "",
+      "score": 27.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "馬斯克 (Elon Musk) 領導的特斯拉和 SpaceX 在兩家公司未能就交易條款達成協議後結束了合併談判。馬斯克同時也是兩家公司的最大股東，他在 10 月表示，兩家公司已成立特別委員會來探討合作。但周一，兩家公司宣布，他們「未能就估值等條款達成一致」。",
+        "numbers": [],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "馬斯克 (Elon Musk) 領導的特斯拉和 SpaceX 在兩家公司未能就交易條款達成協議後結束了合併談判。馬斯克同時也是兩家公司的最大股東，他在 10 月表示，兩家公司已成立特別委員會來探討合作。但周一，兩家公司宣布，他們「未能就估值等條款達成一致」。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -186,7 +372,7 @@
       "ts": "2026-12-07T15:50:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.479094933595686,
+      "movePct": -6.999508116084607,
       "relatedTickers": [
         "NBIS",
         "CRWV"
@@ -219,7 +405,7 @@
       "ts": "2026-12-07T15:48:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.605242128815723,
+      "movePct": 5.0311650950934705,
       "relatedTickers": [
         "META"
       ],
@@ -296,7 +482,7 @@
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "題材",
-      "title": "Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727",
+      "title": "當吉姆·西蒙斯 (Jim Simons) 的基金使美光成為排名第一的股票時，每個人都在尖叫“內存峰值”——為什麼我不能停止以 727 美元的價格買入",
       "summary": "內存高峰人群的聲音很大，但有史以來最成功的量化基金之一卻把美光作為最大的賭注。一位投資者解釋了為什麼這次下跌看起來像是一個邀請，以及哪些風險仍然讓他保持專注。",
       "originalTitle": "Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727",
       "originalSummary": "The memory peak crowd is loud, yet one of the most successful quant funds ever just made Micron its biggest bet. One investor explains why the dip looks like an invitation, and which risks still keep him watching.",
@@ -304,14 +490,14 @@
       "ts": "2026-12-07T15:45:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.779075204929309,
+      "movePct": -7.9152225339715105,
       "relatedTickers": [
         "MU"
       ],
       "eventType": "",
       "score": 12.0,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "內存高峰人群的聲音很大，但有史以來最成功的量化基金之一卻把美光作為最大的賭注。一位投資者解釋了為什麼這次下跌看起來像是一個邀請，以及哪些風險仍然讓他保持專注。",
         "numbers": [
@@ -427,7 +613,7 @@
       "ts": "2026-12-07T15:40:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8787213089917367,
+      "movePct": -1.242330126505553,
       "relatedTickers": [
         "SPCX",
         "TSLA"
@@ -462,7 +648,7 @@
       "ts": "2026-12-07T15:40:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8787213089917367,
+      "movePct": -1.242330126505553,
       "relatedTickers": [
         "SPCX",
         "TSLA"
@@ -500,13 +686,13 @@
       "ts": "2026-12-07T15:40:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.873237965960111,
+      "movePct": -7.473634749921687,
       "relatedTickers": [
         "VRT",
         "BE"
       ],
       "eventType": "",
-      "score": 19.5,
+      "score": 21.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -526,7 +712,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "SpaceX 合併談判因估值破裂，特斯拉股價下跌 10%",
-      "summary": "主要要點 在特斯拉和 SpaceX 結束有關估值等合併條款的談判後，特斯拉股價下跌 10%。如果沒有這筆交易，特斯拉持有者的處境會更好，但該股仍需要 Cyber​​cab、FSD 和 Optimus 才能體現在其利潤中。",
+      "summary": "",
       "originalTitle": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation",
       "originalSummary": "Key TakeawaysTesla shares fell 10% after Tesla and SpaceX ended merger talks over terms, including valuation. Tesla holders are better off without the deal, but the stock still needs Cybercab, FSD and Optimus to show up in its profits.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sinks-10-spacex-merger-154001220.html",
@@ -540,7 +726,7 @@
       ],
       "eventType": "",
       "score": 18.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "主要要點 在特斯拉和 SpaceX 結束有關估值等合併條款的談判後，特斯拉股價下跌 10%。如果沒有這筆交易，特斯拉持有者的處境會更好，但該股仍需要 Cyber​​cab、FSD 和 Optimus 才能體現在其利潤中。",
@@ -563,7 +749,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "特斯拉和 SpaceX 取消合併——至少目前是如此",
-      "summary": "請隨時關注我們每個工作日早上發送的 Up First 時事通訊。特斯拉和 SpaceX 取消了可能的合併。兩家公司之間的交易將鞏固伊隆馬斯克的權力——他是兩家公司的執行長。它將使一項業務由製造多種技術組成，包括人工智慧、電動車、火箭和衛星。 10月，緊接著",
+      "summary": "",
       "originalTitle": "Tesla and SpaceX call off a merger — at least for now",
       "originalSummary": "Stay up to date with our Up First newsletter, sent every weekday morning. Tesla and SpaceX have called off a potential merger. A deal between the two companies would have consolidated Elon Musk's power — he is CEO of both companies. And it would have made one business out of making a wide variety of technologies including artificial intelligence, electric vehicles, rockets and satellites. In October, in back-to-back earnings calls for Tesla and SpaceX, Musk said that the companies had formed special committees to discuss the idea. (He was not included on them, to avoid a conflict of interest.) But he expressed his support on SpaceX's earnings call, saying: \"Do I think it would be a good idea? Yes. But at the end of the day, the shareholders have to be supportive of this.\" Shareholders from both companies would have had to vote in favor of a merger. That was expected to be especially challenging for Tesla shareholders. A majority of them would have had to approve, and taking a stake in a company with very different lines of business — including the X social media platform and the Grok chatbot — could have been an unappealing offer for investors who bought into a company that once focused only on electric vehicles. Tesla also has bigger revenues than SpaceX — but those would be diluted in a combined company. And a deal could have faced regulatory hurdles: SpaceX works with the Pentagon, and Tesla manufactures cars in China. Analysts have said the U.S. government might not like the idea of working with a contractor that has operations in China. Now, in filings to the U.S. Securities and Exchange Commission, both companies said they've ended their discussions and dissolved the special committees looking into the merger. SpaceX's filing cited their inability to reach agreement on pricing and other terms — Tesla's specifically noted an inability to agree on valuation. Tesla's share price slumped on the news, dropping some 11% on Monday in early trading.",
       "url": "https://www.wwno.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now",
@@ -578,15 +764,15 @@
       "eventType": "跨公司事件",
       "analystPriority": false,
       "score": 50.25,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "請隨時關注我們每個工作日早上發送的 Up First 時事通訊。特斯拉和 SpaceX 取消了可能的合併。兩家公司之間的交易將鞏固伊隆馬斯克的權力——他是兩家公司的執行長。它將使一項業務由製造多種技術組成，包括人工智慧、電動車、火箭和衛星。 10月，緊接著",
+        "event": "請隨時關注我們每個工作日早上發送的 Up First 時事通訊。特斯拉和 SpaceX 取消了可能的合併。 10 月份，在特斯拉和 SpaceX 的連續財報電話會議上，馬斯克表示，兩家公司已經成立了特別委員會來討論這個想法。受此消息影響，特斯拉股價週一早盤下跌約 11%。",
         "numbers": [
           "11%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "請隨時關注我們每個工作日早上發送的 Up First 時事通訊。特斯拉和 SpaceX 取消了可能的合併。兩家公司之間的交易將鞏固伊隆馬斯克的權力——他是兩家公司的執行長。它將使一項業務由製造多種技術組成，包括人工智慧、電動車、火箭和衛星。",
+        "stance": "請隨時關注我們每個工作日早上發送的 Up First 時事通訊。特斯拉和 SpaceX 取消了可能的合併。兩家公司之間的交易將鞏固伊隆馬斯克的權力——他是兩家公司的執行長。它將使一項業務由製造多種技術組成，包括人工智慧、電動車、火箭和衛星。 （為了避免利益衝突，他沒有被包括在內。）但他在 SpaceX 的財報電話會議上表達了支持，他說：「我認為這會是一個好主意嗎？是的。但最終，股東必須支持這一點。」兩家公司的股東必須投票贊成合併。預計這將是特別值得期待的",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -614,7 +800,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -661,7 +847,7 @@
       ],
       "eventType": "",
       "score": 220.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Tesla（TSLA）｜券商：JPMorgan｜動作：降評｜調整原因：來源未提供具體理由",
@@ -673,7 +859,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "TSLA",
@@ -708,7 +894,7 @@
       ],
       "eventType": "",
       "score": 220.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Tesla（TSLA）｜券商：JPMorgan｜動作：降評｜調整原因：來源未提供具體理由",
@@ -720,7 +906,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "MSFT",
@@ -734,7 +920,7 @@
       "ts": "2026-12-07T15:33:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.735555555555556,
+      "movePct": 0.5755555555555514,
       "relatedTickers": [
         "MSFT"
       ],
@@ -926,7 +1112,7 @@
       "ts": "2026-12-07T15:27:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -3.8566703992083506,
+      "movePct": -3.937397463607717,
       "analystDetails": [],
       "relatedTickers": [
         "NET"
@@ -996,7 +1182,7 @@
       "ts": "2026-12-07T15:23:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.735555555555556,
+      "movePct": 0.5755555555555514,
       "relatedTickers": [
         "MSFT"
       ],
@@ -1032,7 +1218,7 @@
       "ts": "2026-12-07T15:23:22+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.43611504007543545,
+      "movePct": 0.3928964325004003,
       "relatedTickers": [
         "AMZN",
         "SPCX",
@@ -1073,7 +1259,7 @@
       "ts": "2026-12-07T15:22:38+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -7.199714711463756,
+      "movePct": -7.3977609944343214,
       "analystDetails": [
         {
           "broker": "JPMorgan",
@@ -1121,12 +1307,12 @@
       "ts": "2026-12-07T15:22:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.7940935192780967,
+      "movePct": -4.1548400328137784,
       "relatedTickers": [
         "ORCL"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 10.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1190,7 +1376,7 @@
       "ts": "2026-12-07T15:19:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.412544292848974,
+      "movePct": -4.469741357663026,
       "relatedTickers": [
         "TSM",
         "NVDA"
@@ -1228,7 +1414,7 @@
       "ts": "2026-12-07T15:19:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.998448375227205,
+      "movePct": -5.337589218424432,
       "relatedTickers": [
         "AMD",
         "NVDA"
@@ -1513,7 +1699,7 @@
       "ts": "2026-12-07T15:13:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.450003291422544,
+      "movePct": -4.36442630504904,
       "relatedTickers": [
         "MRVL"
       ],
@@ -1583,7 +1769,7 @@
       "ts": "2026-12-07T15:11:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.985231611555374,
+      "movePct": -4.931200922123768,
       "relatedTickers": [
         "NVDA",
         "SPCX",
@@ -1623,7 +1809,7 @@
       "ts": "2026-12-07T15:11:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -4.985231611555374,
+      "movePct": -4.931200922123768,
       "analystDetails": [
         {
           "broker": "Citi",
@@ -1656,6 +1842,38 @@
       },
       "top10": true,
       "top10Rank": 9
+    },
+    {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "美國股市走勢|記憶體晶片板塊虧損擴大 SanDisk (SNDK.US) 跌近12%",
+      "summary": "",
+      "originalTitle": "US Stock Market Moves | Losses in the Memory Chip Sector Widen, SanDisk (SNDK.US) Drops Nearly 12%",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEg5QUU2c251MHNTampFcnhZTjlrdXVseE9GUzdEWmZ3b0V4TEhPMHVkOHpoZnlWcVRsQ0ROajk1OVBFZERXSzRSQnV5RDFPUnVWQkRtWVhlWkgxanoxaWFTVFl4VWZaS29aU3p6MWF3bHBSS3RyMU9IUV9JWVVXTEx4YWdRR3hrX2lka1RGVVBXM1ZGVUFvN0p4SjVuQ1k?oc=5",
+      "ts": "2026-12-07T15:10:24+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -11.936365410892048,
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "AMZN",
@@ -1752,7 +1970,7 @@
       "ts": "2026-12-07T15:09:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.640858208955223,
+      "movePct": -4.3843283582089665,
       "relatedTickers": [
         "AMAT",
         "ON"
@@ -1791,7 +2009,7 @@
       "ts": "2026-12-07T15:09:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8787213089917367,
+      "movePct": -1.242330126505553,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1814,6 +2032,38 @@
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CRWV",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "CoreWeave 獲得融資以確保 2027 年之前的積壓資金",
+      "summary": "",
+      "originalTitle": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+      "originalSummary": "The cloud-computing company said it would sell 7 million shares of its Class A common stock and 43 million prefunded warrants for $60 apiece.",
+      "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?siteid=yhoof2&yptr=yahoo",
+      "ts": "2026-12-07T15:09:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -3.420942845223196,
+      "relatedTickers": [
+        "CRWV"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1862,7 +2112,7 @@
       "ts": "2026-12-07T15:08:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.8200064745872453,
+      "movePct": -3.942304233660654,
       "relatedTickers": [
         "CIEN"
       ],
@@ -1928,7 +2178,7 @@
       "ts": "2026-12-07T15:07:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.282681532787127,
+      "movePct": -6.658783117943534,
       "relatedTickers": [
         "DELL"
       ],
@@ -2001,7 +2251,7 @@
       "ts": "2026-12-07T15:07:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.43611504007543545,
+      "movePct": 0.3928964325004003,
       "relatedTickers": [
         "AMZN",
         "NVDA"
@@ -2034,7 +2284,7 @@
       "ts": "2026-12-07T15:06:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -6.282681532787127,
+      "movePct": -6.658783117943534,
       "relatedTickers": [
         "DELL",
         "AMZN"
@@ -2101,8 +2351,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 3,
+      "top10": false,
+      "top10Rank": null,
       "detailSource": "article_or_same_event"
     },
     {
@@ -2165,7 +2415,7 @@
       "ts": "2026-12-07T15:05:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.779075204929309,
+      "movePct": -7.9152225339715105,
       "relatedTickers": [
         "MU"
       ],
@@ -2197,7 +2447,7 @@
       "ts": "2026-12-07T15:04:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.605242128815723,
+      "movePct": 5.0311650950934705,
       "relatedTickers": [
         "META"
       ],
@@ -2234,7 +2484,7 @@
       "ts": "2026-12-07T15:03:34+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.605242128815723,
+      "movePct": 5.0311650950934705,
       "relatedTickers": [
         "META"
       ],
@@ -2439,7 +2689,7 @@
       "ts": "2026-12-07T14:57:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -8.505405781634256,
+      "movePct": -8.695652173913038,
       "relatedTickers": [
         "BE",
         "SPCX"
@@ -2761,7 +3011,7 @@
       "ts": "2026-12-07T14:53:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.605242128815723,
+      "movePct": 5.0311650950934705,
       "relatedTickers": [
         "META"
       ],
@@ -2793,7 +3043,7 @@
       "ts": "2026-12-07T14:52:22+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.985231611555374,
+      "movePct": -4.931200922123768,
       "relatedTickers": [
         "NVDA",
         "SPCX",
@@ -2814,261 +3064,6 @@
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "利空",
-      "title": "因 SEC 提交延遲、司法部調查等原因，英偉達股價下跌",
-      "summary": "",
-      "originalTitle": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
-      "originalSummary": "Nvidia (NVDA) stock is under significant pressure due to the company's delayed quarterly SEC filing and the aftermath of CEO Jensen Huang's congressional hearing.\n\n\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley discuss the details.",
-      "url": "https://finance.yahoo.com/video/nvidia-stock-sinks-on-sec-filing-delay-doj-investigation-and-more-145214200.html",
-      "ts": "2026-12-07T14:52:14+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -4.985231611555374,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 16.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "由於英偉達 (NVDA) 延遲向 SEC 提交季度報告以及首席執行官黃仁勳 (Jensen Huang) 參加國會聽證會，該公司的股票承受著巨大壓力。 《8:30》主持人朱莉·海曼、普拉斯·薩勃拉曼尼安和傑克·康利討論了細節。",
-        "numbers": [],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "由於英偉達 (NVDA) 延遲向 SEC 提交季度報告以及首席執行官黃仁勳 (Jensen Huang) 參加國會聽證會，該公司的股票承受著巨大壓力。 《8:30》主持人朱莉·海曼、普拉斯·薩勃拉曼尼安和傑克·康利討論了細節。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NET",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "超過 50% 的代理流量使 Cloudflare (NET) 滿足不斷增長的 AI 需求",
-      "summary": "",
-      "originalTitle": "50%+ Agentic Traffic Positions Cloudflare (NET) for Proliferating AI Demand",
-      "originalSummary": "Sands Capital, an investment management company, released its Q3 2026 investor letter for “Sands Capital Select Growth Fund”. You can download the letter here. The Fund targets U.S. businesses driving significant structural change through disruptive innovation. The fund fell 0.2% in the quarter, underperforming the benchmark Russell 1000 Growth Index’s 0.9% return driven by the […]",
-      "url": "https://finance.yahoo.com/technology/ai/articles/50-agentic-traffic-positions-cloudflare-145144676.html",
-      "ts": "2026-12-07T14:51:44+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -3.8566703992083506,
-      "relatedTickers": [
-        "NET"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "投資管理公司金沙資本發布了「金沙資本精選成長基金」2026年第三季投資人信函。您可以在此處下載這封信。該基金的目標是美國 該基金本季下跌 0.2%，低於基準羅素 1000 增長指數 0.9% 的回報率，這是由 [...]",
-        "numbers": [
-          "50%",
-          "0.2%",
-          "0.9%"
-        ],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "投資管理公司金沙資本發布了「金沙資本精選成長基金」2026年第三季投資人信函。您可以在此處下載這封信。該基金的目標是透過顛覆性創新推動重大結構性變革的美國企業。該基金本季下跌 0.2%，低於基準羅素 1000 成長指數 0.9% 的回報率，這是由 [...]",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "馬斯克 (Elon Musk) 的特斯拉 (Tesla) 和 SpaceX 取消了大型合併談判",
-      "summary": "",
-      "originalTitle": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcmxGaGxKYUhWZ1ZUdnpWSlNDSU9JY3I5VUJPcUh5WnA0dkVfUmRnZjF1ZDZiMHRvTHBoNDh5aEtuWnMxSTlsTHh3TF8wWmljWnFBWUhacExFNFU?oc=5",
-      "ts": "2026-12-07T14:50:45+00:00",
-      "sourceType": "active_search",
-      "movePct": -10.364056982832093,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "TSLA",
-        "SPCX"
-      ],
-      "eventType": "",
-      "analystPriority": false,
-      "score": 27.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SNDK",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "Bernstein 警告記憶體價格將“在 6/12 個月內達到峰值”，Sandisk 股價下跌 12%",
-      "summary": "",
-      "originalTitle": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
-      "originalSummary": "Key TakeawaysSandisk fell 12% today after Bernstein said memory prices should peak within six to 12 months. A peak would hurt flash-only Sandisk most, ease Apple’s memory costs and make flash cheaper next to Western Digital’s hard drives.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sinks-12-bernstein-warns-145030098.html",
-      "ts": "2026-12-07T14:50:30+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -11.51668943978138,
-      "relatedTickers": [
-        "SNDK",
-        "WDC"
-      ],
-      "eventType": "",
-      "score": 28.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "主要要點 在 Bernstein 表示內存價格應在 6 至 12 個月內見頂後，Sandisk 今天下跌 12%。峰值將對純快閃Sandisk造成最大傷害，降低蘋果的記憶體成本，並使快閃記憶體比西部資料的硬碟更便宜。",
-        "numbers": [
-          "12%"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "主要要點 在 Bernstein 表示內存價格應在 6 至 12 個月內見頂後，Sandisk 今天下跌 12%。峰值將對純快閃Sandisk造成最大傷害，降低蘋果的記憶體成本，並使快閃記憶體比西部資料的硬碟更便宜。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "馬斯克的 SpaceX 和特斯拉結束合併談判",
-      "summary": "",
-      "originalTitle": "Musk's SpaceX and Tesla end merger talks",
-      "originalSummary": "SpaceX and Tesla, Elon Musk's most well-known companies, were unable to agree on a merger and have terminated talks, according to filings Monday, calling off what would have been the largest corporate tie-up ever. Tesla shares slumped more than 12 percent early Monday, while shares of SpaceX, which filed a similar securities document, dropped 2.9 percent.",
-      "url": "https://finance.yahoo.com/technology/articles/spacex-tesla-end-merger-talks-134330303.html",
-      "ts": "2026-12-07T14:50:24+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -0.6287402469509762,
-      "relatedTickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 18.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "週一提交的文件顯示，馬斯克旗下最著名的公司 SpaceX 和特斯拉未能就合併達成一致，並終止了談判，從而取消了有史以來規模最大的企業合作。週一早些時候，特斯拉股價下跌超過 12%，而提交了類似證券文件的 SpaceX 股價也下跌了 2.9%。",
-        "numbers": [],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "週一提交的文件顯示，馬斯克旗下最著名的公司 SpaceX 和特斯拉未能就合併達成一致，並終止了談判，從而取消了有史以來規模最大的企業合作。 週一早些時候，特斯拉股價下跌超過 12%，而提交了類似證券文件的 SpaceX 股價也下跌了 2.9%。",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "利空",
-      "title": "無協議脫歐：特斯拉股票評級因失去 SpaceX 安全網而下調",
-      "summary": "",
-      "originalTitle": "No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTcxZEZWLUtfUGhDUmIwb3Y4b3BZSzZWLWFNNWJ5cWtpanJzdEtFTkZDQjBkbFcxZVdrTnUxejJKME44YUFnZHBLUWt0Qm4wOFFBS3poSDYwR2M5Y1Vkai1EYUpsbUN0OHVCdlNTMm8zeWdoTXhJWkJnS1ZPZ3RHTGQwNA?oc=5",
-      "ts": "2026-12-07T14:50:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": true,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 215.25,
-      "featured": false,
-      "translated": true,
-      "analystDetails": [],
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": true,
-      "top10Rank": 6
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "特斯拉和 SpaceX 因估值分歧取消合併談判",
-      "summary": "",
-      "originalTitle": "Tesla, SpaceX Call Off Merger Talks Amid Disagreements Over Valuation",
-      "originalSummary": "Tesla ( TSLA ) and SpaceX ( SPCX ) have ended combination discussions, according to securities filings released Monday morning, calling off efforts to combine Elon Musk's leading companies in what would've been the largest corporate merger on record. Tesla said in the filing that the special committees formed by the SpaceX and Tesla boards of directors to explore a potential transaction \"have been unable to reach agreement on the terms,\" including on the valuation of a combined entity. That disagreement has pushed the two companies to end talks and dissolve each of the special committees, per the Tesla filing. Tesla shares sold off by roughly 8% on the news, while SpaceX gained roughly 4%.",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
-      "ts": "2026-12-07T14:49:44+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -0.6287402469509762,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "SPCX",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 27.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。這種分歧已經推動",
-        "numbers": [
-          "8%",
-          "4%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -22027,7 +22022,7 @@
       "ticker": "WOLF",
       "group": "類比／電源／功率／RF",
       "tag": "題材",
-      "title": "Michael P. Wolf Obituary Nov 28, 2026",
+      "title": "邁克爾·P·沃爾夫訃告 2026 年 11 月 28 日",
       "summary": "",
       "originalTitle": "Michael P. Wolf Obituary Nov 28, 2026",
       "originalSummary": "",
@@ -22041,7 +22036,7 @@
       "eventType": "",
       "score": 1.2,
       "featured": false,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
