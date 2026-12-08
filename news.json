@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 09:31 台灣時間",
+  "updatedAt": "2026-12-08 09:45 台灣時間",
   "historyUpdatedDate": "2026-12-08",
   "historyLastAttemptAt": "2026-12-07T16:07:10.614994+00:00",
   "historyItemCount": 800,
@@ -7,8 +7,8 @@
   "top10Count": 10,
   "items": [
     {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "CRWD",
+      "group": "Cloud／Software／AI 應用",
       "tag": "利空",
       "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
       "summary": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
@@ -18,14 +18,14 @@
       "ts": "2026-12-08T01:17:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.720048987825088,
+      "movePct": -8.170289177359624,
       "relatedTickers": [
-        "NVDA",
         "CRWD",
+        "NVDA",
         "TSLA"
       ],
       "eventType": "",
-      "score": 16.5,
+      "score": 18.0,
       "featured": true,
       "translated": false,
       "investorBrief": {
@@ -68,6 +68,155 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MSFT",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+      "summary": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics. The key operational issue for Microsoft is concentration risk, since OpenAI reportedly represents about 45% of the firm's commercial AI backlog and roughly a 24% equity stake exposure. This analysis examines how Microsoft's long",
+      "originalTitle": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+      "originalSummary": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics. The key operational issue for Microsoft is concentration risk, since OpenAI reportedly represents about 45% of the firm's commercial AI backlog and roughly a 24% equity stake exposure. This analysis examines how Microsoft's long-term compounding narrative aligns with rising unease over OpenAI...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html",
+      "ts": "2026-12-08T01:11:47+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 1.904444444444442,
+      "relatedTickers": [
+        "MSFT"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics. The key operational issue for Microsoft is concentration risk, since OpenAI reportedly represents about 45% of the firm's commercial AI backlog and roughly a 24% equity stake exposure. This analysis examines how Microsoft's long",
+        "numbers": [
+          "45%",
+          "24%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Recent reporting highlights investor concern that OpenAI's slower revenue growth and large share of Microsoft's commercial backlog could weigh on Azure demand and future AI-related economics.",
+        "watch": [
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+      "summary": "Tariff talks between the U.S. and Korea have turned the spotlight onto semiconductor leaders, where premium AI chips and high-end memory now sit at the crossroads of policy risk and potential opportunity. Investor capital often shifts quickly when trade rules change, and waiting too long can result in watching others capture the next phase of value. This piece explains how three Korean high-value semiconductor stocks",
+      "originalTitle": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+      "originalSummary": "Tariff talks between the U.S. and Korea have turned the spotlight onto semiconductor leaders, where premium AI chips and high-end memory now sit at the crossroads of policy risk and potential opportunity. Investor capital often shifts quickly when trade rules change, and waiting too long can result in watching others capture the next phase of value. This piece explains how three Korean high-value semiconductor stocks are exposed to the latest news and why that may be relevant for your...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html",
+      "ts": "2026-12-08T01:10:17+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -6.733784452880021,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "新題材",
+      "score": 28.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Tariff talks between the U.S. and Korea have turned the spotlight onto semiconductor leaders, where premium AI chips and high-end memory now sit at the crossroads of policy risk and potential opportunity. Investor capital often shifts quickly when trade rules change, and waiting too long can result in watching others capture the next phase of value. This piece explains how three Korean high-value semiconductor stocks",
+        "numbers": [],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "Tariff talks between the U.S. and Korea have turned the spotlight onto semiconductor leaders, where premium AI chips and high-end memory now sit at the crossroads of policy risk and potential opportunity.",
+        "watch": [
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "HPE",
+      "group": "AI Server／資料中心硬體",
+      "tag": "題材",
+      "title": "HPE (HPE) Stock May Be 47% Undervalued As Sovereign Cloud Expands",
+      "summary": "Hewlett Packard Enterprise has delivered a powerful multi year share price run, and the question now is whether that move is adequately grounded in the cash it is expected to generate. With investors focused on AI infrastructure, secure cloud services and high performance systems, Hewlett Packard Enterprise stock invites a closer look at what its current price implies for future cash flows. Over the past 5 years, Hew",
+      "originalTitle": "HPE (HPE) Stock May Be 47% Undervalued As Sovereign Cloud Expands",
+      "originalSummary": "Hewlett Packard Enterprise has delivered a powerful multi year share price run, and the question now is whether that move is adequately grounded in the cash it is expected to generate. With investors focused on AI infrastructure, secure cloud services and high performance systems, Hewlett Packard Enterprise stock invites a closer look at what its current price implies for future cash flows. Over the past 5 years, Hewlett Packard Enterprise has returned 237.8%, which raises the stakes on...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-hpe-stock-may-47-010831581.html",
+      "ts": "2026-12-08T01:08:31+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -4.868022501081781,
+      "relatedTickers": [
+        "HPE"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Hewlett Packard Enterprise has delivered a powerful multi year share price run, and the question now is whether that move is adequately grounded in the cash it is expected to generate. With investors focused on AI infrastructure, secure cloud services and high performance systems, Hewlett Packard Enterprise stock invites a closer look at what its current price implies for future cash flows. Over the past 5 years, Hew",
+        "numbers": [
+          "47%",
+          "237.8%"
+        ],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "Hewlett Packard Enterprise has delivered a powerful multi year share price run, and the question now is whether that move is adequately grounded in the cash it is expected to generate. With investors focused on AI infrastructure, secure cloud services and high performance systems, Hewlett Packard Enterprise stock invites a closer look at what its current price implies for future cash flows.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CIEN",
+      "group": "光通訊／網通",
+      "tag": "題材",
+      "title": "Ciena (CIEN) Stock Dropped, What Is Behind The Attention Now?",
+      "summary": "AI Spending and Earnings Expectations Put Ciena in Focus Ciena (CIEN) is back in the spotlight after raising its full-year revenue outlook tied to AI-related network investment, just as Wall Street anticipates quarterly earnings that are materially higher than last year. Recent trading reflects that tension between excitement and caution. Ciena’s share price has climbed 11.09% over the past month and 9.89% year to da",
+      "originalTitle": "Ciena (CIEN) Stock Dropped, What Is Behind The Attention Now?",
+      "originalSummary": "AI Spending and Earnings Expectations Put Ciena in Focus Ciena (CIEN) is back in the spotlight after raising its full-year revenue outlook tied to AI-related network investment, just as Wall Street anticipates quarterly earnings that are materially higher than last year. Recent trading reflects that tension between excitement and caution. Ciena’s share price has climbed 11.09% over the past month and 9.89% year to date, yet it is still down 20.77% over the last 90 days. At the same time, the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-cien-stock-dropped-behind-010824480.html",
+      "ts": "2026-12-08T01:08:24+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -2.7409086004100636,
+      "relatedTickers": [
+        "CIEN"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "AI Spending and Earnings Expectations Put Ciena in Focus Ciena (CIEN) is back in the spotlight after raising its full-year revenue outlook tied to AI-related network investment, just as Wall Street anticipates quarterly earnings that are materially higher than last year. Recent trading reflects that tension between excitement and caution. Ciena’s share price has climbed 11.09% over the past month and 9.89% year to da",
+        "numbers": [
+          "11.09%",
+          "9.89%",
+          "20.77%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "AI Spending and Earnings Expectations Put Ciena in Focus Ciena (CIEN) is back in the spotlight after raising its full-year revenue outlook tied to AI-related network investment, just as Wall Street anticipates quarterly earnings that are materially higher than last year. Recent trading reflects that tension between excitement and caution.",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -292,6 +441,36 @@
       "eventType": "",
       "score": 18.0,
       "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+      "summary": "",
+      "originalTitle": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
+      "ts": "2026-12-08T00:15:57+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 17.25,
+      "featured": false,
       "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -579,7 +758,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "由於公司估值存在分歧，特斯拉和 SpaceX 結束合併談判",
-      "summary": "Carmaker Tesla and rocket company SpaceX , both of which are headed by Elon Musk, terminated discussions about \"a potential business combination,\" after being unable to agree on a valuation and other points of a potential deal, according to filings with the U.S. Securities and Exchange Commission. Tesla's board had created a special committee to \"explore deepening\" the relationship between the two companies, the Austin, Texas-based electric vehicle company said in a filing made public before markets opened on Monda",
+      "summary": "",
       "originalTitle": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
       "originalSummary": "Elon Musk 's Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions of all time. Musk, who became the world's first-ever trillionaire back in June 2026, had to step away from the discussions due to conflict of interest grounds. Musk leads both companies, however, he only has a controlling interest in SpaceX.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-end-170603360.html",
@@ -594,13 +773,13 @@
       "eventType": "新題材",
       "analystPriority": false,
       "score": 44.25,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Carmaker Tesla and rocket company SpaceX , both of which are headed by Elon Musk, terminated discussions about \"a potential business combination,\" after being unable to agree on a valuation and other points of a potential deal, according to filings with the U.S. Securities and Exchange Commission. Tesla's board had created a special committee to \"explore deepening\" the relationship between the two companies, the Austin, Texas-based electric vehicle company said in a filing made public before markets opened on Monda",
+        "event": "Elon Musk 's Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions of all time. Musk, who became the world's first-ever trillionaire back in June 2026, had to step away from the discussions due to conflict of interest grounds. Musk leads both companies, however, he only has a controlling interest in SpaceX.",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Tesla's board had created a special committee to \"explore deepening\" the relationship between the two companies, the Austin, Texas-based electric vehicle company said in a filing made public before markets opened on Monda",
+        "stance": "Elon Musk 's Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions of all time. Musk, who became the world's first-ever trillionaire back in June 2026, had to step away from the discussions due to conflict of interest grounds.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -631,7 +810,7 @@
       ],
       "eventType": "新題材",
       "score": 214.5,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
         "event": "A new contract signing for a significant project in Canada couldn't erase the bearishness of an analyst downgrade for GE Vernova (NYSE:GEV) stock on Monday. Investors clearly chose to accentuate the negative, as they aggressively traded out of the engineering giant's equity to leave it with a nearly 7% loss that trading session.",
@@ -701,7 +880,7 @@
       ],
       "eventType": "",
       "score": 202.5,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
         "event": "Key TakeawaysJPMorgan downgraded GE Vernova to Neutral on Dec. 7 with a $950 target, days after Rothschild & Co Redburn went to Neutral and cut its target to $590.",
@@ -725,7 +904,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher",
-      "summary": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year",
+      "summary": "",
       "originalTitle": "Centrus Energy (LEU) Could Be 61% Undervalued As 2026 Guidance Moves Higher",
       "originalSummary": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year total shareholder return is 58.57%. This suggests long term holders have...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/centrus-energy-leu-could-61-231713152.html",
@@ -738,10 +917,10 @@
       ],
       "eventType": "",
       "score": 19.5,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
-        "event": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year",
+        "event": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year total shareholder return is 58.57%. This suggests long term holders have...",
         "numbers": [
           "$500 million",
           "$550 million",
@@ -749,7 +928,7 @@
           "61%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year",
+        "stance": "Centrus Energy (LEU) lifted its full year 2026 earnings outlook, guiding for revenue of US$500 million to US$550 million, up from a prior range of US$450 million to US$500 million. That stronger 2026 outlook lands against a tough share price backdrop for Centrus Energy, with the stock down 72.63% on a year to date share price basis, even though the three year total shareholder return is still 53.01% and the five year total shareholder return is 58.57%.",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -2751,175 +2930,6 @@
       "top10": false,
       "top10Rank": null,
       "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "CRWV",
-      "group": "NeoCloud／AI 算力",
-      "tag": "題材",
-      "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
-      "summary": "",
-      "originalTitle": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
-      "originalSummary": "",
-      "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
-      "ts": "2026-12-07T21:26:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -5.652899457655403,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "CRWV",
-        "SPCX",
-        "ORCL",
-        "NVDA",
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 25.5,
-      "featured": false,
-      "translated": false,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NBIS",
-      "group": "NeoCloud／AI 算力",
-      "tag": "題材",
-      "title": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
-      "summary": "",
-      "originalTitle": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
-      "originalSummary": "Investing.com -- Nebius Group NV (NBIS) offers the best mix of upside and survivability. It is not the cheapest name. CoreWeave Inc (CRWV) has the most revenue but the heaviest debt. IREN Ltd (IREN) is the highest-risk option. This is a read of the data, not a recommendation.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-iren-compared-balance-212522839.html",
-      "ts": "2026-12-07T21:25:22+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -7.811116576487964,
-      "relatedTickers": [
-        "NBIS",
-        "CRWV"
-      ],
-      "eventType": "",
-      "score": 18.0,
-      "featured": false,
-      "translated": false,
-      "investorBrief": {
-        "event": "Investing.com -- Nebius Group NV (NBIS) offers the best mix of upside and survivability. It is not the cheapest name. CoreWeave Inc (CRWV) has the most revenue but the heaviest debt. IREN Ltd (IREN) is the highest-risk option.",
-        "numbers": [],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Investing.com -- Nebius Group NV (NBIS) offers the best mix of upside and survivability. It is not the cheapest name.",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "AVGO",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "summary": "",
-      "originalTitle": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-      "originalSummary": "Investing.com -- The high-importance US calendar for Dec 7–11, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9. Consensus figures come from the calendar and may be revised before the reports.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
-      "ts": "2026-12-07T21:22:38+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -2.194337600100882,
-      "relatedTickers": [
-        "AVGO"
-      ],
-      "eventType": "",
-      "score": 18.0,
-      "featured": false,
-      "translated": false,
-      "investorBrief": {
-        "event": "Investing.com -- The high-importance US calendar for Dec 7–11, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9. Consensus figures come from the calendar and may be revised before the reports.",
-        "numbers": [],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Investing.com -- The high-importance US calendar for Dec 7–11, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9.",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "ATA Creativity Global Calls Annual General Meeting of Shareholders",
-      "summary": "",
-      "originalTitle": "ATA Creativity Global Calls Annual General Meeting of Shareholders",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEdkNUZBYm00ZFZadTh5V3NyX29pdE84aWN2MGtPVWx1M3NSVDJPdGtOdUppa3psMU9ONkdvYjVLTldhV05ROEh1SVpkbUNoVzgxcms5U2tqM2VXV0tVdENCaW9Fc0F5c2JhVVdROWtZM0RFbGNlckIzZFJtTURuRnhjMUZNWVphbGlCNV9DZ0VOa0VkVUc5MFZVVQ?oc=5",
-      "ts": "2026-12-07T21:19:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
-      "featured": false,
-      "translated": false,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "VRT",
-      "group": "AI Server／資料中心硬體",
-      "tag": "題材",
-      "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
-      "summary": "",
-      "originalTitle": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
-      "originalSummary": "AI power plays Bloom, Quanta and Vertiv made key technical moves while scoring big weekly gains.",
-      "url": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-07T21:18:46+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -8.75535136263965,
-      "relatedTickers": [
-        "VRT",
-        "BE"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": false,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
     }
   ],
   "historyItems": [
