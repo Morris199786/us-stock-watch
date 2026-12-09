@@ -1,11 +1,75 @@
 {
-  "updatedAt": "2026-12-10 06:16 台灣時間",
+  "updatedAt": "2026-12-10 06:20 台灣時間",
   "historyUpdatedDate": "2026-12-10",
   "historyLastAttemptAt": "2026-12-09T16:04:15.411301+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-09",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "博通獲利高於分析師預期",
+      "summary": "",
+      "originalTitle": "Broadcom Earnings Top Analysts’ Estimates",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMlFXQnl4RkRseG1fU00yaFRtQ3hNX2QydGNoM0JKQWZVUVk4ZVV1VEhOQ2tyYlBmeDUwekZqb2VvSWsyMF9pNFNMbnhrT0M1Q2t6RVdwVGdTWWNjeUtobkRGaDhrcFpIZzRkRkN3WWhmd19yQTRBalVvVy01dUtfcG9mZTc?oc=5",
+      "ts": "2026-12-09T22:15:45+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "AVGO"
+      ],
+      "eventType": "",
+      "score": 18.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "今日股市，12 月 9 日：儘管聯準會警告進一步升息，納斯達克仍上漲，美光股價飆升 11%",
+      "summary": "隨著美光科技股價飆升以及政策制定者暗示 2027 年將進一步收緊政策，華爾街對聯準會最新升息反應不一。",
+      "originalTitle": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+      "originalSummary": "Wall Street delivered a mixed response to the Federal Reserve's latest rate hike as Micron surged and policymakers signaled further tightening ahead in 2027.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220102119.html",
+      "ts": "2026-12-09T22:01:02+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 11.130725206622127,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "新題材",
+      "score": 31.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": true,
+      "top10Rank": 10
+    },
     {
       "ticker": "AVGO",
       "group": "AI 運算／AI 晶片",
@@ -37,7 +101,53 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
+    },
+    {
+      "ticker": "ORCL",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "利空",
+      "title": "Jefferies 下修 ORCL 目標價至 $225",
+      "summary": "",
+      "originalTitle": "ORCL Price Target Cut to $225 by Jefferies, Buy Rating Maintained",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdi1GUUNRRndxMGMxX21jX1psWnJ0amt6NzZ4UGJnSVl5UFI1TEJqZmg4VFlBUU5WdFFPRk5OZXdqbndKaGpYbFh3Qkc1Z1ltMThSSTA1NzBVZDBZZHVwbC00LWtleG5RUTYxdFlUUmczM210U2h1dGNhcVZoMnlDcnljMmlwTTJnbE1QSjByVWlmQnNheFBaZVpBbUVyRFBTdlJKWQ?oc=5",
+      "ts": "2026-12-09T21:58:34+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Jefferies",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "重申",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "Jefferies 將 ORCL 目標價下調至 225 美元，維持買入評級",
+          "reasonConfidence": "medium",
+          "targetTicker": "ORCL",
+          "targetCompany": "Oracle"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "ORCL"
+      ],
+      "eventType": "",
+      "score": 205.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Oracle（ORCL）｜券商：Jefferies｜動作：重申｜評等：Buy｜調整原因：Jefferies 將 ORCL 目標價下調至 225 美元，維持買入評級",
+        "numbers": [],
+        "why": "調整原因：Jefferies 將 ORCL 目標價下調至 225 美元，維持買入評級",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：Jefferies 將 ORCL 目標價下調至 225 美元，維持買入評級",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 3
     },
     {
       "ticker": "NVDA",
@@ -135,8 +245,8 @@
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 9
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "AVGO",
@@ -322,7 +432,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 20.25,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -369,7 +479,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -859,7 +969,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "Rivian 的 D2 Robotaxi 解決了被遺忘的手機問題——Uber 首席執行官 Dara Khosrowshahi 在 Tesla Robotaxi 計劃中提出的痛點",
-      "summary": "在周三的公司自主與人工智慧日期間，Rivian 首席執行官 RJ Scaringe 和 Uber 首席執行官 Dara Khosrowshahi 展示了內部攝像頭，該攝像頭可在乘客下車後掃描座椅和控制台。",
+      "summary": "",
       "originalTitle": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
       "originalSummary": "During the company’s Autonomy & AI Day on Wednesday, Rivian CEO RJ Scaringe and Uber CEO Dara Khosrowshahi demonstrated interior cameras that scan seats and consoles after riders exit.",
       "url": "https://finance.yahoo.com/technology/articles/rivian-d2-robotaxi-tackles-forgotten-210835321.html",
@@ -872,7 +982,7 @@
       ],
       "eventType": "",
       "score": 16.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "在周三的公司自主與人工智慧日期間，Rivian 首席執行官 RJ Scaringe 和 Uber 首席執行官 Dara Khosrowshahi 展示了內部攝像頭，該攝像頭可在乘客下車後掃描座椅和控制台。",
@@ -893,7 +1003,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "利空",
       "title": "比特幣剛剛再次下跌。會歸零嗎？",
-      "summary": "投資人擔心比特幣能跌到多低。在 Lee Jackson 和 Doug McIntyre 最近的一次討論中，24/7 Wall St. 分析師探討了該數字為零的可能性，以及隨著對數位安全和駭客威脅的擔憂加劇，市場興趣如何轉向 CrowdStrike (CRWD) 和 Cloudflare (NET) 等網路安全和網路基礎設施股票。至於是否或",
+      "summary": "",
       "originalTitle": "Bitcoin Just Dropped Again. Is It Going To Zero?",
       "originalSummary": "Investors are concerned about just how low Bitcoin can go. During a recent discussion between Lee Jackson and Doug McIntyre, the 24/7 Wall St. Analysts explored the possibility of it going to zero, as well as how market interest has shifted toward cybersecurity and web infrastructure stocks such as CrowdStrike (CRWD) and Cloudflare (NET) as concerns over digital security and hacking threats grow. As far as whether or not they suggest newcomers climb aboard, Lee shares a Warren Buffett-inspired a",
       "url": "https://finance.yahoo.com/video/bitcoin-just-dropped-again-going-210534510.html",
@@ -907,13 +1017,13 @@
       ],
       "eventType": "",
       "score": 21.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "投資人擔心比特幣能跌到多低。在 Lee Jackson 和 Doug McIntyre 最近的一次討論中，24/7 Wall St. 分析師探討了該數字為零的可能性，以及隨著對數位安全和駭客威脅的擔憂加劇，市場興趣如何轉向 CrowdStrike (CRWD) 和 Cloudflare (NET) 等網路安全和網路基礎設施股票。至於是否或",
+        "event": "Investors are concerned about just how low Bitcoin can go. During a recent discussion between Lee Jackson and Doug McIntyre, the 24/7 Wall St. Analysts explored the possibility of it going to zero, as well as how market interest has shifted toward cybersecurity and web infrastructure stocks such as CrowdStrike (CRWD) and Cloudflare (NET) as concerns over digital security and hacking threats grow. As far as whether or not they suggest newcomers climb aboard, Lee shares a Warren Buffett-inspired a",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "投資人擔心比特幣能跌到多低。在 Lee Jackson 和 Doug McIntyre 最近的一次討論中，24/7 Wall St. 分析師探討了該數字為零的可能性，以及隨著對數位安全和駭客威脅的擔憂加劇，市場興趣如何轉向 CrowdStrike (CRWD) 和 Cloudflare (NET) 等網路安全和網路基礎設施股票。至於是否或",
+        "stance": "投资者担心比特币能跌到多低。在 Lee Jackson 和 Doug McIntyre 最近的一次討論中，24/7 Wall St. 分析師探討了該數字為零的可能性，以及隨著對數位安全和駭客威脅的擔憂加劇，市場興趣如何轉向 CrowdStrike (CRWD) 和 Cloudflare (NET) 等網路安全和網路基礎設施股票。至于他们是否建议新人加入，李分享了受沃伦·巴菲特启发的",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1039,7 +1149,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "AMZN",
@@ -1153,7 +1263,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "GOOGL",
@@ -1626,7 +1736,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "ORCL",
@@ -1915,8 +2025,8 @@
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "META",
@@ -2553,7 +2663,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "MARKET",
@@ -2655,105 +2765,6 @@
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "聯準會升息後華爾街下跌，並暗示將進一步升息",
-      "summary": "",
-      "originalTitle": "Wall Street loses ground after Fed raises rates, flags more hikes",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-      "ts": "2026-12-09T19:30:37+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 20.25,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "GOOGL",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "谷歌確認重塑人工智慧時代搜尋廣告體驗的策略",
-      "summary": "",
-      "originalTitle": "Google Confirms Strategy To Reinvent Search Ad Experience For AI Era",
-      "originalSummary": "Google is overhauling its search ad business in a two-phase rollout, following its consumer-focused AI Overviews and AI Mode with new ad formats built to monetize AI-powered search.",
-      "url": "https://finance.yahoo.com/media-advertising/articles/google-sets-reinvent-search-ad-193002449.html",
-      "ts": "2026-12-09T19:30:02+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -0.7063784923563521,
-      "relatedTickers": [
-        "GOOGL"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "繼以消費者為中心的人工智慧概述和人工智慧模式之後，谷歌正在分兩個階段徹底改革其搜尋廣告業務，並推出新的廣告格式，以透過人工智慧驅動的搜尋獲利。",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "繼以消費者為中心的人工智慧概述和人工智慧模式之後，谷歌正在分兩個階段徹底改革其搜尋廣告業務，並推出新的廣告格式，以透過人工智慧驅動的搜尋獲利。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NET",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "利空",
-      "title": "比特幣粉絲對該公司進行惡意攻擊，導致 Cloudflare 出現宕機報告",
-      "summary": "",
-      "originalTitle": "Outage reports hit Cloudflare as bitcoin fans troll the company",
-      "originalSummary": "Scott Melker discusses bitcoin (BTC-USD) fans' backlash against Cloudflare (NET) CEO Matthew Prince after his vague posts questioning the cryptocurrency's security sparked a wave of outage reports, overwhelming the company's customer service.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
-      "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html",
-      "ts": "2026-12-09T19:30:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -7.021276595744674,
-      "relatedTickers": [
-        "NET"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Scott Melker 討論了比特幣 (BTC-USD) 粉絲對 Cloudflare (NET) 首席執行官 Matthew Prince 的強烈反對，此前他質疑加密貨幣安全性的模糊帖子引發了一波停機報告，導致該公司的客戶服務不堪重負。 《The Daily Wolf with Scott Melker》每天中午 12 點播出。請關注您每天對加密事物的了解。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Scott Melker 討論了比特幣 (BTC-USD) 粉絲對 Cloudflare (NET) 首席執行官 Matthew Prince 的強烈反對，此前他質疑加密貨幣安全性的模糊帖子引發了一波停機報告，導致該公司的客戶服務不堪重負。 《The Daily Wolf with Scott Melker》每天中午 12 點播出。請關注您每天對加密事物的了解。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
       "top10": false,
