@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 18:13 台灣時間",
+  "updatedAt": "2026-12-10 18:25 台灣時間",
   "historyUpdatedDate": "2026-12-10",
   "historyLastAttemptAt": "2026-12-09T16:04:15.411301+00:00",
   "historyItemCount": 800,
@@ -32,6 +32,78 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+      "summary": "US equity futures declined on Thursday as investors assessed the Federal Reserve’s latest interest rate increase, regulatory developments involving Nvidia (NASDAQ:NVDA) and upcoming inflation data. Meanwhile, semiconductor manufacturer Broadcom (NASDAQ:AVGO) reported quarterly results above analyst expectations and forecast continued growth in demand for artificial intelligence chips.",
+      "originalTitle": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+      "originalSummary": "US equity futures declined on Thursday as investors assessed the Federal Reserve’s latest interest rate increase, regulatory developments involving Nvidia (NASDAQ:NVDA) and upcoming inflation data. Meanwhile, semiconductor manufacturer Broadcom (NASDAQ:AVGO) reported quarterly results above analyst expectations and forecast continued growth in demand for artificial intelligence chips.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html",
+      "ts": "2026-12-10T09:57:31+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 2.2793777914677182,
+      "relatedTickers": [
+        "NVDA",
+        "AVGO"
+      ],
+      "eventType": "跨公司事件",
+      "score": 39.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "US equity futures declined on Thursday as investors assessed the Federal Reserve’s latest interest rate increase, regulatory developments involving Nvidia (NASDAQ:NVDA) and upcoming inflation data. Meanwhile, semiconductor manufacturer Broadcom (NASDAQ:AVGO) reported quarterly results above analyst expectations and forecast continued growth in demand for artificial intelligence chips.",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Meanwhile, semiconductor manufacturer Broadcom (NASDAQ:AVGO) reported quarterly results above analyst expectations and forecast continued growth in demand for artificial intelligence chips.",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": true,
+      "top10Rank": 10
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Gold Slides On Profit Taking Ahead Of US Inflation Test",
+      "summary": "Gold prices fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+      "originalTitle": "Gold Slides On Profit Taking Ahead Of US Inflation Test",
+      "originalSummary": "Gold prices fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+      "url": "https://www.rttnews.com/3722126/gold-slides-on-profit-taking-ahead-of-us-inflation-test.aspx",
+      "ts": "2026-12-10T09:45:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
+      "relatedTickers": [],
+      "eventType": "新題材",
+      "score": 27.75,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Gold prices fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Gold prices fell sharply on Thursday as investors reacted to the Federal Reserve's interest-rate decision and awaited U.S. CPI data later in the day to assess the Fed's 2027 monetary policy outlook.",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -150,7 +222,7 @@
       "group": "市場重點",
       "tag": "題材",
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-      "summary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContain",
+      "summary": "",
       "originalTitle": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":103424537,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"us news|semiconductors|earnings|ai artificial i\",\"additionalSectionContentFormattedFull\":\"us news|semiconductors|earnings|ai artificial intelligence\",\"authorFormatted\":\"ari levy\",\"authorFormattedFull\":\"ari levy\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-12-09T17:10:11+0000\",\"dateLastPublished\":\"2026-12-09T23:12:12+0000\",\"datePublished\":\"2026-12-09T17:10:11+0000\",\"description\":\"Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.\",\"expires\":null,\"headline\":\"Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%\",\"id\":108566667,\"liveURL\":\"\\u002F2026\\u002F12\\u002F09\\u002Fbroadcom-avgo-q4-2026-earnings-report.html\",\"native\":false,\"pageName\":\"108566667|2026\\u002F12\\u002F09\\u002Fbroadcom-avgo-q4-2026-earnings-report\",\"premium\":false,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"technology|business|social media|breaking news t|earnings|anthropic pbc|openai forge gl|jensen huang|jensen huang|vaneck semicond|broadcom inc|nvidia corporat|ishares semicon|spdr sp semicon|meta platforms |alphabet class |invesco ai and |invesco qqq tru|hock tan|jenhsun huang|washington\",\"relatedTagsFilteredFormattedFull\":\"technology|business|social media|breaking news technology|earnings|anthropic pbc|openai forge global|jensen huang|jensen huang|vaneck semiconductor etf|broadcom inc|nvidia corporation|ishares semiconductor etf|spdr sp semiconductors|meta platforms inc|alphabet class a|invesco ai and next gen software etf|invesco qqq trust|hock tan|jenhsun huang|washington\",\"sectionHierarchyFormatted\":\"us top news and|technology\",\"sectionHierarchyFormattedFull\":\"us top news and analysis|technology\",\"seoTitle\":\"Broadcom (AVGO) Q4 2026 earnings report\",\"shortDateFirstPublished\":\"12\\u002F9\\u002F2026\",\"shortDateLastPublished\":\"12\\u002F9\\u002F2026\",\"shortDatePublished\":\"12\\u002F9\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jKCHbz\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jEjMyK\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F499KT00\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4tNvyM9\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4AjB62x\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u0",
       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
@@ -169,15 +241,15 @@
       ],
       "eventType": "跨公司事件",
       "score": 38.25,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
-        "event": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContain",
+        "event": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":nu",
         "numbers": [
           "245%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContain",
+        "stance": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108566667\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -185,8 +257,8 @@
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -772,7 +844,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
-      "summary": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing,",
+      "summary": "",
       "originalTitle": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
       "originalSummary": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks. He said Broadcom tracks about 40 data center sites",
       "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-074134865.html",
@@ -785,15 +857,15 @@
       ],
       "eventType": "",
       "score": 18.0,
-      "featured": true,
+      "featured": false,
       "translated": false,
       "investorBrief": {
-        "event": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing,",
+        "event": "View more earnings on AVGO Broadcom Inc. (NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks. He said Broadcom tracks about 40 data center sites",
         "numbers": [
           "60%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "(NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing,",
+        "stance": "(NASDAQ:AVGO) raised its artificial intelligence revenue guidance for the year ahead, but it applies a haircut to its 2028 outlook, expecting only about 60% of the data center sites it tracks to come online. A More Cautious View of 2028 On Wednesday’s fourth-quarter earnings call, CEO Hock Tan was asked about what gives Broadcom confidence in 2028, given political, financing, land, power and shell risks. He said Broadcom tracks about 40 data center sites",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -1379,6 +1451,38 @@
       "top10Rank": null
     },
     {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "$Micron Technology (MU.US)$",
+      "summary": "",
+      "originalTitle": "$Micron Technology (MU.US)$",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSW82dFRQdlFJdEhkQ29nUXk1cDRGbFhrNkgzRjJuUGYzclR6NkxxajR4Z1dBVVZJVVVjWEVFXzMyZGlGSjduRzdtbGJhRGE1UUN3aWlTZkRObERXR0RLYjRWa2ZKZzF2TC1MSzc0S29tVnZ1c2duZnpud3BtRXdfRDFfNU9udzhQMERoTGRGcFV1TGZrNUlIQlNSUEVWZTRQLUlYWndBNFpIMVRLMWRtTHNYelliYlRZMG5Mb2R2RUplSWc3cVFKMHVHNW5iYmxwMm0ydTFLVEl1UmVWVmV5VWZzbl85U1ZNVlZ4dVd1Z0MtMEh3ZkE4eUg3Ulk0N3RTNFVXTWxLRmJDSTFTU19SZ1lrLVNtRk9pc1hiNUk0S0ZOQzFLRGpfMTNkcTlGZkFpZWh2NnB1OHlrT3lrQi05dDhleUxNNXlRcGc5Q0tSNTdZby1l?oc=5",
+      "ts": "2026-12-10T05:58:20+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": 11.130658366601276,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "利多",
@@ -1828,7 +1932,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 27.0,
+      "score": 23.4,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1861,7 +1965,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 34.5,
+      "score": 29.9,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2673,106 +2777,6 @@
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "INTC",
-      "group": "CPU 概念股",
-      "tag": "題材",
-      "title": "Core Scientific (CORZ) 任命 Brittany Miller 為人工智慧資料中心首席營運官",
-      "summary": "",
-      "originalTitle": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-      "originalSummary": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
-      "ts": "2026-12-10T01:17:45+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.9747064137307886,
-      "relatedTickers": [
-        "INTC",
-        "MSFT"
-      ],
-      "eventType": "跨公司事件",
-      "score": 24.7,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations. The new COO role is tied to Core Scientific's shift toward colocation and high performance computing services away from Bitcoin mining. Brittany Miller's appointment to lead AI and high performance computing build...",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Core Scientific (NasdaqGS:CORZ) appointed Brittany Miller as Chief Operating Officer to lead its data center expansion and AI infrastructure push. Miller brings leadership experience from NTT, Microsoft, and Intel, with a background in large scale cloud and data center operations.",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MSFT",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "Take Two Interactive Software (TTWO) 將 Grand Theft Auto VI 引入智慧電視",
-      "summary": "",
-      "originalTitle": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
-      "originalSummary": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft’s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be able to stream GTA VI using a compatible controller once the title becomes available on the Xbox cloud service. The Grand Theft Auto VI launch on Samsung Smart TVs through cloud streaming is only...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html",
-      "ts": "2026-12-10T01:17:06+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -3.9821338701560127,
-      "relatedTickers": [
-        "MSFT"
-      ],
-      "eventType": "",
-      "score": 10.4,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft’s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options. Samsung TV owners will be able to stream GTA VI using a compatible controller once the title becomes available on the Xbox cloud service. The Grand Theft Auto VI launch on Samsung Smart TVs through cloud streaming is only...",
-        "numbers": [],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "Take-Two Interactive Software (NasdaqGS:TTWO) is bringing Grand Theft Auto VI to Samsung Smart TVs via cloud gaming with no console required. The rollout uses Microsoft’s Xbox cloud gaming on Samsung Gaming Hub, giving access through Xbox Game Pass or pay-as-you-go options.",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "聯準會升息後標普 500 指數收盤接近持平，預示還會升息",
-      "summary": "",
-      "originalTitle": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-      "ts": "2026-12-10T01:16:36+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 17.55,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
