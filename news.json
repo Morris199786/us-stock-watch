@@ -1,11 +1,41 @@
 {
-  "updatedAt": "2026-12-12 02:53 台灣時間",
+  "updatedAt": "2026-12-12 02:57 台灣時間",
   "historyUpdatedDate": "2026-12-12",
   "historyLastAttemptAt": "2026-12-11T16:02:08.804990+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-11",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "標普 500 指數預測：聯準會升息和科技股拋售使 7,000 指數成為焦點",
+      "summary": "",
+      "originalTitle": "S&P 500 Forecast: Fed Hike and Tech Selling Put 7,000 in Focus",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeC1JLWZNMWNCOHBleXlhTzl3eFNNTlhmVzRDYVUzQ2pBQjNVLUpzbF9aUTUydy1xSEZTQms5SGxBSElvVll6SWd4a19jdERfODFqTHdWVEE4VWl1NC1tcER5d3hhazBPdHAyU2p5X2hZdmtOY3pkem40Tnh6ZXZOeUZaYnFnSXotU1FrVnFPbGd2c00yWXRaMFI5dWJWWE5kSzVyTnB0cThTVzRjMkNR?oc=5",
+      "ts": "2026-12-11T18:48:16+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 17.25,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "MARKET",
       "group": "市場重點",
@@ -39,6 +69,52 @@
       "top10Rank": null
     },
     {
+      "ticker": "CIEN",
+      "group": "光通訊／網通",
+      "tag": "利空",
+      "title": "Citigroup 下修 CIEN 目標價至 $500",
+      "summary": "",
+      "originalTitle": "Ciena (NYSE:CIEN) Price Target Cut to $500.00 by Analysts at Citigroup",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT21ublZlWXhQSmx0akw2QllEWUEydEg3NmFfMzZoc2ZpWnZiaEl5Vlh2a09wZFJuaF9XbzFBNGlUUkkzcXFqX2VVczhmYlNralFQVl9FaHgtcjg3aHN1WHFtZUIyMG15ZEl6alhfeTJyY181ZlI3MHR4dS1wcnA5dmVTU0J2OVkxNkYyVTJ2eWdwVXFvb25MRTlZX1hZdGlKa2xkTllodWRjc1J2Y0FQNXdhVGtLVkQ0ckhTT0JoMlItRFJSVHJv?oc=5",
+      "ts": "2026-12-11T18:40:21+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Citigroup",
+          "analyst": "",
+          "rating": "",
+          "action": "下修",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "CIEN",
+          "targetCompany": "Ciena"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CIEN"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Ciena（CIEN）｜券商：Citigroup｜動作：下修｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 2
+    },
+    {
       "ticker": "NVDA",
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
@@ -50,7 +126,7 @@
       "ts": "2026-12-11T18:36:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.0108306124074327,
+      "movePct": 2.162140638687582,
       "relatedTickers": [
         "NVDA"
       ],
@@ -184,7 +260,7 @@
       "ts": "2026-12-11T18:24:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8980530210503601,
+      "movePct": -1.1117896400603344,
       "relatedTickers": [
         "IBM"
       ],
@@ -216,7 +292,7 @@
       "ts": "2026-12-11T18:20:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.723890245654358,
+      "movePct": 1.583824163194958,
       "relatedTickers": [
         "SPCX",
         "TSLA"
@@ -251,7 +327,7 @@
       "ts": "2026-12-11T18:19:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.09057971014492239,
+      "movePct": 0.06567028985506873,
       "relatedTickers": [
         "MSFT"
       ],
@@ -287,7 +363,7 @@
       "ts": "2026-12-11T18:18:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.0108306124074327,
+      "movePct": 2.162140638687582,
       "relatedTickers": [
         "NVDA"
       ],
@@ -310,6 +386,52 @@
       "top10Rank": 7
     },
     {
+      "ticker": "CIEN",
+      "group": "光通訊／網通",
+      "tag": "利空",
+      "title": "巴克萊銀行下調 Ciena (NYSE:CIEN) 股價目標",
+      "summary": "",
+      "originalTitle": "Ciena (NYSE:CIEN) Stock Price Target Cut by Barclays",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUlB1YmJ6Uk9HLUtsc1JJTUYteS1vdmUzNWQ4ZTdZNzgtVDhrUC1tZEhPckduMjhUN1FjWm9neWU0M3lKNjNNTTFMOHpTMTRpUmNYQjNBNldMZk1pcDNGcUxVbk5NeEJvNEJEcmhqZV9mWms0ZVpBcnBFdUR0cnNPMzhkdVRlTHVMWGVoUzBrS3dGcFMtMXBLLXRtWHVldlJhVlFXNVpha3BsRmp1WXpWc0RB?oc=5",
+      "ts": "2026-12-11T18:16:12+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Barclays",
+          "analyst": "",
+          "rating": "",
+          "action": "下修",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "CIEN",
+          "targetCompany": "Ciena"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CIEN"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Ciena（CIEN）｜券商：Barclays｜動作：下修｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "題材",
@@ -321,7 +443,7 @@
       "ts": "2026-12-11T18:16:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.2798230412669085,
+      "movePct": 7.343223861250836,
       "hasArticleBody": false,
       "relatedTickers": [
         "MU"
@@ -354,7 +476,7 @@
       "ts": "2026-12-11T18:15:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3605986634118938,
+      "movePct": 1.2885669694665758,
       "relatedTickers": [
         "AMZN"
       ],
@@ -389,7 +511,7 @@
       "ts": "2026-12-11T18:10:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.3718478710210933,
+      "movePct": 2.284001653575851,
       "relatedTickers": [
         "ORCL"
       ],
@@ -421,7 +543,7 @@
       "ts": "2026-12-11T18:08:37+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.060621087212528,
+      "movePct": 9.207834872621333,
       "relatedTickers": [
         "AVGO",
         "GOOGL"
@@ -459,7 +581,7 @@
       "ts": "2026-12-11T18:08:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3605986634118938,
+      "movePct": 1.2885669694665758,
       "relatedTickers": [
         "AMZN"
       ],
@@ -522,24 +644,24 @@
       "group": "CSP",
       "tag": "利空",
       "title": "Nebius 下跌 6%，富國銀行警告 Neocloud“信用風險開始轉化為專案延誤”",
-      "summary": "主要要點Nscale 暫停了 Anthropic 的一個園區後，富國銀行警告 Neocloud 信用風險正在推遲項目，Nebius 今天早上下跌了 6%。客戶預付款涵蓋了 Nebius 新增產能的 100% 以上，因此其真正的風險是微軟的最後期限。",
+      "summary": "",
       "originalTitle": "Nebius Sinks 6% as Wells Fargo Warns Neocloud “Credit Risk Is Beginning to Translate Into Project Delays”",
       "originalSummary": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-wells-fargo-180512401.html",
       "ts": "2026-12-11T18:05:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.09057971014492239,
+      "movePct": 0.06567028985506873,
       "relatedTickers": [
         "MSFT",
         "NBIS"
       ],
       "eventType": "跨公司事件",
       "score": 22.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "主要要點Nscale 暫停了 Anthropic 的一個園區後，富國銀行警告 Neocloud 信用風險正在推遲項目，Nebius 今天早上下跌了 6%。客戶預付款涵蓋了 Nebius 新增產能的 100% 以上，因此其真正的風險是微軟的最後期限。",
+        "event": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
         "numbers": [
           "6%",
           "100%"
@@ -572,7 +694,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 15.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -591,20 +713,20 @@
       "group": "CSP",
       "tag": "題材",
       "title": "庫克 (Tim Cook) 和七名內部人士出售了價值 1.675 億美元的蘋果股票，業界日益擔心庫比蒂諾最終在人工智慧競賽中失去魔力",
-      "summary": "蘋果剛剛公佈了有史以來最高的收入年度，但其經營者卻拋售了股票，但沒有購買任何股票。 Siri 的錯誤、租用的谷歌大腦以及隱私承諾現在都指向了華爾街一直不屑一顧的問題。",
+      "summary": "",
       "originalTitle": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
       "originalSummary": "Apple just posted its biggest revenue year ever, yet the people running it sold stock and bought none. Siri's stumbles, a rented Google brain, and a privacy promise now point to a problem Wall Street keeps shrugging off.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
       "ts": "2026-12-11T17:57:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.483564968012363,
+      "movePct": -1.487241708949194,
       "relatedTickers": [
         "GOOGL"
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "蘋果剛剛公佈了有史以來最高的收入年度，但其經營者卻拋售了股票，但沒有購買任何股票。 Siri 的錯誤、租用的谷歌大腦以及隱私承諾現在都指向了華爾街一直不屑一顧的問題。",
@@ -635,7 +757,7 @@
       "ts": "2026-12-11T17:56:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.060621087212528,
+      "movePct": 9.207834872621333,
       "relatedTickers": [
         "AVGO"
       ],
@@ -667,7 +789,7 @@
       "ts": "2026-12-11T17:55:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4585101367279547,
+      "movePct": 3.241395568128236,
       "relatedTickers": [
         "MXL"
       ],
@@ -733,8 +855,8 @@
         "takeaway": "調整原因：巴克萊維持 Ciena 評級為“增持”，並將目標價從 548 美元下調至 380 美元",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 2
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -778,7 +900,7 @@
       "ts": "2026-12-11T17:47:22+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.30044024481907,
+      "movePct": -4.3469701850459845,
       "relatedTickers": [
         "SNOW"
       ],
@@ -853,7 +975,7 @@
       "ts": "2026-12-11T17:45:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.060621087212528,
+      "movePct": 9.207834872621333,
       "relatedTickers": [
         "AVGO",
         "NVDA"
@@ -891,12 +1013,12 @@
       "ts": "2026-12-11T17:45:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.1431823355337905,
+      "movePct": -3.9380833143637495,
       "relatedTickers": [
         "CRWV"
       ],
       "eventType": "",
-      "score": 10.5,
+      "score": 6.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -968,7 +1090,7 @@
       "ts": "2026-12-11T17:44:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.6978310071670935,
+      "movePct": 0.6714447378347588,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1009,7 +1131,7 @@
       "ts": "2026-12-11T17:43:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.09057971014492239,
+      "movePct": 0.06567028985506873,
       "relatedTickers": [
         "MSFT",
         "CRWV"
@@ -1049,7 +1171,7 @@
       "ts": "2026-12-11T17:42:21+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.483564968012363,
+      "movePct": -1.487241708949194,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -1081,7 +1203,7 @@
       "ts": "2026-12-11T17:42:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.8551631649530775,
+      "movePct": -1.9445686186857492,
       "relatedTickers": [
         "SMCI",
         "NVDA"
@@ -1149,7 +1271,7 @@
       "ts": "2026-12-11T17:37:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.723890245654358,
+      "movePct": 1.583824163194958,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
@@ -1182,7 +1304,7 @@
       "ts": "2026-12-11T17:36:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.2798230412669085,
+      "movePct": 7.343223861250836,
       "relatedTickers": [
         "MU"
       ],
@@ -1279,7 +1401,7 @@
       "ts": "2026-12-11T17:33:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.641293364769283,
+      "movePct": 4.740653418659502,
       "relatedTickers": [
         "AMAT"
       ],
@@ -1311,7 +1433,7 @@
       "ts": "2026-12-11T17:32:23+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.285203231974342,
+      "movePct": 2.2605316721149737,
       "relatedTickers": [
         "TSM"
       ],
@@ -1437,7 +1559,7 @@
       "ts": "2026-12-11T17:26:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.1326919887211897,
+      "movePct": -0.655166694310827,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1448,7 +1570,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Palantir Technologies ( NASDAQ:PLTR ) is facing a valuation test as higher borrowing costs and investor selling weigh on its shares, overshadowing customer announcements at its latest artificial intelligence conference. Shares fell about 1% to $179 in morning trading on Dec. 11, extending a pullback that began around AIPCon 12 on Thursday. The event featured customers including Thinking Machines Lab and Quicknode.",
+        "event": "Palantir Technologies（納斯達克股票代碼：PLTR）正面臨估值測試，因為借貸成本上升和投資者拋售對其股價造成壓力，蓋過了其最新人工智慧會議上的客戶公告。 12 月 11 日早盤交易中，該股下跌約 1% 至 179 美元，延續了周四 AIPCon 12 前後開始的回檔。活動的客戶包括 Thinking Machines Lab 和 Quicknode。",
         "numbers": [
           "$179",
           "1%"
@@ -1486,7 +1608,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Nat Simons bets big on a handful of tech giants, and one of them has surged on cloud growth while its stock slid sharply since the filing. Does Microsoft's spending binge justify that kind of concentration?",
+        "event": "納特·西蒙斯 (Nat Simons) 在幾家科技巨頭身上下了重註，其中一家科技巨頭的股價自提交文件以來一直在雲端運算成長上飆升，而其股價卻大幅下滑。微軟的巨額支出是否證明了這種集中度是合理的？",
         "numbers": [
           "$2.8 Billion",
           "22%",
@@ -1515,7 +1637,7 @@
       "ts": "2026-12-11T17:24:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.2798230412669085,
+      "movePct": 7.343223861250836,
       "relatedTickers": [
         "MU"
       ],
@@ -1547,7 +1669,7 @@
       "ts": "2026-12-11T17:22:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.8309925093633153,
+      "movePct": 1.0065543071161143,
       "relatedTickers": [
         "SNDK"
       ],
@@ -1556,7 +1678,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Key TakeawaysSandisk fell 16% in the past week as Bernstein and SemiAnalysis warned that flash memory prices are near a peak. That’s a bigger blow to flash-only Sandisk than to a rival that earns most of its revenue from DRAM.",
+        "event": "主要要點 由於 Bernstein 和 SemiAnaanalysis 警告快閃記憶體價格已接近峰值，Sandisk 在過去一周下跌了 16%。對於僅生產快閃記憶體的 Sandisk 來說，這對於其大部分收入來自 DRAM 的競爭對手來說是一個更大的打擊。",
         "numbers": [
           "16%"
         ],
@@ -1583,7 +1705,7 @@
       "ts": "2026-12-11T17:21:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3605986634118938,
+      "movePct": 1.2885669694665758,
       "relatedTickers": [
         "AMZN",
         "MSFT",
@@ -1594,7 +1716,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Key TakeawaysCraig Moffett expects the AI bubble to deflate slowly as companies like Microsoft trim their capex budgets. A slow leak lets Microsoft, Meta, Alphabet and Amazon protect their cash flow, but every dollar they hold back is revenue Nvidia doesn’t get.",
+        "event": "關鍵要點克雷格·莫菲特預計，隨著微軟等公司削減資本支出預算，人工智慧泡沫將緩慢破滅。緩慢的洩漏可以讓微軟、Meta、Alphabet 和亞馬遜保護他們的現金流，但他們扣留的每一美元都是英偉達無法獲得的收入。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "stance": "關鍵要點克雷格·莫菲特預計，隨著微軟等公司削減資本支出預算，人工智慧泡沫將緩慢破滅。緩慢的洩漏可以讓微軟、Meta、Alphabet 和亞馬遜保護他們的現金流，但他們扣留的每一美元都是英偉達無法獲得的收入。",
@@ -1619,7 +1741,7 @@
       "ts": "2026-12-11T17:19:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3605986634118938,
+      "movePct": 1.2885669694665758,
       "relatedTickers": [
         "AMZN",
         "NVDA"
@@ -1657,7 +1779,7 @@
       "ts": "2026-12-11T17:17:32+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4936802061602767,
+      "movePct": 3.254387041354767,
       "relatedTickers": [
         "AMD",
         "NVDA"
@@ -1692,7 +1814,7 @@
       "ts": "2026-12-11T17:16:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3605986634118938,
+      "movePct": 1.2885669694665758,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1726,7 +1848,7 @@
       "ts": "2026-12-11T17:15:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.772962817055074,
+      "movePct": -7.736598078729662,
       "relatedTickers": [
         "DELL",
         "NVDA"
@@ -1798,7 +1920,7 @@
       "ts": "2026-12-11T17:12:40+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.2798230412669085,
+      "movePct": 7.343223861250836,
       "hasArticleBody": false,
       "relatedTickers": [
         "MU"
@@ -1831,7 +1953,7 @@
       "ts": "2026-12-11T17:12:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3346094539267384,
+      "movePct": 1.3452437922050198,
       "relatedTickers": [
         "ANET"
       ],
@@ -1870,7 +1992,7 @@
       "ts": "2026-12-11T17:08:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.056634304207119,
+      "movePct": -5.137540453074429,
       "relatedTickers": [
         "PL"
       ],
@@ -1902,7 +2024,7 @@
       "ts": "2026-12-11T17:08:21+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.772962817055074,
+      "movePct": -7.736598078729662,
       "relatedTickers": [
         "DELL",
         "NVDA"
@@ -1980,7 +2102,7 @@
       "ts": "2026-12-11T17:05:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.1258225848907584,
+      "movePct": 3.0863385101342455,
       "relatedTickers": [
         "QCOM",
         "AMD"
@@ -2013,7 +2135,7 @@
       "ts": "2026-12-11T17:05:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.3283047461596817,
+      "movePct": 2.245643039195433,
       "relatedTickers": [
         "MRVL",
         "INTC"
@@ -2091,7 +2213,7 @@
       "ts": "2026-12-11T17:02:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.9112599534308874,
+      "movePct": 0.764653462500342,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2123,7 +2245,7 @@
       "ts": "2026-12-11T17:02:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.1258225848907584,
+      "movePct": 3.0863385101342455,
       "relatedTickers": [
         "QCOM",
         "MU"
@@ -2162,7 +2284,7 @@
       "ts": "2026-12-11T16:56:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.056634304207119,
+      "movePct": -5.137540453074429,
       "relatedTickers": [
         "PL"
       ],
@@ -2194,7 +2316,7 @@
       "ts": "2026-12-11T16:56:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.772962817055074,
+      "movePct": -7.736598078729662,
       "relatedTickers": [
         "DELL",
         "NVDA"
@@ -2304,7 +2426,7 @@
       "ts": "2026-12-11T16:50:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.8309925093633153,
+      "movePct": 1.0065543071161143,
       "relatedTickers": [
         "SNDK"
       ],
@@ -2373,7 +2495,7 @@
       "ts": "2026-12-11T16:48:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.54162142598624,
+      "movePct": 2.404089757509942,
       "relatedTickers": [
         "LITE"
       ],
@@ -2405,7 +2527,7 @@
       "ts": "2026-12-11T16:47:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.285203231974342,
+      "movePct": 2.2605316721149737,
       "relatedTickers": [
         "TSM",
         "NVDA",
@@ -2442,7 +2564,7 @@
       "ts": "2026-12-11T16:45:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.8569355774811225,
+      "movePct": 1.7121300058038136,
       "relatedTickers": [
         "AAOI"
       ],
@@ -2481,7 +2603,7 @@
       "ts": "2026-12-11T16:43:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.723890245654358,
+      "movePct": 1.583824163194958,
       "relatedTickers": [
         "SPCX"
       ],
@@ -2517,7 +2639,7 @@
       "ts": "2026-12-11T16:42:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.30357349369722897,
+      "movePct": 0.13877645426159102,
       "relatedTickers": [
         "GEV"
       ],
@@ -2635,7 +2757,7 @@
       "ts": "2026-12-11T16:40:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -4.566108832982385,
+      "movePct": -4.577080793527655,
       "relatedTickers": [
         "NBIS",
         "CRWV"
@@ -2700,7 +2822,7 @@
       "ts": "2026-12-11T16:38:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.723890245654358,
+      "movePct": 1.583824163194958,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX",
@@ -2718,114 +2840,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRWD",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "利空",
-      "title": "資金紛紛注資蘋果，但大噴水池已經到來",
-      "summary": "",
-      "originalTitle": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-      "originalSummary": "The latest monthly list of new buys by the best mutual funds showcases heavy investments in Apple (AAPL), Visa (V), Illumina (ILMN) and SharkNinja (SN). But a true gusher of money flowed into oil and gas giant Shell (SHEL). These leading portfolio managers also poured substantial sums into 11 more companies, including Palo Alto Networks (PANW), Eli Lilly (LLY), CrowdStrike...",
-      "url": "https://www.investors.com/etfs-and-funds/mutual-funds/best-mutual-funds-pour-billions-into-shell-apple-sharkninja-lilly-crowdstrike/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-11T16:32:46+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -0.9037813872191713,
-      "relatedTickers": [
-        "CRWD"
-      ],
-      "eventType": "新題材",
-      "score": 10.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "最佳共同基金的最新月度新買入名單顯示了對 Apple (AAPL)、Visa (V)、Illumina (ILMN) 和 SharkNinja (SN) 的大量投資。但真正的大量資金流入石油和天然氣巨頭殼牌公司（SHEL）。這些領先的投資組合經理也向另外 11 家公司投入了大量資金，包括 Palo Alto Networks (PANW)、Eli Lilly (LLY)、CrowdStrike...",
-        "numbers": [],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "最佳共同基金的最新月度新買入名單顯示了對 Apple (AAPL)、Visa (V)、Illumina (ILMN) 和 SharkNinja (SN) 的大量投資。但真正的大量資金流入石油和天然氣巨頭殼牌公司（SHEL）。這些領先的投資組合經理也向另外 11 家公司投入了大量資金，包括 Palo Alto Networks (PANW)、Eli Lilly (LLY)、CrowdStrike...",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NET",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "Jefferies 表示，Cloudflare 正處於人工智慧需求驅動的成長轉折點",
-      "summary": "",
-      "originalTitle": "Cloudflare is at a growth inflection point driven by AI demand, Jefferies says",
-      "originalSummary": "Cloudflare (NYSE:NET) is at an inflection point, with growing demand for its developer platform and security products offering scope for faster growth, Jefferies said. The firm sees upside to its estimates from consumption revenue under pool-of-funds contracts, which could make revenue growth...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-growth-inflection-point-driven-163200163.html",
-      "ts": "2026-12-11T16:32:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.9841629643062242,
-      "relatedTickers": [
-        "NET"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Jefferies 表示，Cloudflare (NYSE:NET) 正處於轉折點，對其開發者平台和安全產品的需求不斷增長，為更快的成長提供了空間。該公司認為資金池合約下的消費收入預期有上升空間，這可能會使收入成長...",
-        "numbers": [],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Jefferies 表示，Cloudflare (NYSE:NET) 正處於轉折點，對其開發者平台和安全產品的需求不斷增長，為更快的成長提供了空間。該公司認為資金池合約下的消費收入預期有上升空間，這可能會使收入成長...",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "馬斯克：特斯拉正在「朝著每年 100GW 的目標建造」太陽能。德克薩斯州佔地 1,345 英畝的新基地表明他是認真的",
-      "summary": "",
-      "originalTitle": "Musk: Tesla Is “Building Towards 100GW/Year” of Solar. Its New 1,345-Acre Texas Site Says He Means It",
-      "originalSummary": "Key TakeawaysTesla has bought 1,345 acres in Fort Bend County, Texas, for a proposed solar factory, days after Elon Musk wrote that Tesla is building toward 100GW a year of solar capacity. The reported $10 billion factory is now a cost Tesla holders should start to model.",
-      "url": "https://finance.yahoo.com/energy/articles/musk-tesla-building-towards-100gw-163152973.html",
-      "ts": "2026-12-11T16:31:52+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.19547532124069011,
-      "relatedTickers": [
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "關鍵要點特斯拉在德克薩斯州本德堡縣購買了 1,345 英畝土地，用於擬建太陽能工廠，幾天前 Elon Musk 表示特斯拉正在建造每年 100GW 的太陽能產能。據報道，價值 100 億美元的工廠現在是特斯拉持有者應該開始建模的成本。",
-        "numbers": [
-          "$10 billion",
-          "100GW",
-          "10 billion"
-        ],
-        "why": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "stance": "關鍵要點特斯拉在德克薩斯州本德堡縣購買了 1,345 英畝土地，用於擬建太陽能工廠，幾天前 Elon Musk 表示特斯拉正在建造每年 100GW 的太陽能產能。據報道，價值 100 億美元的工廠現在是特斯拉持有者應該開始建模的成本。",
-        "watch": [
-          "供需是否持續，以及價格／毛利是否同步改善"
-        ],
-        "takeaway": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -10421,7 +10435,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "特斯拉和 SpaceX 因未能就條款達成協議而取消合併談判",
-      "summary": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特别委员会并解雇了顾问。",
+      "summary": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特別委員會並解雇了顧問。",
       "originalTitle": "Tesla and SpaceX call off merger talks after failing to agree to terms",
       "originalSummary": "Tesla Inc (NASDAQ:TSLA) and SpaceX Corp (NASDAQ:SPCX) have ended talks over a merger, ending hopes of an Elon Musk mega-deal. Special committees set up at the two companies failed to agree a price. In a filing on Monday, Tesla said the companies had \"been unable to reach agreement on the terms, including among other things, with respect to valuation\". Tesla has dissolved its special committee and dropped its advisers.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-123800863.html",
@@ -10438,10 +10452,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特别委员会并解雇了顾问。",
+        "event": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特別委員會並解雇了顧問。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特别委员会并解雇了顾问。",
+        "stance": "特斯拉公司（納斯達克股票代碼：TSLA）和 SpaceX 公司（納斯達克股票代碼：SPCX）結束了合併談判，結束了馬斯克（Elon Musk）大型交易的希望。兩家公司設立的特別委員會未能就價格達成協議。特斯拉在周一提交的文件中表示，兩家公司「未能就估值等條款達成一致」。特斯拉解散了特別委員會並解雇了顧問。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
