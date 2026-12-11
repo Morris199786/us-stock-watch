@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 20:50 台灣時間",
+  "updatedAt": "2026-12-11 20:54 台灣時間",
   "historyUpdatedDate": "2026-12-11",
   "historyLastAttemptAt": "2026-12-10T16:03:07.084566+00:00",
   "historyItemCount": 800,
@@ -10,7 +10,7 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
-      "title": "Nvidia’s Biggest Problem Right Now Has Nothing to Do With AI Demand",
+      "title": "英偉達目前最大的問題與人工智慧需求無關",
       "summary": "",
       "originalTitle": "Nvidia’s Biggest Problem Right Now Has Nothing to Do With AI Demand",
       "originalSummary": "",
@@ -25,7 +25,7 @@
       "eventType": "",
       "score": 15.75,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -34,6 +34,55 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CIEN",
+      "group": "光通訊／網通",
+      "tag": "利空",
+      "title": "Rosenblatt 下修 CIEN 目標價至 $365，維持 Buy",
+      "summary": "",
+      "originalTitle": "Rosenblatt maintains Ciena at Buy, lowers price target to $365 from $525",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQazFZRWtmR0pvOGM3ejhQMmZNcXdiemNrR2w2eDlJaDBpaGp3U3dWaWFFcy1EUkRSTG56anpZY19IdndKa29TdUNLVkFySlFLaXRZUlhzcklQUDRfOVdGQlFXMUZZSW05NlRVUFZFNDc4ZXVub0VLQm81d0o2WGtZVjhRaGN1b3NaYmlvRko0S08wdDY0UHZyODRmV1J1bUJsdFlLSGw2MU95a3FOT0R0a19OSkxXZkUxM3czMUdkanZZRW9sWnNwaldaRQ?oc=5",
+      "ts": "2026-12-11T12:41:38+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Rosenblatt",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "下修",
+          "newTarget": "$365",
+          "oldTarget": "$525",
+          "reason": "Rosenblatt 維持 Ciena 買入評級，將目標價從 525 美元下調至 365 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "CIEN",
+          "targetCompany": "Ciena"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CIEN"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Ciena（CIEN）｜券商：Rosenblatt｜動作：下修｜評等：Buy｜目標價：$365（原 $525）｜調整原因：Rosenblatt 維持 Ciena 買入評級，將目標價從 525 美元下調至 365 美元",
+        "numbers": [
+          "$525",
+          "$365"
+        ],
+        "why": "調整原因：Rosenblatt 維持 Ciena 買入評級，將目標價從 525 美元下調至 365 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：Rosenblatt 維持 Ciena 買入評級，將目標價從 525 美元下調至 365 美元",
+        "sourceQuality": "analyst_structured"
       },
       "top10": false,
       "top10Rank": null
@@ -74,7 +123,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 6,
+      "top10Rank": 5,
       "detailSource": "article_or_same_event"
     },
     {
@@ -121,7 +170,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 6
     },
     {
       "ticker": "MU",
@@ -190,8 +239,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "PL",
+      "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "盤前推動因素：Planet Labs、RH 因前景疲軟而下滑；英偉達反彈",
       "summary": "Investing.com - 儘管人們對人工智慧基礎設施融資的擔憂揮之不去，但英偉達股價反彈幫助科技股收復了一些失地，提振了半導體同行，美國股指期貨週五小幅走高。",
@@ -201,10 +250,10 @@
       "ts": "2026-12-11T12:27:38+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.458515283842791,
+      "movePct": 4.5685279187817285,
       "relatedTickers": [
-        "NVDA",
-        "PL"
+        "PL",
+        "NVDA"
       ],
       "eventType": "",
       "score": 25.5,
@@ -269,8 +318,54 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4,
+      "top10Rank": 3,
       "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "APP",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "摩根大通升級精選股票中的 AppLovin、Duolingo 和 Roblox",
+      "summary": "",
+      "originalTitle": "AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZXJyQk1UYWRGVVRiUEFhcVZaR3UtdDU2MjU1UVVfQVNuZGZJVEJ5VG1JZkF6MkdFekx5cDVteGRtRlo1aWtjQlUtYkt2MzVBX0NrZmF2RVZweUhzVDdZMTM3cHBVUnJyOUZkazZuN0NIbUZqUkZwTXNOQ3drelNWdGdFQUtuVW1hUHljRk4tVk9TeUN3Z1VvSTFmMmVSdElLS01MUkNpbmVVb3VCeGVDWl9YX09VUEJrdmdSVElyVXU2NnB1NU9jQg?oc=5",
+      "ts": "2026-12-11T12:24:54+00:00",
+      "sourceType": "major_broker_global",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "JPMorgan",
+          "analyst": "",
+          "rating": "",
+          "action": "升評",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "APP",
+          "targetCompany": "AppLovin"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "APP"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：AppLovin（APP）｜券商：JPMorgan｜動作：升評｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "CIEN",
@@ -316,7 +411,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 7
     },
     {
       "ticker": "VST",
@@ -364,8 +459,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10
     },
     {
       "ticker": "PL",
@@ -414,7 +509,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 8
     },
     {
       "ticker": "IBM",
@@ -632,7 +727,7 @@
       "group": "CSP",
       "tag": "題材",
       "title": "在蘋果、谷歌和微軟聯手發表聯合聲明「不再安全」幾個小時後，馬斯克提出了危險信號",
-      "summary": "人工智慧可能會加大賭注。",
+      "summary": "",
       "originalTitle": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
       "originalSummary": "AI may be raising the stakes.",
       "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-raises-red-flag-121500930.html",
@@ -646,7 +741,7 @@
       ],
       "eventType": "",
       "score": 21.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -665,7 +760,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "英偉達面臨新的人工智慧風險，博通獲利",
-      "summary": "由於資金問題給人工智慧產業帶來壓力，強勁的晶片銷售使博通脫穎而出。",
+      "summary": "",
       "originalTitle": "Broadcom Gains as Nvidia Faces New AI Risks",
       "originalSummary": "Strong chip sales set Broadcom apart as funding concerns weigh on the AI industry.",
       "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html",
@@ -679,7 +774,7 @@
       ],
       "eventType": "",
       "score": 21.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1056,7 +1151,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 4
     },
     {
       "ticker": "MARKET",
@@ -1168,7 +1263,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 10
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -1279,7 +1374,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2,
+      "top10Rank": 1,
       "detailSource": "article_or_same_event"
     },
     {
@@ -2384,7 +2479,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3,
+      "top10Rank": 2,
       "detailSource": "article_or_same_event"
     },
     {
@@ -2815,87 +2910,6 @@
       },
       "top10": false,
       "top10Rank": null
-    },
-    {
-      "ticker": "AMZN",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "亞馬遜希望透過其人工智慧晶片挑戰英偉達。這是製勝策略嗎？",
-      "summary": "",
-      "originalTitle": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
-      "originalSummary": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-wants-challenge-nvidia-ai-100601827.html",
-      "ts": "2026-12-11T10:06:01+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -2.9741797709182727,
-      "relatedTickers": [
-        "AMZN",
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "LRCX",
-      "group": "半導體設備／測試",
-      "tag": "利空",
-      "title": "Lam Research 一週內下跌 16%。花旗仍認為還有 88% 的上漲空間",
-      "summary": "關鍵要點 在 OpenAI 報告、美光科技下調評級和聯準會升息之後，Lam Research 一周內下跌 16%，與應用材料公司和台積電一起下跌。台積電執行長想要更多工具，但 Lam 最大的客戶美光科技正在將支出轉向建築物。",
-      "originalTitle": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-      "originalSummary": "Key TakeawaysLam Research fell 16% in a week, along with Applied Materials and TSMC, after an OpenAI report, a Micron downgrade and a Fed hike. TSMC’s CEO wants more tools, but Micron, Lam’s largest customer, is shifting spending to buildings.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lost-16-week-100520728.html",
-      "ts": "2026-12-11T10:05:20+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": true,
-      "movePct": -7.224076778635502,
-      "analystDetails": [
-        {
-          "broker": "Citi",
-          "analyst": "",
-          "rating": "",
-          "action": "降評",
-          "newTarget": "",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "LRCX",
-          "targetCompany": "Lam Research"
-        }
-      ],
-      "relatedTickers": [
-        "LRCX",
-        "MU",
-        "AMAT"
-      ],
-      "eventType": "跨公司事件",
-      "score": 238.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Lam Research（LRCX）｜券商：Citi｜動作：降評｜調整原因：來源未提供具體理由",
-        "numbers": [],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 1
     }
   ],
   "historyItems": [
