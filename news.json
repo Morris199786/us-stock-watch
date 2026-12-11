@@ -1,11 +1,61 @@
 {
-  "updatedAt": "2026-12-11 08:45 台灣時間",
+  "updatedAt": "2026-12-11 08:56 台灣時間",
   "historyUpdatedDate": "2026-12-11",
   "historyLastAttemptAt": "2026-12-10T16:03:07.084566+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-10",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "LRCX",
+      "group": "半導體設備／測試",
+      "tag": "利多",
+      "title": "Citi 調整 LRCX 目標價至 $525",
+      "summary": "Key TakeawaysCiti cut its Applied Materials price target to $525 from $580 on Dec. 10 and kept its Buy rating, as Applied and Lam Research slid again with chip stocks.",
+      "originalTitle": "77% Upside for Applied Materials? Citi Thinks So, and Here’s How",
+      "originalSummary": "Key TakeawaysCiti cut its Applied Materials price target to $525 from $580 on Dec. 10 and kept its Buy rating, as Applied and Lam Research slid again with chip stocks.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/77-upside-applied-materials-citi-002312894.html",
+      "ts": "2026-12-11T00:23:12+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": -7.224076778635502,
+      "analystDetails": [
+        {
+          "broker": "Citi",
+          "analyst": "",
+          "rating": "",
+          "action": "下修",
+          "newTarget": "$525",
+          "oldTarget": "$580",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "LRCX",
+          "targetCompany": "Lam Research"
+        }
+      ],
+      "relatedTickers": [
+        "LRCX",
+        "AMAT"
+      ],
+      "eventType": "",
+      "score": 220.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "被評級公司：Lam Research（LRCX）｜券商：Citi｜動作：下修｜目標價：$525（原 $580）｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$580",
+          "$525"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 3
+    },
     {
       "ticker": "SPCX",
       "group": "太空／國防／無人系統",
@@ -43,7 +93,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "NVDA",
@@ -205,6 +255,41 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "SPCX",
+      "group": "太空／國防／無人系統",
+      "tag": "題材",
+      "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
+      "summary": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its intrinsic value. Black cited Warren Buffett’s philosophy...",
+      "originalTitle": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk ‘Hater’ Label: ‘I Can’t Make the Math Work’",
+      "originalSummary": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its intrinsic value. Black cited Warren Buffett’s philosophy...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gary-black-cites-warren-buffett-233013028.html",
+      "ts": "2026-12-10T23:30:13+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.8986809682562713,
+      "relatedTickers": [
+        "SPCX",
+        "TSLA"
+      ],
+      "eventType": "",
+      "score": 27.0,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its intrinsic value. Black cited Warren Buffett’s philosophy...",
+        "numbers": [],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "Quick Read Investor Gary Black says the Tesla-SpaceX merger fell apart because Tesla’s special committee sought a higher premium than SpaceX was willing to pay, arguing that Tesla remains overpriced relative to its intrinsic value. Black cited Warren Buffett’s philosophy...",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -604,7 +689,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -622,7 +707,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -671,7 +756,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "Palantir 執行長 Alex Karp 警告說，一種人工智慧模型統治所有這些對美國來說將是“災難性的”",
-      "summary": "Palantir 執行長 Alex Carp 告訴雅虎財經，在美國進行開放權重模型開發「至關​​重要」。",
+      "summary": "",
       "originalTitle": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
       "originalSummary": "Palantir CEO Alex Carp told Yahoo Finance that it is \"crucial\" for open-weight model development to take place in the US.",
       "url": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html",
@@ -684,7 +769,7 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -787,7 +872,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "AVGO",
@@ -836,7 +921,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "TSM",
@@ -875,7 +960,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -929,6 +1014,36 @@
       "score": 12.0,
       "featured": false,
       "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "summary": "",
+      "originalTitle": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1BEc09UNjVnYXBJRURnME9sS3ZpeVhBUXhRS04xRFpLUzE5QzFhQy1KRmtvNDVzWTR0d3o1SFl1UXlkbFhDaW5YaHM0NG1ycVNlZWozOVJkVHc1WjFRb2YtUUs2RXVhb2hHN2NpdmYxMDRqVEo2cEd0WHVIYV90S05sd3ZEa0w1WGh4VzlKd1JuRW90amxuRVptbllxYTVjYXZ5dnRsQ29MV04wbm8zbTdYVnhYcFowTWZV?oc=5",
+      "ts": "2026-12-10T22:36:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 20.25,
+      "featured": false,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -1196,7 +1311,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "MARKET",
@@ -1295,7 +1410,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "MU",
@@ -1973,8 +2088,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "AMZN",
@@ -2181,13 +2296,13 @@
       "ts": "2026-12-10T21:41:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -7.176656151419558,
+      "movePct": -6.782334384858046,
       "relatedTickers": [
         "SK HYNIX",
         "GEV"
       ],
       "eventType": "",
-      "score": 21.0,
+      "score": 19.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2315,8 +2430,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
+      "ticker": "TSLA",
+      "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "SpaceX 和特斯拉剛取消合併。為什麼我現在不會買任何一支股票。",
       "summary": "",
@@ -2326,12 +2441,12 @@
       "ts": "2026-12-10T21:39:21+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.8986809682562713,
+      "movePct": -0.32949401180447646,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "SPCX",
-        "TSLA"
+        "TSLA",
+        "SPCX"
       ],
       "eventType": "",
       "score": 33.0,
@@ -2710,103 +2825,6 @@
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CAT",
-      "group": "電力／儲能／資料中心能源",
-      "tag": "題材",
-      "title": "由於 Nscale 暫停引發人工智慧貿易擔憂，卡特彼勒股價下跌",
-      "summary": "",
-      "originalTitle": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5",
-      "ts": "2026-12-10T21:23:11+00:00",
-      "sourceType": "active_search",
-      "movePct": -7.770452450119148,
-      "relatedTickers": [
-        "CAT"
-      ],
-      "eventType": "",
-      "analystPriority": false,
-      "score": 14.25,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CIEN",
-      "group": "光通訊／網通",
-      "tag": "題材",
-      "title": "Ciena 盈利未達預期加劇人工智慧網路拋售，Credo 下跌 8%：巴克萊看到“無盡的悲觀情緒”",
-      "summary": "",
-      "originalTitle": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1BjWkFOZUFfVzZUOTRYZy1DUE1mOVJ2Z1ptUllmQmllbl9kSkN0eVhvS1dfRzNyMFBjblBnV09HVm5reWpIZVJWMGYxRUNNU0FkUGNaa2R5UDBBakpJMHlkMzVkV2pEcXpCaWtGX3BvNEpETDJ5anJNdTJkeXZQNVNGU0FyN1BTRWRheGlQWjdLQm9xcWlWbmp3Y1BoX2hMXzRYTVFkLVliYlBzNE9oZXlvZnBrVUZnSEJFX01hU0tOOEpreE1sS0xYck1MbFlrYkV1eQ?oc=5",
-      "ts": "2026-12-10T21:22:30+00:00",
-      "sourceType": "active_search",
-      "movePct": -11.610217596972571,
-      "relatedTickers": [
-        "CIEN",
-        "CRDO"
-      ],
-      "eventType": "",
-      "analystPriority": false,
-      "score": 30.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "利空",
-      "title": "風險揭露後英偉達股價再下跌",
-      "summary": "",
-      "originalTitle": "Nvidia Stock Falls Anew After Disclosure Of Risks",
-      "originalSummary": "Nvidia stock remains in the doghouse despite the filing of a delayed financial report that made no changes to its Q3 numbers.",
-      "url": "https://www.investors.com/news/technology/nvidia-stock-falls-anew-after-disclosure-of-risks/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-10T21:22:14+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -5.458515283842791,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 16.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
