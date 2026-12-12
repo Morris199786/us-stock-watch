@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 13:24 台灣時間",
+  "updatedAt": "2026-12-12 13:37 台灣時間",
   "historyUpdatedDate": "2026-12-12",
   "historyLastAttemptAt": "2026-12-11T16:02:08.804990+00:00",
   "historyItemCount": 800,
@@ -870,8 +870,8 @@
       "title": "SpaceX 自 6 月以來已降溫：為何摩根士丹利仍認為其股價上漲 107%",
       "summary": "",
       "originalTitle": "SpaceX Has Cooled Off Since June: Why Morgan Stanley Still Sees 107% Upside",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-cooled-off-since-june-005354286.html",
+      "originalSummary": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said. Gary Black sees \"no chance\" Musk gives up his own shares to bridge the valuation gap. For 2027, Jonas is watching Tesla's Cybercab rollout and Optimus milestones alongside SpaceX's AI expansion and Starship launches.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-spacex-may-074236427.html",
       "ts": "2026-12-12T00:53:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
@@ -888,22 +888,31 @@
           "reasonConfidence": "none"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "SPCX"
+        "SPCX",
+        "TSLA"
       ],
-      "eventType": "",
-      "score": 3.0,
+      "eventType": "跨公司事件",
+      "score": 34.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said. Gary Black sees \"no chance\" Musk gives up his own shares to bridge the valuation gap. For 2027, Jonas is watching Tesla's Cybercab rollout and Optimus milestones alongside SpaceX's AI expansion and Starship launches.",
+        "numbers": [
+          "$490 billion",
+          "$1",
+          "107%",
+          "490 billion"
+        ],
+        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "stance": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -1625,7 +1634,7 @@
         "NBIS"
       ],
       "eventType": "",
-      "score": 10.5,
+      "score": 9.1,
       "featured": false,
       "translated": false,
       "investorBrief": {
