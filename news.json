@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 12:26 台灣時間",
+  "updatedAt": "2026-12-12 12:40 台灣時間",
   "historyUpdatedDate": "2026-12-12",
   "historyLastAttemptAt": "2026-12-11T16:02:08.804990+00:00",
   "historyItemCount": 800,
@@ -637,8 +637,8 @@
       "title": "SpaceX 自 6 月以來已降溫：為何摩根士丹利仍認為其股價上漲 107%",
       "summary": "",
       "originalTitle": "SpaceX Has Cooled Off Since June: Why Morgan Stanley Still Sees 107% Upside",
-      "originalSummary": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said. Gary Black sees \"no chance\" Musk gives up his own shares to bridge the valuation gap. For 2027, Jonas is watching Tesla's Cybercab rollout and Optimus milestones alongside SpaceX's AI expansion and Starship launches.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-spacex-may-074236427.html",
+      "originalSummary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-cooled-off-since-june-005354286.html",
       "ts": "2026-12-12T00:53:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
@@ -655,34 +655,25 @@
           "reasonConfidence": "none"
         }
       ],
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "hasArticleBody": false,
       "relatedTickers": [
-        "SPCX",
-        "TSLA"
+        "SPCX"
       ],
-      "eventType": "跨公司事件",
-      "score": 34.5,
+      "eventType": "",
+      "score": 3.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said. Gary Black sees \"no chance\" Musk gives up his own shares to bridge the valuation gap. For 2027, Jonas is watching Tesla's Cybercab rollout and Optimus milestones alongside SpaceX's AI expansion and Starship launches.",
-        "numbers": [
-          "$490 billion",
-          "$1",
-          "107%",
-          "490 billion"
-        ],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "SpaceX's $490 billion lead over Tesla may need to reach $1 trillion before merger talks resume, Morgan Stanley's Adam Jonas said.",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 8
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -854,6 +845,38 @@
       "top10Rank": null
     },
     {
+      "ticker": "COHR",
+      "group": "光通訊／網通",
+      "tag": "題材",
+      "title": "COHR 261211 250.00C (COHR261211C250000) Stock Options Chain | Quotes & News - Futubull",
+      "summary": "",
+      "originalTitle": "COHR 261211 250.00C (COHR261211C250000) Stock Options Chain | Quotes & News - Futubull",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMW5wa1BQMklNX0pqOUowdDdXWkVvQ2ZLUkxFbEhCLTRIQ00zeFFtYmJ2Vm9VOG8yY3FFVmN5bF9zUkpvRGZfLWdjZUxXUm1UdGJfbTZYM1hjdWRtYTBrQ1dyM2Q?oc=5",
+      "ts": "2026-12-12T00:26:51+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": 6.956812575776583,
+      "relatedTickers": [
+        "COHR"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "CRDO",
       "group": "高速傳輸",
       "tag": "題材",
@@ -936,7 +959,7 @@
       ],
       "eventType": "",
       "score": 201.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "英特爾的公允價值預估已略有下調，從 90.65 美元調整至 88.71 美元，如果您密切跟踪估值目標，這一數字可能會引起您的注意。這種改進與分析師的說法一致，即對資料中心和人工智慧潛力的樂觀情緒與對個人電腦、供應和代工執行的擔憂相平衡，這些擔憂導致價格目標更加有限。當您繼續閱讀時，您將看到這是如何演變的",
@@ -1031,7 +1054,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 8
     },
     {
       "ticker": "MARKET",
@@ -1132,8 +1155,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 9
     },
     {
       "ticker": "META",
@@ -1308,6 +1331,38 @@
       "score": 6.0,
       "featured": false,
       "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "NBIS",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "NBIS 261211 90.00C (NBIS261211C90000) Stock Options Chain | Quotes & News - Futubull",
+      "summary": "",
+      "originalTitle": "NBIS 261211 90.00C (NBIS261211C90000) Stock Options Chain | Quotes & News - Futubull",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxVGgwX1pCTThsazYteFlaUlBKUWFYUzBweXlKRGIzUy04N0d1TlJGS21hZkhBSUthTURBdkNZZmJBcFhCVXYwVGVjWGJ5Rzl5aXBIWndPNWVSd3NLQmdybk4tMA?oc=5",
+      "ts": "2026-12-11T23:27:03+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -6.583176327163908,
+      "relatedTickers": [
+        "NBIS"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": false,
+      "translated": false,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -1856,7 +1911,7 @@
         "CRWV"
       ],
       "eventType": "跨公司事件",
-      "score": 34.5,
+      "score": 29.9,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1893,7 +1948,7 @@
         "NVDA"
       ],
       "eventType": "",
-      "score": 27.0,
+      "score": 23.4,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1925,7 +1980,7 @@
         "AVGO"
       ],
       "eventType": "",
-      "score": 18.0,
+      "score": 15.6,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1988,38 +2043,28 @@
       "title": "富國銀行警告 Neocloud 信用風險導致“專案延誤”，CoreWeave 股價下跌 7%",
       "summary": "",
       "originalTitle": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”",
-      "originalSummary": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-wells-fargo-180512401.html",
+      "originalSummary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-sinks-7-wells-fargo-221554768.html",
       "ts": "2026-12-11T22:15:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": -7.23878898247211,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "hasArticleBody": false,
       "relatedTickers": [
-        "CRWV",
-        "MSFT",
-        "NBIS"
+        "CRWV"
       ],
-      "eventType": "跨公司事件",
-      "score": 24.7,
+      "eventType": "",
+      "score": 7.8,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
-        "numbers": [
-          "7%",
-          "6%",
-          "100%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "供需是否持續，以及價格／毛利是否同步改善"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -2662,74 +2707,6 @@
       "marketWide": true,
       "analystPriority": false,
       "relatedTickers": [],
-      "eventType": "",
-      "score": 5.85,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "META",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "Meta 的 Muse 榮登歐盟應用排行榜榜首，摩根大通評選的 2027 年最佳精選中 Shopify 飆升 10%",
-      "summary": "",
-      "originalTitle": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
-      "originalSummary": "Key TakeawaysShopify stock jumped 10% today on a JPMorgan top pick for 2027, as Meta’s Muse agent topped the free iPhone app charts across the EU. At about 66x forward earnings, Shopify needs Muse’s downloads to turn into orders.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
-      "ts": "2026-12-11T21:35:39+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 5.852095974373972,
-      "relatedTickers": [
-        "META"
-      ],
-      "eventType": "",
-      "score": 16.9,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Key TakeawaysShopify stock jumped 10% today on a JPMorgan top pick for 2027, as Meta’s Muse agent topped the free iPhone app charts across the EU. At about 66x forward earnings, Shopify needs Muse’s downloads to turn into orders.",
-        "numbers": [
-          "10%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "At about 66x forward earnings, Shopify needs Muse’s downloads to turn into orders.",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "特斯拉股票剛剛失去上漲空間。機器人計程車能否填補這一空白？",
-      "summary": "",
-      "originalTitle": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0VITXYtRXVfclE0MXh0c193ZGQ2UVI0cHZzQnNSZXFMcXFtNEkzS1Bpb1dnVFdUcE5SQkNJcklsNlFoUTJHSHBDWGd0Ynk2Z25wRHZ2NUFSbnBBV2p5R3FERWIwVEtXYlByQmlDdjZjaGFjZ2s1WnpqR2owMEpyMFVjSTRKMDFHNnNiWDRPSW4?oc=5",
-      "ts": "2026-12-11T21:35:00+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "TSLA"
-      ],
       "eventType": "",
       "score": 5.85,
       "featured": false,
