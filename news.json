@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 09:59 台灣時間",
+  "updatedAt": "2026-12-12 10:04 台灣時間",
   "historyUpdatedDate": "2026-12-12",
   "historyLastAttemptAt": "2026-12-11T16:02:08.804990+00:00",
   "historyItemCount": 800,
@@ -24,6 +24,36 @@
       ],
       "eventType": "",
       "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "那斯達克、標準普爾 500 指數收高，因科技股銷售暫停、石油價格下跌",
+      "summary": "",
+      "originalTitle": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+      "ts": "2026-12-12T01:16:40+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -239,7 +269,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 17.25,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1468,33 +1498,47 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "IBM 量子價格目標：艾夫斯 305 美元的預測意味著什麼",
-      "summary": "",
+      "summary": "International Business Machines Corp (NYSE:IBM) has drawn bullish assessments from BofA Global Research and Wedbush, which see the National Security Agency's push towards quantum-resistant encryption creating opportunities for its mainframe, software and consulting businesses. BofA reiterated its 'buy' rating and raised its price objective to $300 from $280, while Wedbush rates the stock outperform.",
       "originalTitle": "IBM quantum price target: what Ives’s $305 call means",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Nc3RkQlJReFVBTFpIOXNjWGE2WFlYUWNIdzFWMU43UlM1dnFXY0lhLTdhcnNtaXVsY1AwemhBc2swNnFUa0U0NGZnNFh0QUZqU0kxX0tZSXVpNHU5V2dBS1dhZjhId0F6eEZZY0JvV2lpVzBsNkNfZ0xn?oc=5",
+      "originalSummary": "International Business Machines Corp (NYSE:IBM) has drawn bullish assessments from BofA Global Research and Wedbush, which see the National Security Agency's push towards quantum-resistant encryption creating opportunities for its mainframe, software and consulting businesses. BofA reiterated its 'buy' rating and raised its price objective to $300 from $280, while Wedbush rates the stock outperform.",
+      "url": "https://finance.yahoo.com/technology/articles/ibm-gets-price-target-lift-172000114.html",
       "ts": "2026-12-11T22:14:35+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
-      "analystDetails": [],
-      "hasArticleBody": false,
+      "analystDetails": [
+        {
+          "broker": "BofA",
+          "analyst": "",
+          "rating": "buy",
+          "action": "重申",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "IBM 量子價格目標：艾夫斯 305 美元的預測意味著國際商業機器公司（NYSE：IBM）已獲得美國銀行全球研究部和 Wedbush 的看漲評估，他們認為美國國家安全局推動抗量子加密為其大型主機、軟體和諮詢業務創造了機會。",
+          "reasonConfidence": "medium",
+          "targetTicker": "IBM",
+          "targetCompany": "IBM"
+        }
+      ],
+      "hasArticleBody": true,
       "relatedTickers": [
         "IBM"
       ],
       "eventType": "",
-      "score": 198.0,
+      "score": 201.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "event": "被評級公司：IBM｜券商：BofA｜動作：重申｜評等：buy｜調整原因：IBM 量子價格目標：艾夫斯 305 美元的預測意味著國際商業機器公司（NYSE：IBM）已獲得美國銀行全球研究部和 Wedbush 的看漲評估，他們認為美國國家安全局推動抗量子加密為其大型主機、軟體和諮詢業務創造了機會。",
         "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "why": "調整原因：IBM 量子價格目標：艾夫斯 305 美元的預測意味著國際商業機器公司（NYSE：IBM）已獲得美國銀行全球研究部和 Wedbush 的看漲評估，他們認為美國國家安全局推動抗量子加密為其大型主機、軟體和諮詢業務創造了機會。",
         "stance": "",
         "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "takeaway": "調整原因：IBM 量子價格目標：艾夫斯 305 美元的預測意味著國際商業機器公司（NYSE：IBM）已獲得美國銀行全球研究部和 Wedbush 的看漲評估，他們認為美國國家安全局推動抗量子加密為其大型主機、軟體和諮詢業務創造了機會。",
+        "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 6,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MARKET",
@@ -2029,36 +2073,6 @@
       ],
       "eventType": "",
       "score": 15.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "那斯達克、標準普爾 500 指數收高，因科技股銷售暫停、石油價格下跌",
-      "summary": "",
-      "originalTitle": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-      "ts": "2026-12-11T21:44:14+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 6.75,
       "featured": false,
       "translated": true,
       "investorBrief": {
