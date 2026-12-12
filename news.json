@@ -1,11 +1,43 @@
 {
-  "updatedAt": "2026-12-12 17:33 台灣時間",
+  "updatedAt": "2026-12-12 17:38 台灣時間",
   "historyUpdatedDate": "2026-12-12",
   "historyLastAttemptAt": "2026-12-11T16:02:08.804990+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-12",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "BA",
+      "group": "太空／國防／無人系統",
+      "tag": "利空",
+      "title": "經過多年的拖延，西南航空即將接收首架 737 MAX 7。這就是為什麼 1 交付對波音股票如此重要。",
+      "summary": "波音終於向西南航空交付了 737 MAX 7，但工業股持續下跌。",
+      "originalTitle": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+      "originalSummary": "Boeing is finally delivering a 737 MAX 7 to Southwest, but the industrial stock continues losing altitude.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/southwest-first-737-max-7-092601853.html",
+      "ts": "2026-12-12T09:26:01+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 1.1579347000759466,
+      "relatedTickers": [
+        "BA"
+      ],
+      "eventType": "新題材",
+      "score": 10.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "TSLA",
       "group": "EV／AI／機器人",
@@ -396,8 +428,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -529,8 +561,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "MSFT",
+      "group": "CSP",
       "tag": "題材",
       "title": "Dan Ives 選擇 2027 年股票：科技牛選擇 AMZN、MSFT、GOOGL 和 AAPL 作為 2027 年 AI 贏家 - 表示 Nvidia 的擔憂正在為 AI 股票製造一場“完美風暴”",
       "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
@@ -540,12 +572,13 @@
       "ts": "2026-12-12T05:57:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5608823763637814,
+      "movePct": -0.3826992753623193,
       "relatedTickers": [
+        "MSFT",
         "NVDA"
       ],
-      "eventType": "",
-      "score": 12.0,
+      "eventType": "跨公司事件",
+      "score": 28.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -559,8 +592,8 @@
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -675,7 +708,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "PLTR",
@@ -826,7 +859,7 @@
       ],
       "eventType": "",
       "score": 220.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Tesla（TSLA）｜券商：Wells Fargo｜評等：Buy｜調整原因：富國銀行 (Wells Fargo) 下調了特斯拉和 Waymo 機器人出租車的評級，並連續第七次虧損 富國銀行 (WFC) 四星級分析師 Ken Gawrelski 週五將網約車巨頭優步科技 (UBER) 的評級從買入下調至持有。",
@@ -1030,7 +1063,7 @@
         "TSLA"
       ],
       "eventType": "",
-      "score": 27.0,
+      "score": 23.4,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2741,42 +2774,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ADI",
-      "group": "類比／電源／功率／RF",
-      "tag": "題材",
-      "title": "Analog Devices (ADI) 股票看起來完全按照現金流定價",
-      "summary": "",
-      "originalTitle": "Analog Devices (ADI) Stock Looks Fully Priced On Cash Flow",
-      "originalSummary": "Analog Devices has delivered a powerful run over the past few years, and the recent pullback has put fresh focus on what investors are really paying for today. With the stock now reflecting a long track record of strong returns, the open question is how well that price lines up with the cash flows the business can produce and sustain. Over the past 5 years the share price has gained 116.2%, which puts a lot of weight on whether Analog Devices' cash flows can support that kind of wealth...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-stock-looks-231255426.html",
-      "ts": "2026-12-11T23:12:55+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.2693891244014894,
-      "relatedTickers": [
-        "ADI"
-      ],
-      "eventType": "",
-      "score": 5.2,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Analog Devices 在過去幾年中表現強勁，最近的回調讓人們重新關注投資者今天真正付出的代價。由於該股目前反映了長期的強勁回報記錄，懸而未決的問題是價格與企業能夠產生和維持的現金流的吻合程度如何。在過去 5 年裡，股價上漲了 116.2%，這對 Analog Devices 的現金流能否支撐這種財富產生了很大影響…",
-        "numbers": [
-          "116.2%"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Analog Devices 在過去幾年中表現強勁，最近的回調讓人們重新關注投資者今天真正付出的代價。由於該股目前反映了長期的強勁回報記錄，懸而未決的問題是價格與企業能夠產生和維持的現金流的吻合程度如何。在過去 5 年裡，股價上漲了 116.2%，這對 Analog Devices 的現金流能否支撐這種財富產生了很大影響…",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
