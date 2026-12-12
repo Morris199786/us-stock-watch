@@ -1,11 +1,58 @@
 {
-  "updatedAt": "2026-12-13 01:23 台灣時間",
+  "updatedAt": "2026-12-13 01:37 台灣時間",
   "historyUpdatedDate": "2026-12-13",
   "historyLastAttemptAt": "2026-12-12T16:01:43.562659+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-12",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "AMZN",
+      "group": "CSP",
+      "tag": "利空",
+      "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
+      "summary": "Netflix reportedly beat Fox and Amazon for 2030 and 2034 World Cup U.S. rights at roughly $4 billion, while Fox shares slipped less than 1%. Piper Sandler's Thomas Champion downgraded Netflix to Hold, saying \"we need more concrete evidence to recommend the stock,\" yet shares still rose. Netflix's rights win adds live-sports appointment viewing and ad slots after it cut its 2026 advertising outlook, but nothing is off",
+      "originalTitle": "Netflix Just Won the World Cup Rights for 2030 and 2034",
+      "originalSummary": "Netflix reportedly beat Fox and Amazon for 2030 and 2034 World Cup U.S. rights at roughly $4 billion, while Fox shares slipped less than 1%. Piper Sandler's Thomas Champion downgraded Netflix to Hold, saying \"we need more concrete evidence to recommend the stock,\" yet shares still rose. Netflix's rights win adds live-sports appointment viewing and ad slots after it cut its 2026 advertising outlook, but nothing is officially confirmed. Netflix ( NASDAQ:NFLX ) reportedly won the U.S. media rights to the 2030 and 2034 men's FIFA World Cups on Dec. 11, 2026, beating Amazon ( NASDAQ:AMZN ) and a joint bid from Fox Corporation ( NASDAQ:FOXA ) and Univision.",
+      "url": "https://finance.yahoo.com/media-advertising/articles/netflix-just-won-world-cup-171321607.html",
+      "ts": "2026-12-12T17:13:21+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": 1.0004401936852148,
+      "detailSource": "yahoo_or_article_metadata",
+      "analystDetails": [
+        {
+          "broker": "Piper Sandler",
+          "analyst": "",
+          "rating": "Hold",
+          "action": "",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "AMZN",
+          "targetCompany": "Amazon"
+        }
+      ],
+      "relatedTickers": [
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 208.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "被評級公司：Amazon（AMZN）｜券商：Piper Sandler｜評等：Hold｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 2
+    },
     {
       "ticker": "DELL",
       "group": "AI Server／資料中心硬體",
@@ -37,7 +84,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -144,7 +191,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "APP",
@@ -354,6 +401,39 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "道瓊期貨：市場受損但人為因素強；甲骨文、美光到期收益",
+      "summary": "",
+      "originalTitle": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+      "ts": "2026-12-12T16:11:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "ORCL",
+        "MU"
+      ],
+      "eventType": "",
+      "score": 27.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "題材",
@@ -535,8 +615,8 @@
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "CRDO",
@@ -584,7 +664,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "NET",
@@ -618,7 +698,7 @@
       ],
       "eventType": "",
       "score": 202.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Cloudflare（NET）｜券商：Jefferies｜目標價：$500｜調整原因：Cloudflare (NYSE: NET) stock falls 6.5% despite Jefferies upgrade and $500 price target",
@@ -632,14 +712,14 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "TSM",
       "group": "晶圓代工／封測／EMS",
       "tag": "題材",
       "title": "一位硬分叉嘉賓表示，台灣危機意味著「10 兆美元的 GD​​P 損失」。台積電持有者承擔此風險",
-      "summary": "紐約時報記者 Tripp Mickle 在硬分叉播客上表示，台灣晶片危機將意味著世界 GDP 損失 10 兆美元，並導致全球經濟蕭條。台積電的持有者最直接地承擔這種風險，因為其大部分資產和最新工藝都在台灣。",
+      "summary": "",
       "originalTitle": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
       "originalSummary": "Key TakeawaysNew York Times reporter Tripp Mickle said on the Hard Fork podcast that a Taiwan chip crisis would mean a $10 trillion loss to world GDP and a global depression. Taiwan Semiconductor Manufacturing’s holders carry that risk most directly, since most of its assets and its newest process are in Taiwan.",
       "url": "https://finance.yahoo.com/economy/articles/taiwan-crisis-means-10-trillion-154537675.html",
@@ -652,15 +732,15 @@
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "紐約時報記者 Tripp Mickle 在硬分叉播客上表示，台灣晶片危機將意味著世界 GDP 損失 10 兆美元，並導致全球經濟蕭條。台積電的持有者最直接地承擔這種風險，因為其大部分資產和最新工藝都在台灣。",
+        "event": "Key TakeawaysNew York Times reporter Tripp Mickle said on the Hard Fork podcast that a Taiwan chip crisis would mean a $10 trillion loss to world GDP and a global depression. Taiwan Semiconductor Manufacturing’s holders carry that risk most directly, since most of its assets and its newest process are in Taiwan.",
         "numbers": [
           "$10"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "紐約時報記者 Tripp Mickle 在硬分叉播客上表示，台灣晶片危機將意味著世界 GDP 損失 10 兆美元，並導致全球經濟蕭條。台積電的持有者最直接地承擔這種風險，因為其大部分資產和最新工藝都在台灣。",
+        "stance": "Key TakeawaysNew York Times reporter Tripp Mickle said on the Hard Fork podcast that a Taiwan chip crisis would mean a $10 trillion loss to world GDP and a global depression.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1704,39 +1784,6 @@
       "top10Rank": null
     },
     {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "道瓊期貨：市場受損但人為因素強；甲骨文、美光到期收益",
-      "summary": "",
-      "originalTitle": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-      "originalSummary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-12T13:44:20+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 6.619045606323182,
-      "relatedTickers": [
-        "MU",
-        "ORCL"
-      ],
-      "eventType": "",
-      "score": 28.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
       "ticker": "META",
       "group": "CSP",
       "tag": "題材",
@@ -1816,14 +1863,13 @@
       "title": "太空發射赤字日益嚴重，衛星客戶變得絕望",
       "summary": "",
       "originalTitle": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate",
-      "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 744 %* — a market-crushing outperformance compared to 196 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 12, 2026 .",
-      "url": "https://www.fool.com/investing/2026/12/12/the-space-launch-deficit-is-getting-bad-and-satellite-customers-are-getting-desperate/",
+      "originalSummary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-launch-deficit-getting-bad-132802476.html",
       "ts": "2026-12-12T13:28:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": 3.9793133170521466,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
       ],
@@ -1832,19 +1878,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 744 %* — a market-crushing outperformance compared to 196 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 12, 2026 .",
-        "numbers": [
-          "744 %",
-          "196 %"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 744 %* — a market-crushing outperformance compared to 196 % for the S&P 500.",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -2249,7 +2289,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "MARKET",
@@ -2604,7 +2644,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "MARKET",
@@ -2742,7 +2782,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 3
     },
     {
       "ticker": "META",
@@ -2780,41 +2820,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "特斯拉晶片工廠的目標是「六月左右」推出第一個測試晶片。量產仍需等到 2028 年末",
-      "summary": "",
-      "originalTitle": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
-      "originalSummary": "Key TakeawaysTesla targets a first test chip from its Giga Texas fab around June 2027, with volume production still aimed at late 2028. It’s the first Terafab milestone investors can check, but a research-fab chip is a long way from good yields at volume.",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
-      "ts": "2026-12-12T12:05:35+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.373702820018984,
-      "relatedTickers": [
-        "TSLA"
-      ],
-      "eventType": "新題材",
-      "score": 19.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Key TakeawaysTesla targets a first test chip from its Giga Texas fab around June 2027, with volume production still aimed at late 2028. It’s the first Terafab milestone investors can check, but a research-fab chip is a long way from good yields at volume.",
-        "numbers": [],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "Key TakeawaysTesla targets a first test chip from its Giga Texas fab around June 2027, with volume production still aimed at late 2028. It’s the first Terafab milestone investors can check, but a research-fab chip is a long way from good yields at volume.",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
+      "top10Rank": 9
     }
   ],
   "historyItems": [
