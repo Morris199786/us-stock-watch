@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 21:38 台灣時間",
+  "updatedAt": "2026-12-13 21:43 台灣時間",
   "historyUpdatedDate": "2026-12-13",
   "historyLastAttemptAt": "2026-12-12T16:01:43.562659+00:00",
   "historyItemCount": 800,
@@ -7,8 +7,8 @@
   "top10Count": 10,
   "items": [
     {
-      "ticker": "META",
-      "group": "CSP",
+      "ticker": "MU",
+      "group": "記憶體／儲存",
       "tag": "題材",
       "title": "道瓊期貨因甲骨文和美光公司獲利前景受損而導致市場受損",
       "summary": "科技股週五反彈，但這是一個糟糕的市場週。 Anthropic 和 Meta 領銜七隻強勢股。甲骨文和美光的獲利即將到來。",
@@ -18,11 +18,10 @@
       "ts": "2026-12-13T13:32:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.852095974373972,
+      "movePct": 6.619045606323182,
       "relatedTickers": [
-        "META",
-        "ORCL",
-        "MU"
+        "MU",
+        "ORCL"
       ],
       "eventType": "",
       "score": 28.5,
@@ -37,8 +36,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "ORCL",
@@ -132,7 +131,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "MU",
@@ -179,8 +178,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 4
     },
     {
       "ticker": "CRM",
@@ -580,7 +579,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "根據 SemiAnalysis 的說法，記憶體價格不一定會下跌，「直到記憶體製造商再次虧損」。美光科技的衰退似乎較輕",
-      "summary": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+      "summary": "",
       "originalTitle": "Memory Prices Needn’t Fall “Until Memory Makers Lose Money Again”, per SemiAnalysis. This Downturn Looks Shallower for Micron",
       "originalSummary": "Key TakeawaysSemiAnalysis expects memory prices to fall, but says they don’t need to fall until memory makers lose money again. AI buyers are scrambling for memory as phone makers never did, and new supply keeps getting costlier, so suppliers need high margins to keep building.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-needn-t-fall-122205070.html",
@@ -593,13 +592,13 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+        "event": "关键要点SemiAnalysis 预计内存价格将会下跌，但表示在内存制造商再次亏损之前，价格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+        "stance": "關鍵要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -647,7 +646,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "大衛·薩克斯 (David Sacks) 表示，開放模式是「華盛頓的瀕危物種」。這對 Nvidia 來說是個問題",
-      "summary": "",
+      "summary": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President’s Council of Advisors on Science and Technology, said open models will “eventually be regulated out of existence” in the US. That’s a risk for Nvidia: its CFO says US enterprises are “probably 80%” on open models, which often run on Nvidia systems bought directly or from builders like Super Micro.",
       "originalTitle": "Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia",
       "originalSummary": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President’s Council of Advisors on Science and Technology, said open models will “eventually be regulated out of existence” in the US. That’s a risk for Nvidia: its CFO says US enterprises are “probably 80%” on open models, which often run on Nvidia systems bought directly or from builders like Super Micro.",
       "url": "https://finance.yahoo.com/technology/ai/articles/open-models-endangered-species-washington-121813031.html",
@@ -660,15 +659,15 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": false,
+      "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "前白宮人工智慧和加密貨幣沙皇、現任總統科學技術顧問委員會聯合主席 David Sacks 表示，開放模型將在美國「最終受到監管而消失」。這對 Nvidia 來說是一個風險：其財務長表示，美國企業「可能 80%」採用開放式模型，這些模型通常運行在直接購買或從 Super Micro 等製造商購買的 Nvidia 系統上。",
+        "event": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President’s Council of Advisors on Science and Technology, said open models will “eventually be regulated out of existence” in the US. That’s a risk for Nvidia: its CFO says US enterprises are “probably 80%” on open models, which often run on Nvidia systems bought directly or from builders like Super Micro.",
         "numbers": [
           "80%"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "前白宮人工智慧和加密貨幣沙皇、現任總統科學技術顧問委員會聯合主席 David Sacks 表示，開放模型將在美國「最終受到監管而消失」。這對 Nvidia 來說是一個風險：其財務長表示，美國企業「可能 80%」採用開放式模型，這些模型通常運行在直接購買或從 Super Micro 等製造商購買的 Nvidia 系統上。",
+        "stance": "Key TakeawaysDavid Sacks, the former White House AI and crypto czar who now co-chairs the President’s Council of Advisors on Science and Technology, said open models will “eventually be regulated out of existence” in the US. That’s a risk for Nvidia: its CFO says US enterprises are “probably 80%” on open models, which often run on Nvidia systems bought directly or from builders like Super Micro.",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -799,7 +798,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MCHP",
@@ -1013,6 +1012,36 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "納斯達克 100 指數預測：人工智慧擔憂加劇，美國科技股延續跌勢",
+      "summary": "",
+      "originalTitle": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlNwdTVYMUNCNm4xR3lzcTBJRzNTSl94WUdLOHVzVWZ4T1dwWERSTjR6VFdrNDhQRUtFd3RpUXlYaElCM1luYjk1Q1huQk5kbUZKWlZ4eHlwN24zV2VNOVg2eC1ONzJMSHFQSzdhanJfcHJMY0oyTlNkTW5xRW5nWjBERTJIMldpbjBxN2pwYlR0N1BCbUs1SUdMQmdKMXFUcUtQT18tb0pEZVdjQ0gyaXdBS2hBRU9MbFE?oc=5",
+      "ts": "2026-12-13T11:44:01+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 9.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "CRWV",
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
@@ -1050,7 +1079,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "RKLB",
@@ -1087,7 +1116,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -1876,10 +1905,10 @@
       "top10Rank": null
     },
     {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
+      "ticker": "TSLA",
+      "group": "EV／AI／機器人",
       "tag": "利空",
-      "title": "Bernstein 降評 MU 至 market-perform",
+      "title": "Bernstein 降評 TSLA 至 market-perform",
       "summary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565464\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContain",
       "originalTitle": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
       "originalSummary": "var __CNBC_META_DATA={\"layout\":Array.prototype.slice.call({\"length\":0,\"columns\":Array.prototype.slice.call({\"length\":0,\"modules\":[{\"name\":\"taboola\",\"source\":\"108565464\",\"canChangeLayout\":false,\"canChangeSource\":false,\"serverRenderPolicy\":\"client\",\"attributes\":{\"mode\":\"thumbnails-i\",\"placement\":\"Below Article Thumbnails Bento Feed\",\"taboolaId\":\"taboola-below-article-thumbnails-Bento-Feed\",\"containerId\":\"taboolaContainerMix\"},\"options\":{},\"data\":{\"__typename\":\"asset\"},\"__typename\":\"module\"}]})}),\"aboutThisSection\":null,\"aboutThisSectionRTE\":{\"content\":[],\"__typename\":\"body\"},\"additionalMetadata\":{\"isMainOverride\":\"{\\\"oldValue\\\":1510707,\\\"newValue\\\":\\\"\\\"}\"},\"additionalSectionContentFormatted\":\"investing|stocks\",\"additionalSectionContentFormattedFull\":\"investing|stocks\",\"authorFormatted\":\"liz napolitano\",\"authorFormattedFull\":\"liz napolitano\",\"brand\":\"cnbc\",\"color\":null,\"contentClassification\":[\"premium\"],\"creatorOverwrite\":null,\"creatorOverwriteFormatted\":\"NA\",\"dateFirstPublished\":\"2026-12-07T11:48:22+0000\",\"dateLastPublished\":\"2026-12-07T11:48:22+0000\",\"datePublished\":\"2026-12-07T11:48:22+0000\",\"description\":\"Micron Technology was cut to market-perform from outperform at Bernstein, which said some memory prices are likely soften, an analyst note said.\",\"expires\":null,\"headline\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"id\":108565464,\"liveURL\":\"\\u002F2026\\u002F12\\u002F07\\u002Fmicron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html\",\"native\":false,\"pageName\":\"108565464|2026\\u002F12\\u002F07\\u002Fmicron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-\",\"premium\":true,\"projectContentFormatted\":\"NA\",\"projectContentFormattedFull\":\"NA\",\"projectTeamContentFormatted\":\"NA\",\"projectTeamContentFormattedFull\":\"NA\",\"relatedTagsFilteredFormatted\":\"investment stra|stock markets|micron technolo|ishares semicon\",\"relatedTagsFilteredFormattedFull\":\"investment strategy|stock markets|micron technology inc|ishares semiconductor etf\",\"sectionHierarchyFormatted\":\"pro home|cnbc pro|pro analyst cal\",\"sectionHierarchyFormattedFull\":\"pro home|cnbc pro|pro analyst calls\",\"seoTitle\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"shortDateFirstPublished\":\"12\\u002F07\\u002F2026\",\"shortDateLastPublished\":\"12\\u002F07\\u002F2026\",\"shortDatePublished\":\"12\\u002F07\\u002F2026\",\"shortenedUrls\":[{\"shareName\":\"Facebook\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3VkKEvT\"},{\"shareName\":\"Twitter\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jmOygV\"},{\"shareName\":\"Linkedin\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4CSZGtJ\"},{\"shareName\":\"Email\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3Xqz9DN\"},{\"shareName\":\"SMS\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F3XTLf8u\"},{\"shareName\":\"AppleTV\",\"url\":\"https:\\u002F\\u002Fcnb.cx\\u002F4jz0Ym5\"}],\"slug\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"sourceOrganizationFormatted\":\"cnbc us source\",\"sourceOrganizationFormattedFull\":\"cnbc us source\",\"subDomain\":\"https:\\u002F\\u002Fwww.cnbc.com\",\"subType\":null,\"tagName\":\"Micron downgraded by Bernstein on expected DRAM chip pricing peak \",\"tagNameFormatted\":\"micron downgrad\",\"tagNameFormattedFull\":\"micron downgraded by bernstein on expect",
@@ -1887,7 +1916,7 @@
       "ts": "2026-12-13T09:30:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 6.619045606323182,
+      "movePct": 0.373702820018984,
       "analystDetails": [
         {
           "broker": "Bernstein",
@@ -1898,23 +1927,23 @@
           "oldTarget": "",
           "reason": "",
           "reasonConfidence": "none",
-          "targetTicker": "MU",
-          "targetCompany": "Micron"
+          "targetTicker": "TSLA",
+          "targetCompany": "Tesla"
         }
       ],
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
-        "MU",
+        "TSLA",
         "META",
-        "TSLA"
+        "MU"
       ],
       "eventType": "跨公司事件",
-      "score": 232.5,
+      "score": 228.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Bernstein｜評等：outperform｜調整原因：來源未提供具體理由",
+        "event": "被評級公司：Tesla（TSLA）｜券商：Bernstein｜評等：outperform｜調整原因：來源未提供具體理由",
         "numbers": [],
         "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
@@ -2352,7 +2381,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "MARKET",
@@ -2575,7 +2604,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 6,
+      "top10Rank": 7,
       "detailSource": "article_or_same_event"
     },
     {
@@ -2738,42 +2767,6 @@
       },
       "top10": false,
       "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "利多",
-      "title": "Amazon CloudFront 在 GTA VI 發布期間流量激增 4 倍",
-      "summary": "",
-      "originalTitle": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "originalSummary": "Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads. He discusses isolating CPU and I/O into two distinct executors, implementing custom user-space scheduling primitives, and leveraging morsel-driven parallelism with LIFO task queues to maximize cache locality and achieve predictable, high-throughput data processing. FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions.",
-      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/",
-      "ts": "2026-12-13T06:31:29+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "AMZN"
-      ],
-      "eventType": "",
-      "score": 13.65,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Orson Peters 分享了 Polars 如何透過將 async/await 應用於計算繁重的工作負載來挑戰標準系統教條。他討論了將 CPU 和 I/O 隔離到兩個不同的執行器中、實作自訂用戶空間調度原語，以及利用後進先出任務佇列的少量驅動並行性來最大化快取局部性並實現可預測的高吞吐量資料處理。 FINOS CALM 將軟體架構視為透過 JSON 模式和頻譜規則驗證的版本化 JSON，而不是手繪圖",
-        "numbers": [],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "Orson Peters 分享了 Polars 如何透過將 async/await 應用於計算繁重的工作負載來挑戰標準系統教條。他討論了將 CPU 和 I/O 隔離到兩個不同的執行器中、實作自訂用戶空間調度原語，以及利用後進先出任務佇列的少量驅動並行性來最大化快取局部性並實現可預測的高吞吐量資料處理。 FINOS CALM 將軟體架構視為經過 JSON Schema 和 Spectral 規則驗證的版本化 JSON，而不是過時的手繪圖表。這使得人工智慧編碼代理可以根據組織模式和控制檢查更改。目前的限制包括模式創作工作、實驗工具和未解決的跨儲存庫引用約定。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null,
-      "detailSource": "article_or_same_event"
     }
   ],
   "historyItems": [
