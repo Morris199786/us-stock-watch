@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 21:24 台灣時間",
+  "updatedAt": "2026-12-13 21:28 台灣時間",
   "historyUpdatedDate": "2026-12-13",
   "historyLastAttemptAt": "2026-12-12T16:01:43.562659+00:00",
   "historyItemCount": 800,
@@ -37,6 +37,54 @@
       },
       "top10": true,
       "top10Rank": 6
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "利空",
+      "title": "Bernstein 下修 MU 目標價至 $760（原 $1,300）",
+      "summary": "主要要點Bernstein 於 12 月 7 日將美光科技的評級下調至與市場持平，並將其目標價從 1,300 美元下調至 760 美元，並表示預計 DRAM 價格將在大約 12 個月內達到高峰。",
+      "originalTitle": "Lead Times for HBM Are “Lengthening, Not Shortening”, per Stephanie Aliaga. Bernstein’s Memory Peak Call Ignores That",
+      "originalSummary": "Key TakeawaysBernstein downgraded Micron to Market Perform on Dec. 7 and cut its price target to $760 from $1,300, saying it expects DRAM prices to peak in about 12 months.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lead-times-hbm-lengthening-not-130804960.html",
+      "ts": "2026-12-13T13:08:04+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": 6.619045606323182,
+      "analystDetails": [
+        {
+          "broker": "Bernstein",
+          "analyst": "",
+          "rating": "Market Perform",
+          "action": "",
+          "newTarget": "$760",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "MU",
+          "targetCompany": "Micron"
+        }
+      ],
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 207.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Micron（MU）｜券商：Bernstein｜評等：Market Perform｜目標價：$760｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$760"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "CRM",
@@ -143,6 +191,40 @@
       "top10Rank": null
     },
     {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "觀點：根據 Adam Parker 的說法，籌碼將在任何 2 到 5 年內「擊敗標準普爾 500 指數」。是時候購買英偉達了嗎？",
+      "summary": "Trivariate Research 的 Adam Parker 表示，他「非常有信心」晶片股將在任何兩到五年內跑贏標準普爾 500 指數。英偉達股價為 8 點。",
+      "originalTitle": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
+      "originalSummary": "Key TakeawaysAdam Parker of Trivariate Research said he “couldn’t be more confident” chip stocks will beat the S&P 500 over any two- to five-year stretch. Nvidia traded at 8.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-beat-p-500-130608978.html",
+      "ts": "2026-12-13T13:06:08+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 1.5608823763637814,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Trivariate Research 的 Adam Parker 表示，他「非常有信心」晶片股將在任何兩到五年內跑贏標準普爾 500 指數。英偉達股價為 8 點。",
+        "numbers": [],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "Trivariate Research 的 Adam Parker 表示，他「非常有信心」晶片股將在任何兩到五年內跑贏標準普爾 500 指數。英偉達股價為 8 點。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MCHP",
       "group": "類比／電源／功率／RF",
       "tag": "題材",
@@ -204,6 +286,44 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "Sandisk 財務長表示，該公司正在為資料中心 SSD「建立一些庫存」。這是一個警告還是一個好的開始？",
+      "summary": "對閃迪公司有興趣？這是我們更喜歡的五隻股票。人工智慧驅動的資料中心需求仍然強勁，隨著更大的人工智慧模型和工作負載增加 NAND 需求，主要客戶維持或要求額外供應。多年供應協議（涵蓋 2027 財年的約一半比特和 2028 財年的三分之二以上）為 Sandisk 提供了更大的需求和定價可見性，儘管未簽訂合同",
+      "originalTitle": "Sandisk Is “Building Some Inventory” for Data Center SSDs, Says Its CFO. Is That a Warning or a Head Start?",
+      "originalSummary": "Interested in Sandisk Corporation? Here are five stocks we like better. AI-driven data center demand remains robust , with major customers maintaining or requesting additional supply as larger AI models and workloads increase NAND needs. Multiyear supply agreements—covering about half of fiscal 2027 bits and more than two-thirds of fiscal 2028—give Sandisk greater demand and pricing visibility, though uncontracted sales remain exposed to market swings. Consumer-device demand has softened: Sandisk now expects 2027 volumes in that market to be flat to slightly down. Rising DRAM prices are also adding costs as the company builds inventory for enterprise SSDs.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sandisk-sees-strong-ai-data-211207834.html",
+      "ts": "2026-12-13T12:52:26+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.1755617977528212,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "對閃迪公司有興趣？這是我們更喜歡的五隻股票。人工智慧驅動的資料中心需求仍然強勁，隨著更大的人工智慧模型和工作負載增加 NAND 需求，主要客戶維持或要求額外供應。多年供應協議（涵蓋 2027 財年的約一半比特和 2028 財年的三分之二以上）為 Sandisk 提供了更大的需求和定價可見性，儘管未簽訂合同",
+        "numbers": [],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "對閃迪公司有興趣？這是我們更喜歡的五隻股票。人工智慧驅動的資料中心需求仍然強勁，隨著更大的人工智慧模型和工作負載增加 NAND 需求，主要客戶維持或要求額外供應。多年供應協議（涵蓋 2027 財年的約一半比特和 2028 財年的三分之二以上）為 Sandisk 提供了更大的需求和定價可見性，儘管未簽訂合同",
+        "watch": [
+          "合作金額、出貨時程與實際營收貢獻",
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -390,6 +510,41 @@
       "top10Rank": null
     },
     {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "根據 SemiAnalysis 的說法，記憶體價格不一定會下跌，「直到記憶體製造商再次虧損」。美光科技的衰退似乎較輕",
+      "summary": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+      "originalTitle": "Memory Prices Needn’t Fall “Until Memory Makers Lose Money Again”, per SemiAnalysis. This Downturn Looks Shallower for Micron",
+      "originalSummary": "Key TakeawaysSemiAnalysis expects memory prices to fall, but says they don’t need to fall until memory makers lose money again. AI buyers are scrambling for memory as phone makers never did, and new supply keeps getting costlier, so suppliers need high margins to keep building.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-needn-t-fall-122205070.html",
+      "ts": "2026-12-13T12:22:05+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 6.619045606323182,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "主要要點SemiAnalysis 預期記憶體價格將會下跌，但表示在記憶體製造商再次虧損之前，價格不需要下跌。人工智慧買家正在爭奪內存，而手機製造商從未這樣做過，而且新供應的成本越來越高，因此供應商需要高利潤才能繼續建設。",
+        "watch": [
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
@@ -543,7 +698,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "既然 SpaceX 不再收購特斯拉，那麼對特斯拉投資 12,000 美元可能值多少錢",
-      "summary": "當太空探索科技公司（納斯達克股票代碼：SPCX）和特斯拉（納斯達克股票代碼：TSLA）宣布放棄合併談判時，投資人徹底感到驚訝。預計特斯拉將成為此次交易的收購目標並因此獲得溢價，但該公司股價在公告發布當天下跌 10%，市值蒸發 1,680 億美元。華爾街分析師預測，如果特斯拉被收購",
+      "summary": "",
       "originalTitle": "Here's What a $12,000 Investment in Tesla Could Be Worth Now That SpaceX Is No Longer Acquiring the Company",
       "originalSummary": "Space Exploration Technologies (NASDAQ:SPCX) and Tesla (NASDAQ:TSLA) thoroughly surprised investors when both companies announced they had abandoned merger talks. Tesla, which was expected to be the acquisition target in the transaction and therefore receive a premium, saw its stock sell off 10% on the day of the announcement, erasing $168 billion in market cap. Had Tesla been acquired, Wall Street analysts projected it would have received a 15% to 25% premium, so some of that had clearly been baked into the stock price.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/heres-12-000-investment-tesla-120801360.html",
@@ -559,10 +714,10 @@
       ],
       "eventType": "跨公司事件",
       "score": 31.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當太空探索科技公司（納斯達克股票代碼：SPCX）和特斯拉（納斯達克股票代碼：TSLA）宣布放棄合併談判時，投資人徹底感到驚訝。預計特斯拉將成為此次交易的收購目標並因此獲得溢價，但該公司股價在公告發布當天下跌 10%，市值蒸發 1,680 億美元。華爾街分析師預測，如果特斯拉被收購",
+        "event": "當太空探索科技公司（納斯達克股票代碼：SPCX）和特斯拉（納斯達克股票代碼：TSLA）宣布放棄合併談判時，投資人徹底感到驚訝。預計特斯拉將成為此次交易的收購目標並因此獲得溢價，但該公司股價在公告發布當天下跌 10%，市值蒸發 1,680 億美元。華爾街分析師預計，如果特斯拉被收購，它將獲得 15% 至 25% 的溢價，因此其中一些溢價顯然已融入股票中",
         "numbers": [
           "$12,000",
           "$168 billion",
@@ -570,22 +725,22 @@
           "15%"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當太空探索科技公司（納斯達克股票代碼：SPCX）和特斯拉（納斯達克股票代碼：TSLA）宣布放棄合併談判時，投資人徹底感到驚訝。預計特斯拉將成為此次交易的收購目標並因此獲得溢價，但該公司股價在公告發布當天下跌 10%，市值蒸發 1,680 億美元。華爾街分析師預測，如果特斯拉被收購",
+        "stance": "當太空探索科技公司（納斯達克股票代碼：SPCX）和特斯拉（納斯達克股票代碼：TSLA）宣布放棄合併談判時，投資人徹底感到驚訝。預計特斯拉將成為此次交易的收購目標並因此獲得溢價，但該公司股價在公告發布當天下跌 10%，市值蒸發 1,680 億美元。華爾街分析師預計，如果特斯拉被收購，它將獲得 15% 至 25% 的溢價，因此其中一些溢價顯然已包含在股價中。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10
     },
     {
       "ticker": "MCHP",
       "group": "類比／電源／功率／RF",
       "tag": "題材",
       "title": "資料中心分拆是否會改變 Microchip Technology (MCHP) 的樂觀前景？",
-      "summary": "Microchip Technology 已將 2026 財年第三季淨銷售額指引提高至先前範圍的上半部分，並計劃將其資料中心解決方案部門拆分為獨立業務 PMC Solutions Inc.，該業務預計將於 2027 年 4 月 1 日開始獨立運營，而 Microchip 保留大量股權。更高的收入指導和未來以數據中心為重點的業務相結合",
+      "summary": "",
       "originalTitle": "Does Data Center Spinout Change The Bull Case For Microchip Technology (MCHP)?",
       "originalSummary": "Microchip Technology has raised its fiscal third quarter 2026 net sales guidance to the upper half of its prior range and plans to separate its Data Center Solutions unit into a standalone business, PMC Solutions Inc., which is expected to begin independent operations on April 1, 2027, while Microchip retains a significant ownership stake. The combination of higher revenue guidance and a future data center focused spin out highlights management attention on demand trends, cost discipline and...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/does-data-center-spinout-change-120656203.html",
@@ -598,19 +753,58 @@
       ],
       "eventType": "",
       "score": 10.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Microchip Technology 已將 2026 財年第三季淨銷售額指引提高至先前範圍的上半部分，並計劃將其資料中心解決方案部門拆分為獨立業務 PMC Solutions Inc.，該業務預計將於 2027 年 4 月 1 日開始獨立運營，而 Microchip 保留大量股權。更高的收入指導和未來以數據中心為重點的業務相結合",
+        "event": "Microchip Technology 已將 2026 財年第三季淨銷售額指引提高至先前範圍的上半部分，並計劃將其資料中心解決方案部門拆分為獨立業務 PMC Solutions Inc.，該業務預計將於 2027 年 4 月 1 日開始獨立運營，而 Microchip 保留大量股權。更高的收入指導和未來資料中心的重點分拆相結合，凸顯了管理層對需求趨勢、成本紀律和…的關注。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Microchip Technology 已將 2026 財年第三季淨銷售額指引提高至先前範圍的上半部分，並計劃將其資料中心解決方案部門拆分為獨立業務 PMC Solutions Inc.，該業務預計將於 2027 年 4 月 1 日開始獨立運營，而 Microchip 保留大量股權。更高的收入指導和未來以數據中心為重點的業務相結合",
+        "stance": "Microchip Technology 已將 2026 財年第三季淨銷售額指引提高至先前範圍的上半部分，並計劃將其資料中心解決方案部門拆分為獨立業務 PMC Solutions Inc.，該業務預計將於 2027 年 4 月 1 日開始獨立運營，而 Microchip 保留大量股權。更高的收入指導和未來資料中心的重點分拆相結合，凸顯了管理層對需求趨勢、成本紀律和…的關注。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "Sandisk 執行長表示，SLC NAND「可能會開始推動數十艾字節」的需求。快閃記憶體供應可能趨緊",
+      "summary": "",
+      "originalTitle": "SLC NAND “Could Start to Drive Maybe Tens of Exabytes” of Demand, Says Sandisk’s CEO. Flash Supply Could Get Tighter",
+      "originalSummary": "Key TakeawaysSandisk CEO David Goeckeler said customers’ use cases for SLC flash “could start to drive maybe tens of exabytes of demand” over the next couple of years. SLC stores one bit per cell, so each exabyte uses three to four times the usual wafer capacity, and Goeckeler estimates even a small shift could cut 20% supply growth to about 16%.",
+      "url": "https://finance.yahoo.com/technology/articles/slc-nand-could-start-drive-120638601.html",
+      "ts": "2026-12-13T12:06:38+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.1755617977528212,
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "主要要點Sandisk 執行長 David Goeckeler 表示，未來幾年客戶對 SLC 快閃記憶體的使用案例「可能會開始推動數十艾字節的需求」。 SLC 每個單元儲存一位，因此每艾位元組使用通常晶圓容量的三到四倍，Goeckeler 估計即使是很小的變化也可能將供應增長從 20% 削減到 16% 左右。",
+        "numbers": [
+          "20%",
+          "16%"
+        ],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "主要要點Sandisk 執行長 David Goeckeler 表示，未來幾年客戶對 SLC 快閃記憶體的使用案例「可能會開始推動數十艾字節的需求」。",
+        "watch": [
+          "合作金額、出貨時程與實際營收貢獻",
+          "供需是否持續，以及價格／毛利是否同步改善",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -634,7 +828,7 @@
       "eventType": "",
       "analystPriority": false,
       "score": 15.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -702,13 +896,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "SpaceX 交易的失敗已經讓特斯拉股票的多頭市場失去了很大一部分。威廉布萊爾 (William Blair) 分析師 Jed Dorsheimer 認為答案是日益增強的自主性和人形機器人。他估計特斯拉的汽車和能源業務以各部分總和計算每股價值約為 80 美元。在股價超過 340 美元的情況下，這是一個相當大的賭注。",
+        "event": "SpaceX 交易的失敗已經讓特斯拉股票的多頭市場失去了很大一部分。威廉布萊爾 (William Blair) 分析師傑德多斯海默 (Jed Dorsheimer) 認為答案是日益增強的自主性和人形機器人。他估計特斯拉的汽車和能源業務以各部分總和計算每股價值約為 80 美元。在股價超過 340 美元的情況下，這是一個相當大的賭注。",
         "numbers": [
           "$80",
           "$340."
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "馬斯克 (Elon Musk) 的特斯拉 (TSLA) 和 SpaceX (SPCX) 合併幻想就到此為止。 SpaceX 交易的失敗已經讓特斯拉股票的多頭市場失去了很大一部分。現在，投資人面臨一個更棘手的問題：他們到底為了什麼付出了代價？威廉布萊爾 (William Blair) 分析師 Jed Dorsheimer 認為答案是日益增強的自主性和人形機器人。他估計特斯拉的汽車和能源業務以各部分總和計算每股價值約為 80 美元。以上一切都是對 Elon Musk 下一步行動的賭注。",
+        "stance": "馬斯克 (Elon Musk) 的特斯拉 (TSLA) 和 SpaceX (SPCX) 合併幻想就到此為止。 SpaceX 交易的失敗已經讓特斯拉股票的多頭市場失去了很大一部分。現在，投資人面臨一個更棘手的問題：他們到底為了什麼付出了代價？威廉布萊爾 (William Blair) 分析師傑德多斯海默 (Jed Dorsheimer) 認為答案是日益增強的自主性和人形機器人。他估計特斯拉的汽車和能源業務以各部分總和計算每股價值約為 80 美元。以上一切都是對 Elon Musk 下一步行動的賭注。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -723,7 +917,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "“大空頭”投資者史蒂夫·艾斯曼警告黃仁勳將“加倍押注”英偉達的循環融資——稱法學碩士“沒有護城河”",
-      "summary": "快速閱讀「大空頭」投資者 Steve Eisman 預計 Nvidia 執行長黃仁勳將擴大該公司的循環融資策略，該策略支援人工智慧實驗室、neocloud 提供者和其他購買 Nvidia 晶片的企業組成的生態系統。艾斯曼表示人工智慧產業仍然面臨...",
+      "summary": "",
       "originalTitle": "‘Big Short’ Investor Steve Eisman Warns Jensen Huang Will ‘Double Down’ On Nvidia’s Circular Financing — Says LLMs Have ‘No Moats’",
       "originalSummary": "Quick Read \"Big Short\" investor Steve Eisman expects Nvidia CEO Jensen Huang to expand the company’s circular-financing strategy, which supports an ecosystem of AI labs, neocloud providers and other businesses buying Nvidia chips. Eisman says the AI industry still faces...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-114506636.html",
@@ -736,7 +930,7 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "快速閱讀「大空頭」投資者 Steve Eisman 預計 Nvidia 執行長黃仁勳將擴大該公司的循環融資策略，該策略支援人工智慧實驗室、neocloud 提供者和其他購買 Nvidia 晶片的企業組成的生態系統。艾斯曼表示人工智慧產業仍然面臨...",
@@ -827,7 +1021,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 10
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -1018,6 +1212,38 @@
         ],
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "DELL",
+      "group": "AI Server／資料中心硬體",
+      "tag": "題材",
+      "title": "戴爾科技(DELL)今日股價|行情與新聞",
+      "summary": "",
+      "originalTitle": "Dell Technologies(DELL) Stock Price Today | Quotes & News",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPM3ZsRmlPMjZuY3RNUWRpc09VLXhRdHp6RzdnR1A3YUk4QVBGWTlZdjdVcGg1SWxXYXpOSlZ2bmkxRnpsakVlUUNJc3BmbjAwdHlPeVBPbllZMzNHXzlPWGlWazlJU3NmZnlwY0tsel92bVZGbU9jUV8wMXhHNEdINHR1RTBMLXluLXFseUlYZFNHV3dWTEY4cGE1TVdiS25CZGVqaGh4aTI3eVpOeElZMVUyYVRubU94ZDlPajhONVdTX1RiOGNSNVdnMDd6alVEclBya3U4LTZiR1hQQWZjZnJFVkVQVUlHX3JOYTNFaEN4VDVJSXpZeldWeTRBZjIxckk3b3VoaDQ2ZkppTXdVNnNSWFp5cWZ0YXphLQ?oc=5",
+      "ts": "2026-12-13T10:49:46+00:00",
+      "sourceType": "moomoo_public",
+      "analystPriority": false,
+      "movePct": -8.84572259765447,
+      "relatedTickers": [
+        "DELL"
+      ],
+      "eventType": "",
+      "score": 9.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -2277,10 +2503,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "是德科技（NYSE：KEYS）高層在富國銀行的活動中表示，隨著資料中心投資推動其通訊、半導體和電子業務的成長，預計需求將持續超過其提供產品的能力。該公司提供了 2027 財年基本狀況",
+        "event": "是德科技（NYSE：KEYS）高層在富國銀行的活動中表示，隨著資料中心投資推動其通訊、半導體和電子業務的成長，預計需求將持續超過其提供產品的能力。該公司提供了 2027 財年基本情況",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "是德科技（NYSE：KEYS）高層在富國銀行的活動中表示，隨著資料中心投資推動其通訊、半導體和電子業務的成長，預計需求將持續超過其提供產品的能力。該公司提供了 2027 財年基本狀況",
+        "stance": "是德科技（NYSE：KEYS）高層在富國銀行的活動中表示，隨著資料中心投資推動其通訊、半導體和電子業務的成長，預計需求將持續超過其提供產品的能力。該公司提供了 2027 財年基本情況",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -2553,203 +2779,6 @@
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SK Hynix",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "3只值得關注的營收成長高達 40% 的人工智慧股票",
-      "summary": "",
-      "originalTitle": "3 AI Stocks With Revenue Growth Up To 40% To Watch",
-      "originalSummary": "The frenzy around leveraged AI products tied to SK Hynix, which surged then crashed sharply, showed how speculative bets can unravel fast once hype outpaces real earnings. Investors hunting the next big AI winner are seeing that story play out in real time. This article focuses on companies already earning money from AI, not just talking about it, and highlights three stocks from this profit focused AI shortlist that may be worth a closer look. The three profitable AI stocks in this article...",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-061011028.html",
-      "ts": "2026-12-13T06:10:11+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -8.123028391167198,
-      "relatedTickers": [
-        "SK HYNIX"
-      ],
-      "eventType": "",
-      "score": 15.6,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "圍繞著與 SK 海力士相關的槓桿人工智慧產品的狂熱，該產品先是飆升，然後急劇下跌，這表明一旦炒作超過實際收益，投機性賭注就會迅速瓦解。尋找下一個人工智慧大贏家的投資者正在見證這個故事的即時上演。本文重點關注已經從人工智慧中賺錢的公司，而不僅僅是談論它，並重點介紹了這個以利潤為中心的人工智慧候選名單中可能值得仔細研究的三隻股票。本文中的三隻獲利的人工智慧股票...",
-        "numbers": [
-          "40%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "圍繞著與 SK 海力士相關的槓桿人工智慧產品的狂熱，該產品先是飆升，然後急劇下跌，這表明一旦炒作超過實際收益，投機性賭注就會迅速瓦解。尋找下一個人工智慧大贏家的投資者正在見證這個故事的即時上演。本文重點關注已經從人工智慧中賺錢的公司，而不僅僅是談論它，並重點介紹了這個以利潤為中心的人工智慧候選名單中可能值得仔細研究的三隻股票。本文中的三隻獲利的人工智慧股票...",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "在油價下跌和人工智慧股票穩定之後，華爾街停止了全球拋售，至少目前是如此",
-      "summary": "",
-      "originalTitle": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXd1M29BMU9kWTkyUVBxMXRwXzVaSUl3eklUQnV0UkpmcllJam96YVZ1ZDVZYlhRUjd6alpVTVRNa3VPU1NvLTJDMVFFZk9VTnIyTEtYTTZwR19Ic2NPX2xEY0EzQ1VscVpZU3RWYTFoNDZFeTNzNlpoak5lYWtPOXFWbkdyMlZMMTNhQzRqelhDcHp1UFVwMENaOUl4bzc4WXU2dGdhQ0RGS3BnU1RZdjhPQkFzblNIM2c?oc=5",
-      "ts": "2026-12-13T06:06:13+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 8.45,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "TSLA 股價今年下跌超過 22% — 加里布萊克 (Gary Black) 認為股價會進一步下跌：原因如下",
-      "summary": "布萊克於 2025 年 5 月退出特斯拉，他將特斯拉股票的目標價調整為 342 美元，並確定 285 美元為投資者的潛在重新入場點。",
-      "originalTitle": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
-      "originalSummary": "Black, who exited his Tesla position in May 2025, outlined a revised $342 price target for Tesla shares and identified $285 as a potential re-entry point for investors.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-tumbled-over-22-055144374.html",
-      "ts": "2026-12-13T05:51:44+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": true,
-      "movePct": 0.373702820018984,
-      "analystDetails": [],
-      "relatedTickers": [
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 171.6,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "布萊克於 2025 年 5 月退出特斯拉，他將特斯拉股票的目標價調整為 342 美元，並確定 285 美元為投資者的潛在重新入場點。",
-        "numbers": [
-          "$342",
-          "$285",
-          "22%"
-        ],
-        "why": "券商調整理由：布萊克於 2025 年 5 月退出特斯拉，他將特斯拉股票的目標價調整為 342 美元，並確定 285 美元為投資者的潛在重新入場點。",
-        "stance": "布萊克於 2025 年 5 月退出特斯拉，他將特斯拉股票的目標價調整為 342 美元，並確定 285 美元為投資者的潛在重新入場點。",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進"
-        ],
-        "takeaway": "券商調整理由：布萊克於 2025 年 5 月退出特斯拉，他將特斯拉股票的目標價調整為 342 美元，並確定 285 美元為投資者的潛在重新入場點。",
-        "sourceQuality": "body"
-      },
-      "top10": true,
-      "top10Rank": 9
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "美股下跌、韓元走強嚴重打擊韓國散戶投資者",
-      "summary": "",
-      "originalTitle": "Falling US stocks, strengthening won cut deep into Korean retail investors",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFMHd4YW4wT3JqaER1Tm15MlRqb2MwcXBld2xGcm84dzFxVzNVdkM3RzJ0VGFNNS1HNWFLWGZiMjk1MS0wS0pWTzhYdU0tV0NLNDhqcTYwTQ?oc=5",
-      "ts": "2026-12-13T05:28:26+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 8.45,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "代理人工智慧起飛：在微軟的生成人工智慧和代理里程碑之後保護自主工作流程+視頻",
-      "summary": "",
-      "originalTitle": "Agentic AI Takes Off: Securing Autonomous Workflows After Microsoft’s Generative AI and Agents Milestone + Video",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nLUh0RHV1eEFFQ3ZXSjRscjhCTHdoZk11bTYtQW52STh3X3FDVVlEdHZfR0o1bG1YSnJr?oc=5",
-      "ts": "2026-12-13T05:12:53+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "MSFT"
-      ],
-      "eventType": "",
-      "score": 13.65,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "道瓊指數 48,994：每週下跌 3.5% 後的未來一周",
-      "summary": "",
-      "originalTitle": "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3M5Z19HeFJJUDBTTEpEYWFnTmc3TE1TeG1sS3Y0elpaNy1halk5MERlXzl1elpnQ1c0aEYyYkRrNnpvcFVwUnJ2Z1pPZEI1ZVNHaHJ5bWJPMnYxWlAtb0cxVTUzdzNkNjRsc0RRUDZGWmE4U3JLRnF1SUhIQzB1Z1dXVnBPRkxKa0Z4cS04TXhxaGd6dzE0eVE2M3BiUjFlZnQyc1k4NDVRZ1FmZGx3eUVyQQ?oc=5",
-      "ts": "2026-12-13T04:49:58+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 5.85,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -3466,7 +3495,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "隨著看漲反轉模式的發展，火箭實驗室的新價格目標",
-      "summary": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "New Rocket Lab Price Target as Bullish Reversal Pattern Develops",
       "originalSummary": "Daniel Hull/iStock Editorial via Getty Images Analyst’s Disclosure: I/we have a beneficial long position in the shares of RKLB either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4977041-rocket-lab-why-i-believe-the-biggest-upside-remains",
@@ -3484,14 +3513,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
-        "why": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
-        "stance": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "why": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進"
         ],
-        "takeaway": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "takeaway": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "sourceQuality": "body"
       }
     },
@@ -4493,7 +4522,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "美國太空總署選擇脈衝太空火箭實驗室執行太空天氣任務",
-      "summary": "任務將駕駛第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Lab Corporation （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
+      "summary": "任務將飛行第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Labet Corporation) -- Rocket Labet （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
       "originalTitle": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
       "originalSummary": "Mission will fly the first all-electric Photon spacecraft, propelled by Gauss thruster NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation LONG BEACH, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Nasdaq: RKLB), a global leader in launch services and space systems, today announced",
       "url": "https://finance.yahoo.com/technology/articles/nasa-selects-rocket-lab-build-221600171.html",
@@ -4510,10 +4539,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "任務將駕駛第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Lab Corporation （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
+        "event": "任務將飛行第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Labet Corporation) -- Rocket Labet （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "任務將駕駛第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Lab Corporation （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
+        "stance": "任務將飛行第一艘由高斯推進器驅動的全電動光子航天器 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 NASA 選擇火箭實驗室建造、發射和運營 GDC 航天器，邁向開創性太陽物理學星座的第一步 加州州長灘，2026 年 12 月 8 日 (環球通訊 Corporation) -- Rocket Labet Corporation) -- Rocket Labet （納斯達克股票代碼：RKLB）是發射服務和太空系統領域的全球領導者，今天宣布",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -4597,7 +4626,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，西部數據 (WDC) 股票公允價值下調",
-      "summary": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+      "summary": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
       "originalTitle": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The fair value estimate for Western Digital has shifted from US$600.46 to US$569.50, signalling a modest reset in where analysts currently see the stock’s long term potential. That move lines up with recent research that trims targets while still pointing to drivers such as hyperscaler demand, HDD pricing and the company’s position in high capacity storage. Ahead, you will see how these updated targets fit into a broader narrative that you can track as it evolves. Stay updated as the Fair...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html",
@@ -4613,18 +4642,18 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "event": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "numbers": [
           "$600.46",
           "$569.50,"
         ],
-        "why": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
-        "stance": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "why": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "stance": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "takeaway": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "sourceQuality": "body"
       }
     },
@@ -5644,7 +5673,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，希捷（STX）股票的公允價值被下調",
-      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
       "originalTitle": "Seagate (STX) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The latest fair value estimate for Seagate Technology Holdings has shifted from US$1,022.75 to US$975.88, pointing to a more restrained view of the stock's upside. Analysts are reworking price targets as they balance enthusiasm around hard disk drive supply conditions, AI related demand and Seagate's product roadmap with concerns about valuation, potential multiple compression and future industry capacity. As you read on, you will see how to track this evolving Seagate story and what to watch...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-gets-fair-100910582.html",
@@ -5660,19 +5689,19 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "numbers": [
           "$1,022.75",
           "$975.88,"
         ],
-        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
-        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
+        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "sourceQuality": "body"
       }
     },
@@ -5797,7 +5826,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "Aehr 測試系統股價預測。你應該購買 AEHR 嗎？",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "Aehr Test Systems Stock Price Forecast. Should You Buy AEHR?",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4975437-aehr-test-systems-revenue-triples-but-the-bar-is-sky-high",
@@ -5814,10 +5843,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -6648,7 +6677,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通給予樂觀前景，收入和利潤超乎預期",
-      "summary": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
       "originalTitle": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
       "originalSummary": "Broadcom Inc. (AVGO) came out with quarterly earnings of $3.91 per share, beating the Zacks Consensus Estimate of $3.82 per share. This compares to earnings of $1.95 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +2.36%. A quarter ago, it was expected that this chipmaker would post earnings of $3.22 per share when it actually produced earnings of $3.32, delivering a surprise of +3.11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-tops-q4-213502033.html",
@@ -6665,7 +6694,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "numbers": [
           "$3.91",
           "$3.82",
@@ -6673,7 +6702,7 @@
           "$3.22"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "(AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -7731,7 +7760,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "自上次收益報告以來 AST SpaceMobile (ASTS) 下跌 19.3%：能否反彈？",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound?",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -7747,12 +7776,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -7917,7 +7946,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "不尋常的機器：製造能力加倍，釋放 Multibagger 潛力",
-      "summary": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "Unusual Machines: Doubling Manufacturing Capacity, Unlocking Multibagger Potential",
       "originalSummary": "Buena Vista Images/DigitalVision via Getty Images Analyst’s Disclosure: I/we have a beneficial long position in the shares of UMAC either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4976235-unusual-machines-doubling-manufacturing-capacity-unlocking-multibagger-potential",
@@ -7934,10 +7963,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "stance": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善"
         ],
@@ -11100,7 +11129,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 重申 10 億美元收入目標，預計內部火箭將衛星成本減半",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -11116,13 +11145,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "$1B",
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -11240,7 +11269,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "為什麼 Bloom Energy 股票因 SpaceX 資料中心提案而受到關注",
-      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
       "originalTitle": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
       "originalSummary": "Bloom Energy is at the center of a proposed plan to supply 4.3 GW of fuel cells for a US$24b SpaceX AI data center in Texas, supported by reported quarterly revenue growth of 122% year over year and rising demand from power constrained data centers. The interest around Bloom Energy reflects how its solid oxide fuel cell systems are increasingly viewed as an on-site power option for AI infrastructure, even as analysts highlight cash flow pressures and a sharp forecast cut for capital spending from neocloud customers. We will now look at how Bloom Energy's potential 4.3 GW SpaceX data center deal could influence the broader investment narrative.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
@@ -11258,14 +11287,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
         "numbers": [
           "$24b",
           "122%",
           "4.3 GW"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -17008,7 +17037,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Fabrinet 的 2027 年展望：擴大光學製造以滿足人工智慧基礎設施需求",
-      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
       "originalTitle": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 794 %* — a market-crushing outperformance compared to 204 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 5, 2026 .",
       "url": "https://www.fool.com/coverage/moneyball/2026/12/04/fabrinet-s-2027-outlook-scaling-optical-manufacturing-for-ai-infrastructure-demand/",
@@ -17024,13 +17053,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
         "numbers": [
           "794 %",
           "204 %"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -18262,7 +18291,7 @@
       "group": "晶圓代工／封測／EMS",
       "tag": "利空",
       "title": "Tower Semiconductor 目標價下調：5 家公司 [2026]",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "Tower Semiconductor Price Target Cuts: 5 Firms [2026]",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4974340-tower-semiconductor-stock-record-growth-but-price-already-pays-for-2028",
@@ -18280,14 +18309,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
-        "why": "券商調整理由：分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "why": "券商調整理由：分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進"
         ],
-        "takeaway": "券商調整理由：分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "takeaway": "券商調整理由：分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "sourceQuality": "body"
       }
     },
@@ -21525,7 +21554,7 @@
       "group": "CPU 概念股",
       "tag": "利多",
       "title": "英特爾推出適用於專業和人工智慧工作負載的全新英特爾® Arc™ Pro B65 超級工作站顯示卡",
-      "summary": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了標準 Arc Pro B65 GPU，具有 20 個 Xe2 核心。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
+      "summary": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了 20 個 Xe2 核心的標準 Arc Pro B65 GPU。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
       "originalTitle": "Intel Launches New Intel® Arc™ Pro B65 Super Workstation Graphics Card for Professional and AI Workloads",
       "originalSummary": "Intel has introduced the Arc Pro B65 Super graphics card, a higher-performance version of its workstation GPU lineup. The new variant keeps the standard Arc Pro B65 GPU with 20 Xe2 cores. However, it allows AIB partners to use higher graphics frequencies and power limits. The Arc Pro B65 Super...",
       "url": "https://www.techpowerup.com/355482/intel-launches-arc-pro-b65-super-workstation-graphics-card",
@@ -21542,10 +21571,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了標準 Arc Pro B65 GPU，具有 20 個 Xe2 核心。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
+        "event": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了 20 個 Xe2 核心的標準 Arc Pro B65 GPU。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了標準 Arc Pro B65 GPU，具有 20 個 Xe2 核心。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
+        "stance": "英特爾推出了 Arc Pro B65 Super 顯示卡，這是其工作站 GPU 系列的更高效能版本。新版本保留了 20 個 Xe2 核心的標準 Arc Pro B65 GPU。但是，它允許 AIB 合作夥伴使用更高的圖形頻率和功率限制。 Arc Pro B65 超級...",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -23094,7 +23123,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "如何投資 SpaceX (SPCX)——以及如何不投資",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "How to Invest In SpaceX (SPCX) — And How Not To",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4973007-spacex-why-im-not-excited-for-a-merge-with-tesla",
@@ -23110,10 +23139,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -24293,7 +24322,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "利多",
       "title": "OpenAI 和 Salesforce 擴大合作夥伴關係，將 Salesforce 工作流程引入 ChatGPT 和 dots",
-      "summary": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式目前處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
+      "summary": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式現已處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
       "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "originalSummary": "OpenAI and Salesforce have announced an expanded partnership aimed at integrating Salesforce workflows into ChatGPT and introducing enhanced capabilities for sales, marketing, and revenue operations teams. The collaboration includes a beta release of an updated Salesforce plugin for ChatGPT and the deployment of OpenAI’s proactive AI agents, known as dots, to streamline business processes. The updated Salesforce plugin, now in beta, enables teams to access and utilize Salesforce workflows directly within ChatGPT. This integration includes features from Salesforce’s Marketing Cloud, Revenue Cloud, and Sales Cloud, allowing users to perform tasks such as reviewing pipeline risks, preparing for meetings, and drafting follow-ups. Marketing teams can also use the plugin to create targeted campaigns, assess performance, and identify improvements, while revenue operations teams can build or revise quotes using Salesforce’s product and pricing data. According to OpenAI, the plugin allows teams to operate within their existing Salesforce environment without the need to move data or replace established processes. This integration is designed to save time and improve efficiency by enabling users to focus on customer needs and business outcomes. As part of the partnership, OpenAI has introduced dots, personal AI agents capable of handling ongoing tasks and maintaining progress between conversations. These agents can be assigned work through ChatGPT or Slack, leveraging Salesforce customer information to prepare materials, execute tasks, and provide updates. For example, a dot can update a sales briefing with the latest account details or flag critical changes in Slack, enabling teams to make informed decisions in real-time. Desiree Motamedi, Salesforce’s SVP and chief product marketing officer, highlighted the hands-free nature of the integration, stating, \"This will allow you to prepare for customer meetings, identify pipeline risks, build quotes, or create campaigns—all through voice.\" In addition to the enhanced plugin, Salesforce plans to make ChatGPT Enterprise and Codex available to its developers and knowledge workers. The company is also expanding its internal use of OpenAI’s tools, including joining OpenAI’s Daybreak cybersecurity initiative to enhance the security of Salesforce products and implementations. This partnership underscores the growing trend of integrating advanced AI capabilities into enterprise software, enabling businesses to optimize workflows and improve customer engagement. As the beta plugin rolls out, Salesforce and OpenAI aim to provide teams with a unified platform for managing customer interactions and driving business growth.",
       "url": "https://blockchain.news/news/openai-salesforce-expand-workflows-chatgpt",
@@ -24310,10 +24339,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式目前處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
+        "event": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式現已處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式目前處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
+        "stance": "OpenAI 和 Salesforce 宣布擴大合作夥伴關係，旨在將 Salesforce 工作流程整合到 ChatGPT 中，並為銷售、行銷和收入營運團隊引入增強的功能。此次合作包括針對 ChatGPT 更新 Salesforce 外掛程式的測試版，以及部署 OpenAI 的主動式 AI 代理程式（稱為點）以簡化業務流程。更新後的 Salesforce 外掛程式現已處於測試階段，讓團隊能夠直接在 ChatGPT 中存取和使用 Salesforce 工作流程。此整合包括 Salesforce 的行銷雲、收入雲和銷售雲的功能，可讓使用者執行審查管道風險、準備會議和起草後續行動等任務。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "合作金額、出貨時程與實際營收貢獻",
@@ -25046,7 +25075,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "預測：這就是特斯拉股票在 SpaceX 宣布合併當天將會做的事情",
-      "summary": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，該交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。 Piper Sandler 稱該提案「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
+      "summary": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，這筆交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。派珀·桑德勒 (Piper Sandler) 稱這項提議「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
       "originalTitle": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced",
       "originalSummary": "Investing.com -- Tesla Inc (TSLA) and SpaceX (SPCX) have reportedly discussed an all-stock combination that could be agreed by year-end or soon after ( WSJ via Investing.com, Nov 29, 2026 ). Musk himself said in October the deal was \"far from certain\" ( Reuters via Investing.com, Oct 22, 2026 ). Piper Sandler calls a proposal \"likelier than not\" ( Nov 2, 2026 ). That is a probability, not a certainty.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-premium-scenarios-204848471.html",
@@ -25063,10 +25092,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，該交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。 Piper Sandler 稱該提案「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
+        "event": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，這筆交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。派珀·桑德勒 (Piper Sandler) 稱這項提議「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，該交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。 Piper Sandler 稱該提案「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
+        "stance": "Investing.com—據報道，特斯拉公司 (TSLA) 和 SpaceX (SPCX) 已經討論了全股票合併，可能會在年底或不久後達成協議（《華爾街日報》透過 Investing.com，2026 年 11 月 29 日）。馬斯克本人在 10 月表示，這筆交易「還遠未確定」（路透社，來自 Investing.com，2026 年 10 月 22 日）。派珀·桑德勒 (Piper Sandler) 稱這項提議「可能性大於不可能」（2026 年 11 月 2 日）。這是一個機率，而不是確定性。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -25425,7 +25454,7 @@
       "group": "記憶體／儲存",
       "tag": "利多",
       "title": "西部數據 (WDC) 升級至強力買入：以下是您應該了解的內容",
-      "summary": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+      "summary": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
       "originalTitle": "Western Digital (WDC) Upgraded to Strong Buy: Here's What You Should Know",
       "originalSummary": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of WDC, SNDK either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4975405-sandisk-or-western-digital-one-storage-giant-deserves-your-capital-on-the-dip",
@@ -25442,14 +25471,14 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "event": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "numbers": [],
-        "why": "券商調整理由：分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
-        "stance": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "why": "券商調整理由：分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進"
         ],
-        "takeaway": "券商調整理由：分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "takeaway": "券商調整理由：分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 WDC、SNDK 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
         "sourceQuality": "body"
       },
       "detailSource": "article_or_same_event"
