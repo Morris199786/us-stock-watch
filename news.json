@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 22:39 台灣時間",
+  "updatedAt": "2026-12-14 22:43 台灣時間",
   "historyUpdatedDate": "2026-12-14",
   "historyLastAttemptAt": "2026-12-13T16:06:16.553853+00:00",
   "historyItemCount": 800,
@@ -11,10 +11,10 @@
       "group": "AI 運算／AI 晶片",
       "tag": "利多",
       "title": "美國銀行將 Marvell 評級升級為“買入”，...",
-      "summary": "",
+      "summary": "Marvell Technology ( MRVL ), Coherent ( COHR ), and Lattice Semiconductor ( LSCC ) were upgraded by Bank of America on Monday, as the investment firm sees varying positives for the trio. Marvell, Coherent, and Lattice shares rose 1.1%, 2.3%, and 1.9% in premarket trading, respectively.",
       "originalTitle": "Bank of America upgraded Marvell to Buy, settin...",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGdNV3QwZFB6eldabjd0VW1hcWw0SVpFcDZMMlVpMUdxbWN2SVNZNmZIaVFPaFcyS3JOcndKc0NnT2YxUV9CNGdfeVFlZTI2dkxqYTJUOWxHN25tQlQ5aTJxSHZPczF3Rmk5WWp0Z25CSHdEMzMyOXBmeW5wbEpJYUdTRm0wS1M1?oc=5",
+      "originalSummary": "Marvell Technology ( MRVL ), Coherent ( COHR ), and Lattice Semiconductor ( LSCC ) were upgraded by Bank of America on Monday, as the investment firm sees varying positives for the trio. Marvell, Coherent, and Lattice shares rose 1.1%, 2.3%, and 1.9% in premarket trading, respectively.",
+      "url": "https://seekingalpha.com/news/4682099-marvell-coherent-lattice-semiconductor-upgraded-by-bank-of-america",
       "ts": "2026-12-14T14:36:20+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -32,12 +32,13 @@
           "targetCompany": "Marvell"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
-        "MRVL"
+        "MRVL",
+        "COHR"
       ],
       "eventType": "",
-      "score": 202.5,
+      "score": 211.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -50,7 +51,8 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 2,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MARKET",
@@ -176,7 +178,7 @@
       "ts": "2026-12-14T14:27:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.96557550763237,
+      "movePct": 5.4787066471919,
       "relatedTickers": [
         "TSLA"
       ],
@@ -212,7 +214,7 @@
       "ts": "2026-12-14T14:26:47+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4931567578784444,
+      "movePct": 1.1139722874633273,
       "relatedTickers": [
         "CAT"
       ],
@@ -240,6 +242,54 @@
       "top10Rank": null
     },
     {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Bank of America 調整 NVDA 目標價至 $180",
+      "summary": "",
+      "originalTitle": "Bank of America Slashes Nvidia Price Target to $180, Keeps Buy Rating",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5dmM1V0hVN1BuQjdxTk5VVHgxenhCbzZJeWxCUHhzY0l0SEpiaXdIQ1FZRUhsQ0luZ0ItSkpoUUtWd0RldGJmaWlnSVFYeGJiZ2Fad3VKek9XaWJXeF9oQnBGTGNIcldINnZ5LUpDN2FEMTc2VFE?oc=5",
+      "ts": "2026-12-14T14:25:00+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Bank of America",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "",
+          "newTarget": "$180",
+          "oldTarget": "",
+          "reason": "美國銀行將 Nvidia 目標股價下調至 180 美元，維持買入評級",
+          "reasonConfidence": "medium",
+          "targetTicker": "NVDA",
+          "targetCompany": "NVIDIA"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：NVIDIA（NVDA）｜券商：Bank of America｜評等：Buy｜目標價：$180｜調整原因：美國銀行將 Nvidia 目標股價下調至 180 美元，維持買入評級",
+        "numbers": [
+          "$180"
+        ],
+        "why": "調整原因：美國銀行將 Nvidia 目標股價下調至 180 美元，維持買入評級",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：美國銀行將 Nvidia 目標股價下調至 180 美元，維持買入評級",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "SNDK",
       "group": "記憶體／儲存",
       "tag": "題材",
@@ -251,13 +301,13 @@
       "ts": "2026-12-14T14:24:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.531136815048488,
+      "movePct": 8.283677999766326,
       "relatedTickers": [
         "SNDK",
         "MU"
       ],
       "eventType": "",
-      "score": 25.5,
+      "score": 27.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -286,7 +336,7 @@
       "ts": "2026-12-14T14:23:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.3694390715667257,
+      "movePct": 2.1483835313622635,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -316,8 +366,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "觀點：根據 SemiAnalysis 的說法，記憶體裕度不必「先於 Nvidia 下降」。美光有一個意想不到的盟友",
       "summary": "關鍵要點SemiAnalysis 對這樣的假設提出質疑：當人工智慧硬體成本下降時，記憶體製造商應該在英偉達之前放棄利潤。記憶體仍可能排在第一位，但 SemiAnalysis 的案例支援遠高於美光負 9 的利潤率下限。",
@@ -327,13 +377,13 @@
       "ts": "2026-12-14T14:21:21+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.34753881731087,
+      "movePct": 1.2467654669489514,
       "relatedTickers": [
-        "MU",
-        "NVDA"
+        "NVDA",
+        "MU"
       ],
       "eventType": "新題材",
-      "score": 33.0,
+      "score": 28.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -351,8 +401,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Liz Ann Sonders 表示，2027 年預期獲利成長 16% 中「不到 80%」是科技業。 Nvidia 必須交付",
       "summary": "關鍵要點嘉信理財 (Schwab) 的 Liz Ann Sonders 表示，分析師預計 2027 年標準普爾 500 指數獲利成長約 16%，其中略低於 80% 來自科技業。她表示，英偉達和美光科技約佔科技股的 60%，因此這兩家公司幾乎佔該指數預期成長的一半。",
@@ -362,13 +412,13 @@
       "ts": "2026-12-14T14:20:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.34753881731087,
+      "movePct": 1.2467654669489514,
       "relatedTickers": [
-        "MU",
-        "NVDA"
+        "NVDA",
+        "MU"
       ],
       "eventType": "",
-      "score": 31.5,
+      "score": 27.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -401,7 +451,7 @@
       "ts": "2026-12-14T14:20:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 3.170660432495609,
+      "movePct": 3.5651665692577383,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [],
       "relatedTickers": [
@@ -444,7 +494,7 @@
       "ts": "2026-12-14T14:19:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.09547407424246313,
+      "movePct": 0.2807392421176891,
       "relatedTickers": [
         "MSFT"
       ],
@@ -476,7 +526,7 @@
       "ts": "2026-12-14T14:18:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.09547407424246313,
+      "movePct": 0.2807392421176891,
       "relatedTickers": [
         "MSFT"
       ],
@@ -508,7 +558,7 @@
       "ts": "2026-12-14T14:15:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.275571105165654,
+      "movePct": 5.803663305206808,
       "relatedTickers": [
         "ORCL"
       ],
@@ -537,34 +587,28 @@
       "title": "波音 777X 專案面臨 GE 航空航太公司的新延誤，股價下跌",
       "summary": "GE航空航太公司通知波音公司需要對其GE9X引擎耐久性問題進行新的修復，進一步推遲了777X專案的首次亮相。",
       "originalTitle": "Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall",
-      "originalSummary": "GE Aerospace is pursuing an alternative solution to a durability issue affecting its GE9X engine, the exclusive powerplant of the Boeing 777X, after testing failed to validate its proposed fix. The setback raises fresh uncertainty over the aircraft's planned first delivery in 2027. Both companies confirmed the development in statements reported on December 13 and 14, 2026. A GE Aerospace spokesperson told Reuters that testing had shown that one solution to the issue did not meet the company's standards and that an alternative was being pursued. Boeing said it was assessing the test results and their implications for the program, while certification flight testing of the 777-9 continues under existing protocols, including regular engine inspections. The Air Current, which first reported the development, said GE Aerospace had notified Boeing and the US Federal Aviation Administration (FAA) of its change in approach the previous week. GE Aerospace had already begun shipping engines with redesigned mid-seal GE Aerospace Chief Financial Officer Rahul Ghai said the existing mid-seal could be used for aircraft certification at the Morgan Stanley Laguna Conference on September 17, 2026. GE Aerospace had already begun shipping engines equipped with the redesigned component to Boeing in the third quarter of 2026 and expected FAA approval of the part \"in the next few months.\" Boeing CEO Kelly Ortberg had highlighted the issue's implications for the certification campaign at the same conference a day earlier. He said Boeing could not obtain authorization to begin extended-range twin-engine operational performance standards (ETOPS) testing until the mid-seal certification plan was finalized. ETOPS approval is particularly important for long-haul aircraft such as the 777X, allowing them to operate on routes far from suitable diversion airports. While GE Aerospace maintained that ETOPS testing could be completed with the existing mid-seal, subject to FAA approval, Ortberg acknowledged that some of the aircraft's testing could extend into 2027. The GE9X engine itself received FAA certification in 2020. It remains unclear what the change in design means for engines already delivered to Boeing. Boeing 777X delivery schedule faces renewed uncertainty Boeing pushed back the 777X's first delivery to 2027 when it published its third-quarter 2025 results on October 29, 2025, recording a $4.9 billion pre-tax charge associated with the program. The manufacturer reaffirmed its 2027 delivery target in its third-quarter 2026 results, published on October 27, 2026. Neither Boeing nor GE Aerospace has said how long it will take to resolve the mid-seal issue or whether it could push the 777X's first delivery beyond 2027. The GE9X has previously disrupted the 777X's development. In October 2022, Boeing suspended 777-9 flight testing after a technical issue prompted the removal of an engine for further investigation at GE's test facility in Ohio. Flight testing resumed in December 2022. A GE9X turbofan engine mounted on the first Boeing 777-9 during its rollout in Everett, Washington, on March 13, 2019. (Credit: Dan Nevill / Wikimedia Commons)",
-      "url": "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails",
+      "originalSummary": "",
+      "url": "https://www.investors.com/news/boeing-777x-engine-durability-issue-ge-aerospace-fix-delay-ba-ge-stock-dow-jones/?src=A00220&yptr=yahoo",
       "ts": "2026-12-14T14:12:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.658513699487056,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "movePct": -5.035656199174287,
+      "hasArticleBody": false,
       "relatedTickers": [
         "BA"
       ],
-      "eventType": "新題材",
-      "score": 24.0,
+      "eventType": "",
+      "score": 7.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "GE航空航太公司通知波音公司需要對其GE9X引擎耐久性問題進行新的修復，進一步推遲了777X專案的首次亮相。",
-        "numbers": [
-          "$4.9 billion",
-          "4.9 billion"
-        ],
-        "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "GE航空航太公司通知波音公司需要對其GE9X引擎耐久性問題進行新的修復，進一步推遲了777X專案的首次亮相。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -581,7 +625,7 @@
       "ts": "2026-12-14T14:10:31+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.34753881731087,
+      "movePct": 4.7175421209118,
       "relatedTickers": [
         "MU",
         "ORCL"
@@ -612,12 +656,12 @@
       "title": "尼爾森推出與 Microsoft Ads 的客製化測量協議",
       "summary": "尼爾森今天上午宣布與數位巨頭微軟廣告達成一項跨平台衡量協議，旨在“提高其旗下所有產品的營銷活動績效的透明度，包括跨 CTV、移動和桌面設備的搜索廣告、在線發佈內容、在線瀏覽、電子郵件和休閒遊戲。”",
       "originalTitle": "Nielsen Unveils Bespoke Measurement Deal With Microsoft Ads",
-      "originalSummary": "Nielsen this morning announced a cross-platform measurement deal with digital giant Microsoft Advertising designed to bring \"transparency to campaign performance across its properties, including search ads, online publishing content, online browsing, email and casual gaming across CTV, mobile and desktop devices.",
+      "originalSummary": "Nielsen this morning announced a cross-properties measurement deal with digital giant Microsoft Advertising designed to bring \"transparency to campaign performance across its properties, including search ads, online publishing content, online browsing, email and casual gaming across CTV, mobile and desktop devices.",
       "url": "https://finance.yahoo.com/media-advertising/articles/nielsen-unveils-bespoke-measurement-deal-141030664.html",
       "ts": "2026-12-14T14:10:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.09547407424246313,
+      "movePct": 0.2807392421176891,
       "relatedTickers": [
         "MSFT"
       ],
@@ -644,20 +688,20 @@
       "group": "CSP",
       "tag": "題材",
       "title": "高盛預計，到 2028 年，AWS 的營收將達到約 1,260 億美元，其中 410 億美元來自人工智慧。這對亞馬遜來說是個好消息",
-      "summary": "主要要點高盛預計，亞馬遜網路服務到 2028 年將獲得約 1,260 億美元的營業收入，其中超過 400 億美元來自人工智慧服務。高盛的模型顯示，隨著人工智慧成長到營收的 41% 左右，AWS 的利潤率接近 38%，而 Trainium 晶片和 Bedrock 將人工智慧利潤率從 9% 提升到 30%。",
+      "summary": "",
       "originalTitle": "Goldman Sees AWS Earning About $126 Billion by 2028, $41 Billion From AI. That’s Great News for Amazon",
       "originalSummary": "Key TakeawaysGoldman Sachs projects Amazon Web Services will earn about $126 billion of operating income in 2028, with more than $40 billion of it from AI services. Goldman’s model has AWS holding a margin near 38% as AI grows to about 41% of revenue, while Trainium chips and Bedrock lift AI margins from 9% to 30%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sees-aws-earning-126-140605897.html",
       "ts": "2026-12-14T14:06:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.13867427394114173,
+      "movePct": 0.26942430365703984,
       "relatedTickers": [
         "AMZN"
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "主要要點高盛預計，亞馬遜網路服務到 2028 年將獲得約 1,260 億美元的營業收入，其中超過 400 億美元來自人工智慧服務。高盛的模型顯示，隨著人工智慧成長到營收的 41% 左右，AWS 的利潤率接近 38%，而 Trainium 晶片和 Bedrock 將人工智慧利潤率從 9% 提升到 30%。",
@@ -675,6 +719,36 @@
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "由於聯準會升息的前景，美國公債殖利率利差收窄至兩年低點",
+      "summary": "",
+      "originalTitle": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+      "ts": "2026-12-14T14:06:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 17.25,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -715,12 +789,42 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
+      "title": "華爾街銀行根據聯準會規則獲得資本減免",
+      "summary": "",
+      "originalTitle": "Wall Street Banks Win Capital Relief Under Fed Rules",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0RPNXloNmxEY0xQY1k3U1IwZUpCSWJ5aXFNWFI2czZDQVVPNVAySldPMFcyYXd4OVhBT2cybXNXdmtYblpvQ1BBUHYxWm02Um5aRkN3dmZCQkdwdHVlOGQ1Z01TOENWV1RFZDVieG5pV0ZYZDZrS0w4N29kMFZacEpCeHk2YTVvY1h1TUowNlpmNlpDT0d2SmlYQ3pKQkRfNWVESV9nRVE?oc=5",
+      "ts": "2026-12-14T13:59:38+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 17.25,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
       "title": "在華爾街忙碌的一週之前，美國期貨走高",
       "summary": "",
       "originalTitle": "US futures tick higher ahead of busy week for Wall Street",
       "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1SG00dXU2MVI5T2JJUnlLbnNRTjVxdUt3bkJlaHRKRE5mNkpGc19Sek5WbmJ5Qnd6dTFOeWFwT3NSN24tNFRDVUc0SU1zVVRzVHdLVm1sMWx4SWdqRndic0ZwNi1DUDZwWnlYN2lZb1FaM1ZBTkxRRA?oc=5",
-      "ts": "2026-12-14T13:57:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aEJwRW12QVY3OU8tWUNwX3FlbVJZY2dzSm9OVU9hb05hcXpMYWZrNzBqSHpJaGZvQ3NVaEtyaXdwTE9kLWZhY254UUMzYWVmck5pMi1tYWZITnBqUTNkQkRJSTllOEFCOTBVeFVvN0c?oc=5",
+      "ts": "2026-12-14T13:58:23+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
@@ -753,7 +857,7 @@
       "ts": "2026-12-14T13:55:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.34753881731087,
+      "movePct": 4.7175421209118,
       "relatedTickers": [
         "MU",
         "ORCL"
@@ -788,7 +892,7 @@
       "ts": "2026-12-14T13:45:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.6443409742120236,
+      "movePct": 3.7428366762177534,
       "relatedTickers": [
         "RKLB"
       ],
@@ -797,7 +901,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Rocket Lab posted record revenue and a swelling backlog, yet its stock sits far below its high. One looming event could flip that story, and the case for a much higher price hinges on whether it goes smoothly.",
+        "event": "Rocket Lab 公佈了創紀錄的收入和不斷增加的積壓訂單，但其股價卻遠低於最高點。一場迫在眉睫的事件可能會扭轉這個局面，而價格大幅上漲的情況取決於它是否順利進行。",
         "numbers": [
           "$100"
         ],
@@ -824,7 +928,7 @@
       "ts": "2026-12-14T13:45:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.13867427394114173,
+      "movePct": 0.26942430365703984,
       "relatedTickers": [
         "AMZN",
         "GOOGL",
@@ -860,12 +964,12 @@
       "ts": "2026-12-14T13:45:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.531136815048488,
+      "movePct": 8.283677999766326,
       "relatedTickers": [
         "SNDK"
       ],
       "eventType": "",
-      "score": 16.5,
+      "score": 18.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -922,6 +1026,39 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRWV",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "CoreWeave 關閉 43 億美元的投資等級融資機制，進一步利用其合約客戶需求的優勢",
+      "summary": "",
+      "originalTitle": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSGtvSFh4V2k0N0ZVRm00WHZ4NzVSQjN1WElNYTJsX2d1el9BX2lRS010ekU0SGhRTVF2ekEtdnBxWi1IX0RzSEM4TnMxbDU4NFVOd19Mdk1UR2ZLNWNpUWN1QnRlVkFfVXdpeHFQcXhGZUE2MXhHTEE4a1VVY2NHT2Y3bUJuOVZmanEyT2lPSzFGOF8wWkNPSHcxT0VhSUlrVkMwb1l0UjZsN1NDSXVXT3YtMS16WEU2SXpGRGVjajQ1bkNhMGNzZlN2SUtBN1NSY0tHekpsOTNQS3V3eGxkU3J2TzNhWDF2ZDNSdDRJSUxIUF9NMXJYeA?oc=5",
+      "ts": "2026-12-14T13:43:29+00:00",
+      "sourceType": "active_search",
+      "movePct": 6.28220858895705,
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CRWV"
+      ],
+      "eventType": "",
+      "analystPriority": false,
+      "score": 12.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "SNDK",
       "group": "記憶體／儲存",
       "tag": "題材",
@@ -933,13 +1070,13 @@
       "ts": "2026-12-14T13:41:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.531136815048488,
+      "movePct": 8.283677999766326,
       "relatedTickers": [
         "SNDK",
         "MU"
       ],
       "eventType": "新題材",
-      "score": 24.0,
+      "score": 25.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -970,7 +1107,7 @@
       "ts": "2026-12-14T13:38:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.658513699487056,
+      "movePct": -5.035656199174287,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1009,7 +1146,7 @@
       "ts": "2026-12-14T13:35:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.658513699487056,
+      "movePct": -5.035656199174287,
       "relatedTickers": [
         "BA"
       ],
@@ -1018,7 +1155,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "如果您拥有或正在权衡波音股票，请仔细关注其国防和航天业务，该业务为美国军方制造战斗机和导弹零件。你可能仍然認為波音是一家努力加快工廠速度的客機製造商，其股價在過去一年中損失了約五分之一，而標準普爾 500 指數則上漲了約 4%。然而，防守方却不断赢得大合同。",
+        "event": "如果您擁有或正在權衡波音股票，請仔細關注其國防和航太業務，該業務為美國軍方製造戰鬥機和飛彈零件。你可能仍然認為波音是一家努力加快工廠速度的客機製造商，其股價在過去一年中損失了約五分之一，而標準普爾 500 指數則上漲了約 4%。然而，防守方卻不斷贏得大合約。",
         "numbers": [
           "4%"
         ],
@@ -1046,7 +1183,7 @@
       "ts": "2026-12-14T13:35:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.5753990877993136,
+      "movePct": 3.635974914481177,
       "relatedTickers": [
         "AVGO"
       ],
@@ -1111,7 +1248,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2,
+      "top10Rank": 3,
       "detailSource": "article_or_same_event"
     },
     {
@@ -1378,7 +1515,7 @@
       "ts": "2026-12-14T13:25:08+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.9936865220971702,
+      "movePct": -1.284655503705734,
       "relatedTickers": [
         "LRCX"
       ],
@@ -1412,7 +1549,7 @@
       "ts": "2026-12-14T13:25:08+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.296762191610922,
+      "movePct": 0.6821101120609407,
       "relatedTickers": [
         "TER"
       ],
@@ -1617,7 +1754,7 @@
       "ts": "2026-12-14T13:20:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.3694390715667257,
+      "movePct": 2.1483835313622635,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1659,7 +1796,7 @@
       "ts": "2026-12-14T13:17:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.0826115922718316,
+      "movePct": 1.5489673550966199,
       "relatedTickers": [
         "AMD"
       ],
@@ -1776,7 +1913,7 @@
       "ts": "2026-12-14T13:13:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.13867427394114173,
+      "movePct": 0.26942430365703984,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1937,7 +2074,7 @@
       "ts": "2026-12-14T13:10:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.09536774822913596,
+      "movePct": -0.29629521778063994,
       "analystDetails": [],
       "relatedTickers": [
         "META",
@@ -2036,12 +2173,12 @@
       "ts": "2026-12-14T13:07:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.165644171779136,
+      "movePct": 6.28220858895705,
       "relatedTickers": [
         "CRWV"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 10.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2103,7 +2240,7 @@
       "ts": "2026-12-14T13:06:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2271121105043359,
+      "movePct": -1.3266945069065228,
       "relatedTickers": [
         "QCOM",
         "MU"
@@ -2136,7 +2273,7 @@
       "ts": "2026-12-14T13:05:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3275008353838214,
+      "movePct": 2.207235942768615,
       "relatedTickers": [
         "CRM"
       ],
@@ -2172,7 +2309,7 @@
       "ts": "2026-12-14T13:05:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.0826115922718316,
+      "movePct": 1.5489673550966199,
       "relatedTickers": [
         "AMD",
         "NVDA"
@@ -2205,13 +2342,13 @@
       "ts": "2026-12-14T13:04:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.165644171779136,
+      "movePct": 6.28220858895705,
       "relatedTickers": [
         "CRWV",
         "NVDA"
       ],
       "eventType": "",
-      "score": 12.0,
+      "score": 16.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2311,8 +2448,8 @@
         "takeaway": "調整原因：Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 7
     },
     {
       "ticker": "AVGO",
@@ -2326,7 +2463,7 @@
       "ts": "2026-12-14T13:03:08+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.5753990877993136,
+      "movePct": 3.635974914481177,
       "relatedTickers": [
         "AVGO",
         "GOOGL"
@@ -2592,7 +2729,7 @@
       "ts": "2026-12-14T12:58:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -5.658513699487056,
+      "movePct": -5.035656199174287,
       "relatedTickers": [
         "BA"
       ],
@@ -2767,189 +2904,13 @@
       "ts": "2026-12-14T12:53:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.09536774822913596,
+      "movePct": -0.29629521778063994,
       "relatedTickers": [
         "META",
         "NVDA"
       ],
       "eventType": "跨公司事件",
       "score": 22.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "BE",
-      "group": "電力／儲能／資料中心能源",
-      "tag": "題材",
-      "title": "忘記 SpaceX：Bloom Energy 從參議員的「危險污染」攻擊中獲益更多",
-      "summary": "",
-      "originalTitle": "Forget SpaceX: Bloom Energy Has More to Gain From a Senator’s “Dangerous Pollution” Attack",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/energy/articles/forget-spacex-bloom-energy-more-125137000.html",
-      "ts": "2026-12-14T12:51:37+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.292455511967708,
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "BE",
-        "SPCX"
-      ],
-      "eventType": "",
-      "score": 19.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "摩根士丹利將美光科技的目標股價從 1,200 美元調整至 1,080 美元",
-      "summary": "",
-      "originalTitle": "Morgan Stanley Adjusts Price Target on Micron Technology to $1,080 From $1,200",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDhXYWwwNDI3ZEVDUExJbF9fUVVCSlY1RmRqOERqNndxMWlJckhVRG10T2Y3UmRBUWExeExlRC1MT3ZTNkVoN2xsUUIxaFlaaTVCelN1SmFGTFNwZFFSRGx2TFR4MzZhMHB6UFZLSjhmTFRjNGJweEdYVHl1VlV2ZWR6S09VeERfelhUcFdwLTByZWFScDVhT3MtNVdwUjI5WHhkVTQwTlRTc1NJM2o1THdhVjlBdEVOaTdoUkI2dDh0NGt5Vlc2MA?oc=5",
-      "ts": "2026-12-14T12:50:34+00:00",
-      "sourceType": "major_broker_global",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Morgan Stanley",
-          "analyst": "",
-          "rating": "",
-          "action": "下修",
-          "newTarget": "$1,080",
-          "oldTarget": "$1,200",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "MU",
-          "targetCompany": "Micron"
-        }
-      ],
-      "hasArticleBody": false,
-      "relatedTickers": [
-        "MU"
-      ],
-      "eventType": "",
-      "score": 198.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Micron（MU）｜券商：Morgan Stanley｜動作：下修｜目標價：$1,080（原 $1,200）｜調整原因：來源未提供具體理由",
-        "numbers": [
-          "$1,200",
-          "$1,080"
-        ],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "BofA 下修 NVDA 目標價至 $180（原 $280），維持 Buy",
-      "summary": "BofA Securities reduced its price target to $180 from $280, and reiterated a 'Buy' rating. BofA pointed to increased scrutiny of Nvidia's management and financial reporting, custom chip competition and potential funding constraints among neocloud customers. Evercore cited financing challenges among neocloud customers and lowered its 2028 revenue and EPS estimates.",
-      "originalTitle": "BofA cut Nvidia’s late-2027 price target by 35% to $180, citing recent scandals, but maintained its Buy rating.",
-      "originalSummary": "BofA Securities reduced its price target to $180 from $280, and reiterated a 'Buy' rating. BofA pointed to increased scrutiny of Nvidia's management and financial reporting, custom chip competition and potential funding constraints among neocloud customers. Evercore cited financing challenges among neocloud customers and lowered its 2028 revenue and EPS estimates.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-price-targets-cut-130409433.html",
-      "ts": "2026-12-14T12:49:36+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "BofA",
-          "analyst": "",
-          "rating": "Buy",
-          "action": "重申",
-          "newTarget": "$180",
-          "oldTarget": "",
-          "reason": "Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
-          "reasonConfidence": "high",
-          "targetTicker": "NVDA",
-          "targetCompany": "NVIDIA"
-        },
-        {
-          "broker": "BofA",
-          "analyst": "",
-          "rating": "Buy",
-          "action": "下修",
-          "newTarget": "$180",
-          "oldTarget": "$280",
-          "reason": "Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
-          "reasonConfidence": "high",
-          "targetTicker": "NVDA",
-          "targetCompany": "NVIDIA"
-        }
-      ],
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 211.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：NVIDIA（NVDA）｜券商：BofA｜動作：重申｜評等：Buy｜目標價：$180｜調整原因：Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。\n被評級公司：NVIDIA（NVDA）｜券商：BofA｜動作：下修｜評等：Buy｜目標價：$180（原 $280）｜調整原因：Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
-        "numbers": [
-          "$180",
-          "$280",
-          "$180"
-        ],
-        "why": "調整原因：Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：Evercore 指出 Neocloud 客戶面臨融資挑戰，並下調了 2028 年營收和每股盈餘預期。",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 3,
-      "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "隨著人工智慧股彌補部分損失，美國股指期貨上漲",
-      "summary": "",
-      "originalTitle": "US stock futures rise as AI shares claw back some losses",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
-      "ts": "2026-12-14T12:49:13+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [],
-      "eventType": "",
-      "score": 9.75,
       "featured": false,
       "translated": true,
       "investorBrief": {
