@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 22:54 台灣時間",
+  "updatedAt": "2026-12-15 22:58 台灣時間",
   "historyUpdatedDate": "2026-12-15",
   "historyLastAttemptAt": "2026-12-14T16:07:51.729675+00:00",
   "historyItemCount": 800,
@@ -49,8 +49,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 5
     },
     {
       "ticker": "AAOI",
@@ -97,7 +97,7 @@
       "ts": "2026-12-15T14:43:06+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2352062507181572,
+      "movePct": 1.3946340342410712,
       "relatedTickers": [
         "AVGO"
       ],
@@ -119,6 +119,52 @@
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "ORCL",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
+      "summary": "",
+      "originalTitle": "Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVERLcE1TMDc3bDEtVnRUTnF6djE0MkhWWm5sc3phT2xod3o3WHRvRzJKZGtja1BXMXdiUm9DcjdOV0hFOHFycU5RT1dPeENiNml3NkhBb1Q2UHZoeldDVGx6QU5sQU02aUhkODg4RkpCcnlQbElMRGVwaDRDV3ctcF9vRUY0b25IcXByTEYybkZWaUo2cy1fVWZmZjJ5bnlkNm5BUDBGNkxlZVlRWUZYRVhCNlU1eFBwVXh1ckN4Z0FOZG11U0tNMm44dnJ6bkR0b1E?oc=5",
+      "ts": "2026-12-15T14:42:47+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "TD Cowen",
+          "analyst": "",
+          "rating": "",
+          "action": "重申",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "ORCL",
+          "targetCompany": "Oracle"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "ORCL"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Oracle（ORCL）｜券商：TD Cowen｜動作：重申｜調整原因：由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
+        "numbers": [],
+        "why": "調整原因：由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
+        "sourceQuality": "analyst_structured"
       },
       "top10": false,
       "top10Rank": null
@@ -167,7 +213,7 @@
       "ts": "2026-12-15T14:37:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8950817019899748,
+      "movePct": -0.9140915709432207,
       "relatedTickers": [
         "NVDA"
       ],
@@ -194,20 +240,20 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "今日標普 500 指數：股市開盤時投資人需要了解什麼",
-      "summary": "甲骨文的收入超出了預期，期貨價格上漲，但其報告中隱藏的一個數字讓分析師對人工智慧產業感到擔憂。在您相信反彈之前，請先了解市場真正關注的是什麼。",
+      "summary": "",
       "originalTitle": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
       "originalSummary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-143643082.html",
       "ts": "2026-12-15T14:36:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.204868154158218,
+      "movePct": 7.5456389452332795,
       "relatedTickers": [
         "ORCL"
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "甲骨文的收入超出了預期，期貨價格上漲，但其報告中隱藏的一個數字讓分析師對人工智慧產業感到擔憂。在您相信反彈之前，請先了解市場真正關注的是什麼。",
@@ -218,6 +264,43 @@
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "AMZN",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "立即購買亞馬遜股票，還是等待現金？",
+      "summary": "如果您正在考慮購買亞馬遜股票，請在考慮利潤之前先考慮現金。截至 9 月的 12 個月裡，亞馬遜每營運 1 美元現金，就會在財產和設備上花費約 1.28 美元。其人工智慧建設是該法案的一部分，預計 2027 年將大幅增加支出。我們認為，這並不意味著該股今天值得買入。它仍然可以很好地發揮作用，但你會",
+      "originalTitle": "Buy Amazon Stock Now, Or Wait For The Cash?",
+      "originalSummary": "If you're thinking about buying Amazon stock, look at the cash before you look at the profit. Over the 12 months through September, Amazon spent about $1.28 on property and equipment for every $1 of cash its operations brought in. Its AI build-out is part of that bill, and it expects to spend meaningfully more in 2027. We don't think that makes the stock an obvious buy today. It can still work out well, but you'd be paying now for cash that has to come later.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-now-wait-143419783.html",
+      "ts": "2026-12-15T14:34:19+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.8626816171825702,
+      "relatedTickers": [
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "如果您正在考慮購買亞馬遜股票，請在考慮利潤之前先考慮現金。截至 9 月的 12 個月裡，亞馬遜每營運 1 美元現金，就會在財產和設備上花費約 1.28 美元。其人工智慧建設是該法案的一部分，預計 2027 年將大幅增加支出。我們認為，這並不意味著該股今天值得買入。它仍然可以很好地發揮作用，但你會",
+        "numbers": [
+          "$1.28",
+          "$1"
+        ],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "如果您正在考慮購買亞馬遜股票，請在考慮利潤之前先考慮現金。截至 9 月的 12 個月裡，亞馬遜每營運 1 美元現金，就會在財產和設備上花費約 1.28 美元。其人工智慧建設是該法案的一部分，預計 2027 年將大幅增加支出。我們認為，這並不意味著該股今天值得買入。它仍然可以很好地發揮作用，但你會",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -235,7 +318,7 @@
       "ts": "2026-12-15T14:33:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4903028240898175,
+      "movePct": 0.9343314052398854,
       "relatedTickers": [
         "SPCX"
       ],
@@ -272,7 +355,7 @@
       "ts": "2026-12-15T14:31:06+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.13181271133017036,
+      "movePct": 0.028654937245686796,
       "relatedTickers": [
         "LRCX",
         "AMAT"
@@ -311,7 +394,7 @@
       "ts": "2026-12-15T14:31:03+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8950817019899748,
+      "movePct": -0.9140915709432207,
       "relatedTickers": [
         "NVDA"
       ],
@@ -345,7 +428,7 @@
       "ts": "2026-12-15T14:31:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.7046576083282536,
+      "movePct": 3.0135875076049645,
       "relatedTickers": [
         "MU",
         "SK HYNIX"
@@ -402,7 +485,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 7
     },
     {
       "ticker": "ORCL",
@@ -416,7 +499,7 @@
       "ts": "2026-12-15T14:30:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 8.204868154158218,
+      "movePct": 7.5456389452332795,
       "analystDetails": [],
       "relatedTickers": [
         "ORCL"
@@ -458,7 +541,7 @@
       "ts": "2026-12-15T14:27:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.8950817019899748,
+      "movePct": -0.9140915709432207,
       "relatedTickers": [
         "NVDA"
       ],
@@ -492,7 +575,7 @@
       "ts": "2026-12-15T14:27:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.572289475075316,
+      "movePct": -0.2851932124543932,
       "relatedTickers": [
         "ANET"
       ],
@@ -530,7 +613,7 @@
       "ts": "2026-12-15T14:26:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4903028240898175,
+      "movePct": 0.9343314052398854,
       "relatedTickers": [
         "SPCX"
       ],
@@ -569,7 +652,7 @@
       "ts": "2026-12-15T14:25:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.204868154158218,
+      "movePct": 7.5456389452332795,
       "relatedTickers": [
         "ORCL"
       ],
@@ -625,53 +708,6 @@
       "top10Rank": null
     },
     {
-      "ticker": "ORCL",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "由於 OCI 產能超出預期，TD Cowen 將 Oracle 股價目標維持在 180 美元",
-      "summary": "OpenAI's latest Astra model, launched on Friday, delivered strong benchmark results. Mizuho and TD Cowen lowered their price targets on ORCL. Oracle Corp. (ORCL) shares rose 2.6% in overnight trading ahead of Monday, signaling a bullish view for the cloud major's quarterly report due after market hours, even as analysts trim price targets amid recent stock weakness.",
-      "originalTitle": "Oracle stock price target maintained at $180 by TD Cowen on OCI capacity beat",
-      "originalSummary": "OpenAI's latest Astra model, launched on Friday, delivered strong benchmark results. Mizuho and TD Cowen lowered their price targets on ORCL. Oracle Corp. (ORCL) shares rose 2.6% in overnight trading ahead of Monday, signaling a bullish view for the cloud major's quarterly report due after market hours, even as analysts trim price targets amid recent stock weakness.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/analysts-lower-orcl-price-target-085025890.html",
-      "ts": "2026-12-15T14:22:24+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "TD Cowen",
-          "analyst": "",
-          "rating": "",
-          "action": "重申",
-          "newTarget": "",
-          "oldTarget": "",
-          "reason": "TD Cowen 將 Oracle 股價目標維持在 180 美元，因為 OCI 容量擊敗了 OpenAI 週五推出的最新 Astra 模型，交付了強勁的基準結果。",
-          "reasonConfidence": "high",
-          "targetTicker": "ORCL",
-          "targetCompany": "Oracle"
-        }
-      ],
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "ORCL"
-      ],
-      "eventType": "新題材",
-      "score": 208.5,
-      "featured": true,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Oracle（ORCL）｜券商：TD Cowen｜動作：重申｜調整原因：TD Cowen 將 Oracle 股價目標維持在 180 美元，因為 OCI 容量擊敗了 OpenAI 週五推出的最新 Astra 模型，交付了強勁的基準結果。",
-        "numbers": [],
-        "why": "調整原因：TD Cowen 將 Oracle 股價目標維持在 180 美元，因為 OCI 容量擊敗了 OpenAI 週五推出的最新 Astra 模型，交付了強勁的基準結果。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：TD Cowen 將 Oracle 股價目標維持在 180 美元，因為 OCI 容量擊敗了 OpenAI 週五推出的最新 Astra 模型，交付了強勁的基準結果。",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 4,
-      "detailSource": "article_or_same_event"
-    },
-    {
       "ticker": "MU",
       "group": "記憶體／儲存",
       "tag": "題材",
@@ -683,7 +719,7 @@
       "ts": "2026-12-15T14:21:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.7046576083282536,
+      "movePct": 3.0135875076049645,
       "relatedTickers": [
         "MU"
       ],
@@ -757,7 +793,7 @@
       "ts": "2026-12-15T14:19:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4903028240898175,
+      "movePct": 0.9343314052398854,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
@@ -828,7 +864,7 @@
       "ts": "2026-12-15T14:17:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.09365129500949,
+      "movePct": 0.8626816171825702,
       "relatedTickers": [
         "AMZN"
       ],
@@ -864,7 +900,7 @@
       "ts": "2026-12-15T14:16:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.204868154158218,
+      "movePct": 7.5456389452332795,
       "relatedTickers": [
         "ORCL"
       ],
@@ -896,7 +932,7 @@
       "ts": "2026-12-15T14:15:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.21967821782177266,
+      "movePct": -0.2862004950495045,
       "relatedTickers": [
         "TSM"
       ],
@@ -930,7 +966,7 @@
       "ts": "2026-12-15T14:15:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.34708831469341117,
+      "movePct": 0.42441187813344605,
       "relatedTickers": [
         "INTC"
       ],
@@ -965,7 +1001,7 @@
       "ts": "2026-12-15T14:15:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.7046576083282536,
+      "movePct": 3.0135875076049645,
       "relatedTickers": [
         "MU"
       ],
@@ -999,7 +1035,7 @@
       "ts": "2026-12-15T14:15:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.2352062507181572,
+      "movePct": 1.3946340342410712,
       "relatedTickers": [
         "AVGO"
       ],
@@ -1067,7 +1103,7 @@
       "ts": "2026-12-15T14:13:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 5.065160172048522,
+      "movePct": 3.5757848109392087,
       "analystDetails": [
         {
           "broker": "Citi",
@@ -1086,7 +1122,7 @@
         "NET"
       ],
       "eventType": "",
-      "score": 205.5,
+      "score": 201.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1099,7 +1135,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 8
     },
     {
       "ticker": "ORCL",
@@ -1194,7 +1230,7 @@
       "ts": "2026-12-15T14:12:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.09365129500949,
+      "movePct": 0.8626816171825702,
       "relatedTickers": [
         "AMZN",
         "NVDA"
@@ -1422,7 +1458,7 @@
       "ts": "2026-12-15T14:10:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.2808721572830537,
+      "movePct": 1.9794353083029126,
       "relatedTickers": [
         "DELL",
         "NVDA"
@@ -1459,12 +1495,12 @@
       "ts": "2026-12-15T14:10:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.065160172048522,
+      "movePct": 3.5757848109392087,
       "relatedTickers": [
         "NET"
       ],
       "eventType": "",
-      "score": 10.5,
+      "score": 6.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1544,12 +1580,12 @@
       "ts": "2026-12-15T14:10:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.065160172048522,
+      "movePct": 3.5757848109392087,
       "relatedTickers": [
         "NET"
       ],
       "eventType": "新題材",
-      "score": 18.0,
+      "score": 13.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1583,7 +1619,7 @@
       "ts": "2026-12-15T14:09:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5361163227016972,
+      "movePct": 2.028611632270172,
       "relatedTickers": [
         "VRT"
       ],
@@ -1619,7 +1655,7 @@
       "ts": "2026-12-15T14:07:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.6394437420986128,
+      "movePct": 2.0781289506953238,
       "relatedTickers": [
         "CRWV",
         "NVDA"
@@ -1655,12 +1691,12 @@
       "ts": "2026-12-15T14:07:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.065160172048522,
+      "movePct": 3.5757848109392087,
       "relatedTickers": [
         "NET"
       ],
       "eventType": "新題材",
-      "score": 18.0,
+      "score": 13.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1874,7 +1910,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 6
     },
     {
       "ticker": "NVDA",
@@ -1984,7 +2020,7 @@
       "ts": "2026-12-15T13:59:23+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.204868154158218,
+      "movePct": 7.5456389452332795,
       "relatedTickers": [
         "ORCL"
       ],
@@ -2213,7 +2249,7 @@
       "ts": "2026-12-15T13:52:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.734748904617466,
+      "movePct": 0.44152342433434466,
       "relatedTickers": [
         "QCOM"
       ],
@@ -2245,7 +2281,7 @@
       "ts": "2026-12-15T13:52:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.555863342566944,
+      "movePct": -2.484529417197756,
       "relatedTickers": [
         "IBM"
       ],
@@ -2283,7 +2319,7 @@
       "ts": "2026-12-15T13:52:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.7046576083282536,
+      "movePct": 3.0135875076049645,
       "relatedTickers": [
         "MU",
         "NVDA"
@@ -2319,7 +2355,7 @@
       "ts": "2026-12-15T13:52:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.2808721572830537,
+      "movePct": 1.9794353083029126,
       "relatedTickers": [
         "DELL"
       ],
@@ -2351,7 +2387,7 @@
       "ts": "2026-12-15T13:52:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.3234597156398094,
+      "movePct": 3.0450236966824473,
       "relatedTickers": [
         "NBIS",
         "NVDA"
@@ -2388,7 +2424,7 @@
       "ts": "2026-12-15T13:51:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4903028240898175,
+      "movePct": 0.9343314052398854,
       "relatedTickers": [
         "SPCX"
       ],
@@ -2457,7 +2493,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 4
     },
     {
       "ticker": "MARKET",
@@ -2501,13 +2537,45 @@
       "ts": "2026-12-15T13:48:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4903028240898175,
+      "movePct": 0.9343314052398854,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
       ],
       "eventType": "",
       "score": 3.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MRVL",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "ADI vs. MRVL：哪一隻 AI 半導體股現在更有優勢？",
+      "summary": "",
+      "originalTitle": "ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now?",
+      "originalSummary": "Marvell Technology's AI chip sales are surging, while Analog Devices is gaining ground in data center power and optics. Which stock has the edge?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/adi-vs-mrvl-ai-semiconductor-134600499.html",
+      "ts": "2026-12-15T13:46:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 3.206562266964963,
+      "relatedTickers": [
+        "MRVL"
+      ],
+      "eventType": "",
+      "score": 6.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2566,7 +2634,7 @@
       "ts": "2026-12-15T13:45:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.6394437420986128,
+      "movePct": 2.0781289506953238,
       "relatedTickers": [
         "CRWV"
       ],
@@ -2651,7 +2719,7 @@
       "ts": "2026-12-15T13:45:34+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.9393398161010813,
+      "movePct": 0.638354170801092,
       "relatedTickers": [
         "BA"
       ],
@@ -2687,7 +2755,7 @@
       "ts": "2026-12-15T13:45:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.9357917091871863,
+      "movePct": 3.7772292247014505,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2723,7 +2791,7 @@
       "ts": "2026-12-15T13:45:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 1.4680311987679495,
+      "movePct": 2.046798151920126,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [],
       "relatedTickers": [
@@ -2889,7 +2957,7 @@
       "ts": "2026-12-15T13:44:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.0848896434634927,
+      "movePct": 0.38200339558573937,
       "relatedTickers": [
         "PL"
       ],
@@ -2908,77 +2976,6 @@
           "合作金額、出貨時程與實際營收貢獻"
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "GOOGL",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "Stack Overflow 的執行長表示，Google和亞馬遜「甚至不必給 Nvidia 錢」。這對 Alphabet 來說是個好消息",
-      "summary": "",
-      "originalTitle": "Google and Amazon “Don’t Even Have to Give Money to Nvidia,” Says Stack Overflow’s CEO. That’s Great News for Alphabet",
-      "originalSummary": "Key TakeawaysStack Overflow CEO Prashanth Chandrasekar said Google and Amazon have “a phenomenal business” because their own AI chips mean they don’t have to pay Nvidia. That cost advantage lets Alphabet undercut labs renting Nvidia hardware while still charging a premium for its best model.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/google-amazon-don-t-even-134203401.html",
-      "ts": "2026-12-15T13:42:03+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.6508121084811913,
-      "relatedTickers": [
-        "GOOGL",
-        "AMZN",
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Stack Overflow 執行長 Prashanth Chandrasekar 表示，Google和亞馬遜擁有“非凡的業務”，因為他們自己的 AI 晶片意味著他們不必向 Nvidia 付費。這種成本優勢讓 Alphabet 能夠以低價租用 Nvidia 硬體的實驗室，同時仍對其最佳型號收取溢價。",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Stack Overflow 執行長 Prashanth Chandrasekar 表示，Google和亞馬遜擁有“非凡的業務”，因為他們自己的 AI 晶片意味著他們不必向 Nvidia 付費。這種成本優勢讓 Alphabet 能夠以低價租用 Nvidia 硬體的實驗室，同時仍對其最佳型號收取溢價。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MSFT",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "人工智慧大戰微軟 vs 亞馬遜：為什麼微軟今天擁有優勢",
-      "summary": "",
-      "originalTitle": "Microsoft vs Amazon as AI plays: why MSFT has the edge today",
-      "originalSummary": "Investing.com -- For a formidable AI play, Microsoft Corporation (MSFT) has the stronger evidence today. It monetizes AI across Azure, Microsoft 365, GitHub, security, and business applications. Amazon.com Inc (AMZN) offers greater infrastructure upside, but with higher execution risk.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-vs-amazon-ai-plays-134106875.html",
-      "ts": "2026-12-15T13:41:06+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 0.9843760947243041,
-      "relatedTickers": [
-        "MSFT",
-        "AMZN"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Investing.com－對於強大的人工智慧遊戲，微軟公司（MSFT）今天擁有更強有力的證據。它透過 Azure、Microsoft 365、GitHub、安全性和業務應用程式透過 AI 貨幣化。亞馬遜公司（AMZN）提供了更大的基礎設施優勢，但執行風險更高。",
-        "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Investing.com－對於強大的人工智慧遊戲，微軟公司（MSFT）今天擁有更強有力的證據。它透過 Azure、Microsoft 365、GitHub、安全性和業務應用程式透過 AI 貨幣化。亞馬遜公司（AMZN）提供了更大的基礎設施優勢，但執行風險更高。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
       "top10": false,
