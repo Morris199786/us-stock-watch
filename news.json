@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 00:16 台灣時間",
+  "updatedAt": "2026-12-17 00:21 台灣時間",
   "historyUpdatedDate": "2026-12-17",
   "historyLastAttemptAt": "2026-12-16T16:02:10.694721+00:00",
   "historyItemCount": 800,
@@ -10,11 +10,11 @@
       "ticker": "NBIS",
       "group": "NeoCloud／AI 算力",
       "tag": "利空",
-      "title": "由於 Digital Ocean、CoreWeave (NBIS) 等公司，Nebius 在 Baird 被降級",
-      "summary": "",
+      "title": "Baird 下修 NBIS 目標價至 $110（原 $200）",
+      "summary": "Key TakeawaysBaird downgraded Nebius Group (NBIS:NASDAQ) to Neutral and cut its price target to $110 from $200, citing data center delays and the money its 2027 build needs. Nebius plans $40 billion to $45 billion of capital spending in 2027 and expects prepayments and asset-backed loans to cover 75% to 85% of it.",
       "originalTitle": "Nebius downgraded at Baird as firm likes Digital Ocean, CoreWeave (NBIS)",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnR5aUNDd0N3bVV4Nm5iUW0zRk50dTBmTmpVakdabWxlVHVpVnVzdExHTWthUktBLUY3WEhlUkFLOV9mV1Z5TVJIQ1FuVGNudVpudWtxdU1teUgta3JMbzFYZ2R6ZGJBLXYyX3VRQ2J5X0pxU04xZzN3cjhJdktIU0djUGJGYlc2MF9jSnlZQjllQzJxNzduUUVwcVQ1N0U1bVcwVw?oc=5",
+      "originalSummary": "Key TakeawaysBaird downgraded Nebius Group (NBIS:NASDAQ) to Neutral and cut its price target to $110 from $200, citing data center delays and the money its 2027 build needs. Nebius plans $40 billion to $45 billion of capital spending in 2027 and expects prepayments and asset-backed loans to cover 75% to 85% of it.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/baird-just-cut-nebius-target-154816217.html",
       "ts": "2026-12-16T16:06:57+00:00",
       "sourceType": "broker_search",
       "analystPriority": true,
@@ -22,36 +22,77 @@
         {
           "broker": "Baird",
           "analyst": "",
-          "rating": "",
-          "action": "降評",
-          "newTarget": "",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
+          "rating": "Neutral",
+          "action": "下修",
+          "newTarget": "$110",
+          "oldTarget": "$200",
+          "reason": "資料中心的延誤及其 2027 年建設所需的資金。",
+          "reasonConfidence": "high",
           "targetTicker": "NBIS",
           "targetCompany": "Nebius"
         }
       ],
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "NBIS",
         "CRWV"
       ],
-      "eventType": "",
-      "score": 214.5,
+      "eventType": "跨公司事件",
+      "score": 222.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Nebius（NBIS）｜券商：Baird｜動作：降評｜調整原因：來源未提供具體理由",
-        "numbers": [],
-        "why": "調整原因：來源未提供具體調整理由",
+        "event": "被評級公司：Nebius（NBIS）｜券商：Baird｜動作：下修｜評等：Neutral｜目標價：$110（原 $200）｜調整原因：資料中心的延誤及其 2027 年建設所需的資金。",
+        "numbers": [
+          "$200",
+          "$110"
+        ],
+        "why": "調整原因：資料中心的延誤及其 2027 年建設所需的資金。",
         "stance": "",
         "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
+        "takeaway": "調整原因：資料中心的延誤及其 2027 年建設所需的資金。",
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 1,
+      "detailSource": "article_or_same_event"
+    },
+    {
+      "ticker": "GOOGL",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "谷歌支付 10 億美元，讓學校在 FTC 和解中選擇退出 AI 模式",
+      "summary": "作者：Jody Godoy 12 月 16 日（路透社）——Alphabet 旗下的谷歌已同意支付 10 億美元，並讓家長和學校使用其不帶人工智能模式的在線搜索引擎來解決美國聯邦貿易委員會的索賠",
+      "originalTitle": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "originalSummary": "By Jody Godoy Dec 16 (Reuters) - Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html",
+      "ts": "2026-12-16T16:06:24+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -0.4265529192215456,
+      "relatedTickers": [
+        "GOOGL"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "作者：Jody Godoy 12 月 16 日（路透社）——Alphabet 旗下的谷歌已同意支付 10 億美元，並讓家長和學校使用其不帶人工智能模式的在線搜索引擎來解決美國聯邦貿易委員會的索賠",
+        "numbers": [
+          "$1 billion",
+          "1 billion"
+        ],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "作者：Jody Godoy 12 月 16 日（路透社）——Alphabet 旗下的谷歌已同意支付 10 億美元，並讓家長和學校使用其不帶人工智能模式的在線搜索引擎來解決美國聯邦貿易委員會的索賠",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -253,7 +294,7 @@
       "ts": "2026-12-16T15:48:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -0.17529508005140748,
+      "movePct": 0.16945191071637833,
       "analystDetails": [
         {
           "broker": "Baird",
@@ -339,7 +380,7 @@
       "ts": "2026-12-16T15:45:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.878508193633446,
+      "movePct": 5.29088071468935,
       "relatedTickers": [
         "MU"
       ],
@@ -440,7 +481,7 @@
       "ts": "2026-12-16T15:36:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.3333595389900994,
+      "movePct": 3.384460569658554,
       "relatedTickers": [
         "ASML"
       ],
@@ -476,7 +517,7 @@
       "ts": "2026-12-16T15:36:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.9113485071949654,
+      "movePct": -1.6821461314625141,
       "relatedTickers": [
         "AMZN"
       ],
@@ -540,7 +581,7 @@
       "ts": "2026-12-16T15:35:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.39697193500738415,
+      "movePct": -0.3508124076809449,
       "relatedTickers": [
         "ORCL"
       ],
@@ -572,7 +613,7 @@
       "ts": "2026-12-16T15:34:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.878508193633446,
+      "movePct": 5.29088071468935,
       "relatedTickers": [
         "MU",
         "NVDA",
@@ -637,7 +678,7 @@
       "ts": "2026-12-16T15:32:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.382635511801669,
+      "movePct": 4.685090736567443,
       "relatedTickers": [
         "CRDO"
       ],
@@ -689,7 +730,7 @@
       ],
       "eventType": "",
       "score": 202.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：Ichor Holdings（ICHR）｜券商：Oppenheimer｜評等：Outperform｜目標價：$50｜調整原因：來源未提供具體理由",
@@ -718,7 +759,7 @@
       "ts": "2026-12-16T15:30:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.8911464307171388,
+      "movePct": -1.4118739417772752,
       "relatedTickers": [
         "TSLA"
       ],
@@ -727,10 +768,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "主要要點特斯拉執行長馬斯克表示，FSD「可能」會在 2 月底或 3 月初在英國獲得批准。他是在歐盟成員國投票批准該法案的同一天發表上述的言論。",
+        "event": "Key TakeawaysTesla CEO Elon Musk said FSD will “probably” be approved in the UK by late February or early March. He said it the same day EU member states voted to approve it.",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "主要要點特斯拉執行長馬斯克表示，FSD「可能」會在 2 月底或 3 月初在英國獲得批准。他是在歐盟成員國投票批准該法案的同一天發表上述的言論。",
+        "stance": "關鍵要點特斯拉執行長馬斯克表示，FSD「可能」會在 2 月底或 3 月初在英國獲得批准。他是在歐盟成員國投票批准該法案的同一天發表上述的言論。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -784,7 +825,7 @@
       "ts": "2026-12-16T15:29:28+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.3333595389900994,
+      "movePct": 3.384460569658554,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [],
       "relatedTickers": [
@@ -802,12 +843,45 @@
           "2.6 Billion"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "CEO 投資 26 億美元買進一隻股票。他將自己的個人財富押在自己的公司上，該公司位於蓬勃發展的太空經濟的中心。我們罕見的完全堅定買入訊號剛剛閃現，Motley Fool 執行長湯姆·加德納 (Tom Gardner) 表示，它有他的「最高信念」。繼續 ”",
+        "stance": "CEO 投資 26 億美元買進一隻股票。他將自己的個人財富押在自己的公司上，該公司位於蓬勃發展的太空經濟的中心。我們罕見的完全堅定買入訊號剛剛閃現，Motley Fool 執行長湯姆·加德納 (Tom Gardner) 表示，它擁有他的「最高信念」。繼續 ”",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "PLTR",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "華爾街設定 Palantir 未來 12 個月的股價目標",
+      "summary": "",
+      "originalTitle": "Wall Street sets Palantir stock price target for next 12 months",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclBtbGJWTzZLTWkxYlQzZTFiendRZEJxZ2R5UmtuYVhJT01MUDNSeXVleHN1bm5kY0ZVSVpQOEhicnl1cDdTZmlRYTB4VmN0bUJVbTc5QXAyRHFtNUpDd3ctSGtZN1REX0w3VmdXbmhkb19nNU4wRHVCUTBXS29Bb0NOY09DTzVZcUszMw?oc=5",
+      "ts": "2026-12-16T15:28:15+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "PLTR"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -920,7 +994,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 1
+      "top10Rank": 2
     },
     {
       "ticker": "ORCL",
@@ -970,7 +1044,7 @@
       "ts": "2026-12-16T15:25:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.32083755488010457,
+      "movePct": -0.1266464032421366,
       "relatedTickers": [
         "CSCO"
       ],
@@ -1034,7 +1108,7 @@
       "ts": "2026-12-16T15:21:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.11328432052526427,
+      "movePct": 0.5687335275350147,
       "analystDetails": [],
       "relatedTickers": [
         "APP"
@@ -1076,7 +1150,7 @@
       "ts": "2026-12-16T15:19:35+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -4.118559900682806,
+      "movePct": -4.071942892613278,
       "analystDetails": [],
       "hasArticleBody": false,
       "relatedTickers": [
@@ -1206,7 +1280,7 @@
       "ts": "2026-12-16T15:13:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.6374769334004382,
+      "movePct": -0.2684952189229928,
       "relatedTickers": [
         "NVDA"
       ],
@@ -1238,7 +1312,7 @@
       "ts": "2026-12-16T15:13:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.878508193633446,
+      "movePct": 5.29088071468935,
       "relatedTickers": [
         "MU"
       ],
@@ -1277,7 +1351,7 @@
       "ts": "2026-12-16T15:13:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -3.5530381050463467,
+      "movePct": -3.2955715756951665,
       "relatedTickers": [
         "UMAC"
       ],
@@ -1315,7 +1389,7 @@
       "ts": "2026-12-16T15:13:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.17529508005140748,
+      "movePct": 0.16945191071637833,
       "relatedTickers": [
         "NBIS"
       ],
@@ -1324,12 +1398,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Nebius Group（納斯達克GS：NBIS）計劃從 AIB Data Centers 租用位於南卡羅來納州斯帕坦堡的一個新的 50 MW 人工智慧資料中心場地。斯巴達堡計畫的結構是免除附近資料中心的暫停令，並為 Nebius 提供 12 年的租賃期。 50 MW 斯巴達堡建設和長期租賃為 Nebius 提供了更大的美國人工智慧基礎設施基地，但…",
+        "event": "Nebius Group（納斯達克股票代碼：NBIS）計劃從 AIB 資料中心租賃位於南卡羅來納州斯帕坦堡的一個新的 50 兆瓦人工智慧資料中心場地。斯巴達堡計畫的結構是免除附近資料中心的暫停令，並為 Nebius 提供 12 年的租賃期。 50 MW 斯巴達堡建設和長期租賃為 Nebius 提供了更大的美國人工智慧基礎設施基地，但…",
         "numbers": [
           "50 MW"
         ],
         "why": "真正的投資重點是 AI 資料中心的電力需求正在變成算力擴張瓶頸。大型科技公司若開始直接參與電力供給，通常對核電、電網、電力設備與資料中心基礎建設需求偏正面。",
-        "stance": "Nebius Group（納斯達克GS：NBIS）計劃從 AIB Data Centers 租用位於南卡羅來納州斯帕坦堡的一個新的 50 MW 人工智慧資料中心場地。地方當局已向該設施發放許可證，計劃於 2027 年底至 2028 年初開始服務。斯巴達堡計畫的結構是免除附近資料中心的暫停令，並為 Nebius 提供 12 年的租賃期。 50 MW 斯巴達堡建設和長期租賃為 Nebius 提供了更大的美國人工智慧基礎設施基地，但…",
+        "stance": "Nebius Group（納斯達克股票代碼：NBIS）計劃從 AIB 資料中心租賃位於南卡羅來納州斯帕坦堡的一個新的 50 兆瓦人工智慧資料中心場地。地方當局已向該設施發放許可證，計劃於 2027 年底至 2028 年初開始服務。斯巴達堡計畫的結構是免除附近資料中心的暫停令，並為 Nebius 提供 12 年的租賃期。 50 MW 斯巴達堡建設和長期租賃為 Nebius 提供了更大的美國人工智慧基礎設施基地，但…",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1351,7 +1425,7 @@
       "ts": "2026-12-16T15:12:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.0969713555920357,
+      "movePct": 1.3197105151128152,
       "relatedTickers": [
         "META"
       ],
@@ -1360,7 +1434,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Meta Platforms (NasdaqGS:META) 在 Instagram 和 Facebook 上推出了新的青少年安全工具，並達成 180 億美元的法律和解協議。該協議將 TikTok 和 YouTube 與 18 歲以下用戶採取類似保護措施相關的 5.3 億美元和解金掛鉤。 Meta 敦促競爭對手的平台匹配一些功能，例如更嚴格的預設訊息設定和擴大的家長監督控制。 Meta 的青少年安全推出和 180 億美元的和解很重要，但投資者需要更廣泛的視角來看待這項業務。",
+        "event": "Meta Platforms (NasdaqGS:META) 在 Instagram 和 Facebook 上推出了新的青少年安全工具，並達成了 180 億美元的法律和解協議。該協議將 5.3 億美元的和解金額與 TikTok 和 YouTube 掛鉤，為 18 歲以下用戶採取類似的保護措施。 Meta 敦促競爭對手平台匹配一些功能，例如更嚴格的預設訊息設定和擴大的家長監督控制。 Meta 的青少年安全推出和 180 億美元的和解很重要，但投資者需要更廣泛的視角來看待這項業務。",
         "numbers": [
           "$18 Billion",
           "$18b",
@@ -1368,7 +1442,7 @@
           "18 Billion"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Meta Platforms (NasdaqGS:META) 在 Instagram 和 Facebook 上推出了新的青少年安全工具，並達成 180 億美元的法律和解協議。該協議將 TikTok 和 YouTube 與 18 歲以下用戶採取類似保護措施相關的 5.3 億美元和解金掛鉤。 Meta 敦促競爭對手的平台匹配一些功能，例如更嚴格的預設訊息設定和擴大的家長監督控制。",
+        "stance": "Meta Platforms (NasdaqGS:META) 在 Instagram 和 Facebook 上推出了新的青少年安全工具，並達成了 180 億美元的法律和解協議。該協議將 5.3 億美元的和解金額與 TikTok 和 YouTube 掛鉤，為 18 歲以下用戶採取類似的保護措施。 Meta 敦促競爭對手平台匹配一些功能，例如更嚴格的預設訊息設定和擴大的家長監督控制。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -1390,7 +1464,7 @@
       "ts": "2026-12-16T15:11:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.368868868868871,
+      "movePct": 6.431431431431434,
       "relatedTickers": [
         "STM",
         "AMZN"
@@ -1400,10 +1474,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "亞馬遜向意法半導體提供數十億美元的雷射晶片承諾，讓人工智慧硬體的一個通常隱藏的角落成為人們關注的焦點，這迫使投資者重新考慮人工智慧資料中心的真正管道建在哪裡。這種注意力的轉移可能會創造機會，也可能帶來風險，這取決於投資組合中的股票。本文研究了經歷相同光纖連接故事的三家公司，並解釋了為什麼他們與該主題的聯繫很重要...",
+        "event": "亞馬遜向意法半導體提供數十億美元的雷射晶片承諾，讓人工智慧硬體的一個通常隱藏的角落成為人們關注的焦點，這迫使投資者重新考慮人工智慧資料中心的真正管道建在哪裡。這種注意力的轉移可能會創造機會，也可能帶來風險，這取決於投資組合中的股票。本文研究了經歷相同光纖連接故事的三家公司，並解釋了為什麼他們與這個主題的聯繫很重要...",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "亞馬遜向意法半導體提供數十億美元的雷射晶片承諾，讓人工智慧硬體的一個通常隱藏的角落成為人們關注的焦點，這迫使投資者重新考慮人工智慧資料中心的真正管道建在哪裡。這種注意力的轉移可能會創造機會，也可能帶來風險，這取決於投資組合中的股票。本文研究了經歷相同光纖連接故事的三家公司，並解釋了為什麼他們與該主題的聯繫很重要...",
+        "stance": "亞馬遜向意法半導體提供數十億美元的雷射晶片承諾，讓人工智慧硬體的一個通常隱藏的角落成為人們關注的焦點，這迫使投資者重新考慮人工智慧資料中心的真正管道建在哪裡。這種注意力的轉移可能會創造機會，也可能帶來風險，這取決於投資組合中的股票。本文研究了經歷相同光纖連接故事的三家公司，並解釋了為什麼他們與這個主題的聯繫很重要...",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1425,7 +1499,7 @@
       "ts": "2026-12-16T15:11:03+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.557676424704042,
+      "movePct": 9.163072405249139,
       "relatedTickers": [
         "CBRS"
       ],
@@ -1461,7 +1535,7 @@
       "ts": "2026-12-16T15:10:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.11328432052526427,
+      "movePct": 0.5687335275350147,
       "relatedTickers": [
         "APP"
       ],
@@ -1497,7 +1571,7 @@
       "ts": "2026-12-16T15:09:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 1.4692526017029195,
+      "movePct": 1.5771050141911047,
       "analystDetails": [
         {
           "broker": "Barclays",
@@ -1543,12 +1617,12 @@
       "ts": "2026-12-16T15:08:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.98592021454911,
+      "movePct": 4.141803553469647,
       "relatedTickers": [
         "DELL"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 10.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1665,7 +1739,7 @@
       "ts": "2026-12-16T15:07:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.878508193633446,
+      "movePct": 5.29088071468935,
       "relatedTickers": [
         "MU",
         "NVDA"
@@ -1705,7 +1779,7 @@
       "ts": "2026-12-16T15:07:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.4692526017029195,
+      "movePct": 1.5771050141911047,
       "relatedTickers": [
         "CAT"
       ],
@@ -1777,7 +1851,7 @@
       "ts": "2026-12-16T15:07:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.9961248857943934,
+      "movePct": 3.1788538483349615,
       "relatedTickers": [
         "TSM"
       ],
@@ -1814,7 +1888,7 @@
       "ts": "2026-12-16T15:07:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.8911464307171388,
+      "movePct": -1.4118739417772752,
       "relatedTickers": [
         "TSLA"
       ],
@@ -1846,7 +1920,7 @@
       "ts": "2026-12-16T15:05:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.517045565803125,
+      "movePct": 6.177916152656215,
       "relatedTickers": [
         "STX"
       ],
@@ -1921,7 +1995,7 @@
       "ts": "2026-12-16T15:02:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.1515930847263878,
+      "movePct": 1.2644663523360578,
       "relatedTickers": [
         "AVGO"
       ],
@@ -1958,7 +2032,7 @@
       "ts": "2026-12-16T14:59:40+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.623538581449723,
+      "movePct": 0.8378799688230743,
       "relatedTickers": [
         "INTC"
       ],
@@ -2035,7 +2109,7 @@
       "ts": "2026-12-16T14:58:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.408138101109738,
+      "movePct": 4.438964241676957,
       "relatedTickers": [
         "QCOM"
       ],
@@ -2101,7 +2175,7 @@
       "ts": "2026-12-16T14:57:47+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.9961248857943934,
+      "movePct": 3.1788538483349615,
       "analystDetails": [
         {
           "broker": "Goldman Sachs",
@@ -2149,7 +2223,7 @@
       "ts": "2026-12-16T14:57:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.750418760469009,
+      "movePct": -3.0686767169179285,
       "relatedTickers": [
         "SPCX"
       ],
@@ -2215,7 +2289,7 @@
       "ts": "2026-12-16T14:56:40+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.143942855768534,
+      "movePct": 4.416893143173217,
       "relatedTickers": [
         "AMD"
       ],
@@ -2288,7 +2362,7 @@
       "ts": "2026-12-16T14:56:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.405998640534726,
+      "movePct": 5.6715192024470396,
       "relatedTickers": [
         "GEV"
       ],
@@ -2352,7 +2426,7 @@
       "ts": "2026-12-16T14:55:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.11328432052526427,
+      "movePct": 0.5687335275350147,
       "analystDetails": [
         {
           "broker": "Mizuho",
@@ -2434,7 +2508,7 @@
       "ts": "2026-12-16T14:54:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.623538581449723,
+      "movePct": 0.8378799688230743,
       "analystDetails": [
         {
           "broker": "Cantor Fitzgerald",
@@ -2531,7 +2605,7 @@
       "ts": "2026-12-16T14:52:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.313248087814548,
+      "movePct": 5.494248846849992,
       "relatedTickers": [
         "LRCX"
       ],
@@ -2568,7 +2642,7 @@
       "ts": "2026-12-16T14:50:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.660947038442509,
+      "movePct": 4.372215805972601,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -2613,13 +2687,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "如果您想知道是否在 12 月 17 日星期四發布報告之前購買美光科技股票，我們認為沒有理由著急。我們認為該報告中最重要的數字是美光在支付其工廠費用後剩餘的現金。截至 9 月初的季度，這一數字約為 330 億美元。它是否成立會比銷售數據更能告訴你你擁有什麼。",
+        "event": "如果您想知道是否要在 12 月 17 日星期四發布報告之前購買美光科技股票，我們認為沒有理由著急。我們認為該報告中最重要的數字是美光在支付其工廠費用後剩餘的現金。截至 9 月初的季度，這一數字約為 330 億美元。它是否成立會比銷售數據更能告訴你你擁有什麼。",
         "numbers": [
           "$33 billion",
           "33 billion"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "如果您想知道是否在 12 月 17 日星期四發布報告之前購買美光科技股票，我們認為沒有理由著急。我們認為該報告中最重要的數字是美光在支付其工廠費用後剩餘的現金。截至 9 月初的季度，這一數字約為 330 億美元。它是否成立會比銷售數據更能告訴你你擁有什麼。",
+        "stance": "如果您想知道是否要在 12 月 17 日星期四發布報告之前購買美光科技股票，我們認為沒有理由著急。我們認為該報告中最重要的數字是美光在支付其工廠費用後剩餘的現金。截至 9 月初的季度，這一數字約為 330 億美元。它是否成立會比銷售數據更能告訴你你擁有什麼。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -2722,7 +2796,7 @@
       "ts": "2026-12-16T14:47:12+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -1.0199350950394037,
+      "movePct": -0.9581208468551816,
       "analystDetails": [
         {
           "broker": "Morgan Stanley",
@@ -2770,7 +2844,7 @@
       "ts": "2026-12-16T14:45:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.405998640534726,
+      "movePct": 5.6715192024470396,
       "relatedTickers": [
         "GEV"
       ],
@@ -2835,7 +2909,7 @@
       "ts": "2026-12-16T14:44:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.483925549915391,
+      "movePct": 4.873096446700509,
       "relatedTickers": [
         "TTMI"
       ],
@@ -2869,7 +2943,7 @@
       "ts": "2026-12-16T14:43:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.6573093220339175,
+      "movePct": 2.3424685620557772,
       "relatedTickers": [
         "LITE"
       ],
@@ -2889,78 +2963,6 @@
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "KTOS",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "2027 年值得關注的 3 檔無人機技術股商業進展",
-      "summary": "",
-      "originalTitle": "3 Drone Technology Stocks to Watch for Commercial Progress in 2027",
-      "originalSummary": "AeroVironment, Unusual Machines and Kratos are scaling drone production for 2027, but cash demands and execution risks could shape their progress.",
-      "url": "https://finance.yahoo.com/technology/articles/3-drone-technology-stocks-watch-144200505.html",
-      "ts": "2026-12-16T14:42:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -4.739919975377049,
-      "relatedTickers": [
-        "KTOS"
-      ],
-      "eventType": "",
-      "score": 10.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SNDK",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "內存股在美光財報公佈前反彈，Sandisk 上漲 4%，SK Hynix 上漲 5%",
-      "summary": "",
-      "originalTitle": "Sandisk Up 4%, SK Hynix Up 5% as Memory Stocks Rebound Ahead of Micron Earnings",
-      "originalSummary": "Key TakeawaysSandisk shares rose 7% this morning as memory stocks, SK hynix among them, rebounded ahead of Micron’s results on Thursday. Micron’s NAND price change is the number that matters for Sandisk, which sells only flash.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-4-sk-hynix-5-143858952.html",
-      "ts": "2026-12-16T14:38:58+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 6.164863221884498,
-      "relatedTickers": [
-        "SNDK",
-        "MU",
-        "SK HYNIX"
-      ],
-      "eventType": "",
-      "score": 22.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "主要要點 由於內存股（其中包括 SK 海力士）在周四美光科技公佈業績之前反彈，Sandisk 股價今早上漲 7%。美光的 NAND 價格變化對閃迪來說至關重要，該公司只銷售快閃記憶體。",
-        "numbers": [
-          "4%",
-          "5%",
-          "7%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "主要要點 由於內存股（其中包括 SK 海力士）在周四美光科技公佈業績之前反彈，Sandisk 股價今早上漲 7%。美光的 NAND 價格變化對閃迪來說至關重要，該公司只銷售快閃記憶體。",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -3035,7 +3037,7 @@
       "group": "記憶體／儲存",
       "tag": "利多",
       "title": "美光與蘋果擴大合作關係，達成價值 85 億美元的美國製造記憶體晶片交易",
-      "summary": "两家公司将在美光位于爱达荷州弗吉尼亚工厂博伊西和加利福尼亚州库比蒂诺的 Apple 蜂窝调制解调器内存方面进行合作，2026 年 12 月 16 日（环球通讯社）——美光科技（纳斯达克股票代码：MU）和苹果公司（纳斯达克股票代码：AAPL）今天宣布了一系列战略协议，以扩大双方的长期合作伙伴关系。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
+      "summary": "兩家公司將在美光位於愛達荷州弗吉尼亞工廠博伊西和加利福尼亞州庫比蒂諾的 Apple 蜂窩調製解調器內存方面進行合作，2026 年 12 月 16 日（環球通訊社）——美光科技（納斯達克股票代碼：MU）和蘋果公司（納斯達克股票代碼：AAPL）今天宣布了一系列戰略關係。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
       "originalTitle": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
       "originalSummary": "The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fabBOISE, Idaho and CUPERTINO, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple’s in-house 5G cellular modems. This partnership encompasses approxi",
       "url": "https://finance.yahoo.com/technology/articles/micron-apple-expand-partnership-american-141500232.html",
@@ -3052,13 +3054,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "两家公司将在美光位于爱达荷州弗吉尼亚工厂博伊西和加利福尼亚州库比蒂诺的 Apple 蜂窝调制解调器内存方面进行合作，2026 年 12 月 16 日（环球通讯社）——美光科技（纳斯达克股票代码：MU）和苹果公司（纳斯达克股票代码：AAPL）今天宣布了一系列战略协议，以扩大双方的长期合作伙伴关系。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
+        "event": "兩家公司將在美光位於愛達荷州弗吉尼亞工廠博伊西和加利福尼亞州庫比蒂諾的 Apple 蜂窩調製解調器內存方面進行合作，2026 年 12 月 16 日（環球通訊社）——美光科技（納斯達克股票代碼：MU）和蘋果公司（納斯達克股票代碼：AAPL）今天宣布了一系列戰略關係。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
         "numbers": [
           "$8.5 billion",
           "8.5 billion"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "两家公司将在美光位于爱达荷州弗吉尼亚工厂博伊西和加利福尼亚州库比蒂诺的 Apple 蜂窝调制解调器内存方面进行合作，2026 年 12 月 16 日（环球通讯社）——美光科技（纳斯达克股票代码：MU）和苹果公司（纳斯达克股票代码：AAPL）今天宣布了一系列战略协议，以扩大双方的长期合作伙伴关系。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
+        "stance": "兩家公司將在美光位於愛達荷州弗吉尼亞工廠博伊西和加利福尼亞州庫比蒂諾的 Apple 蜂窩調製解調器內存方面進行合作，2026 年 12 月 16 日（環球通訊社）——美光科技（納斯達克股票代碼：MU）和蘋果公司（納斯達克股票代碼：AAPL）今天宣布了一系列戰略關係。此次合作的核心是開發記憶體解決方案，並將其整合到 Apple 內部 5G 蜂巢式調變解調器中。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -4453,7 +4455,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "Oracle 報告雲端運算激增，德州資料中心竣工",
-      "summary": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+      "summary": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
       "originalTitle": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
       "originalSummary": "Fiscal second-quarter revenue reached $22.1 billion , up 38% year over year and above analyst estimates, according to Reuters . Cloud revenue rose 80% to $14.3 billion, with cloud infrastructure revenue up 146% to $10 billion. A concrete operational milestone accompanied those figures. Oracle 's gigawatt-scale AI data-center campus in Abilene, Texas, reached completion, with early capacity there contributing to the cloud growth results.",
       "url": "https://finance.yahoo.com/technology/articles/oracle-cloud-infrastructure-surges-146-173426283.html",
@@ -4470,7 +4472,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+        "event": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
         "numbers": [
           "$22.1 billion",
           "$14.3 billion",
@@ -4478,7 +4480,7 @@
           "38%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+        "stance": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -6351,7 +6353,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy Corp. (LEU) 最新股票新聞與頭條",
-      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
       "originalTitle": "Centrus Energy Corp. (LEU) Latest Stock News & Headlines",
       "originalSummary": "Analysts have been eager to weigh in on the Energy sector with new ratings on Centrus Energy ( LEU ), Ovintiv ( OVV ) and LandBridge Company LLC Class A ( LB ). Barclays analyst Christine Cho CFA maintained a Hold rating on Centrus Energy today and set a price target of $149.00 . The company’s shares closed last Tuesday at $76.99. According to TipRanks.com , CFA is ranked #11725 out of 12643 analysts. Currently, the analyst consensus on Centrus Energy is a Moderate Buy with an average price target of $172.88, a 129.5% upside from current levels. In a report issued on November 24, TipRanks – PerPlexity also reiterated a Hold rating on the stock with a $87.00 price target. See the top stocks recommended by analysts >> Barclays analyst Betty Jiang maintained a Buy rating on Ovintiv today and set a price target of $85.00 . The company’s shares closed last Tuesday at $61.21. According to TipRanks.com , Jiang is a 3-star analyst with an average return of 1.1% and a 46.3% success rate. Jiang covers the NA sector, focusing on stocks such as California Resources Corp, Occidental Petroleum, and Antero Resources. Ovintiv has an analyst consensus of Strong Buy, with a price target consensus of $80.17, representing a 29.2% upside. In a report issued on November 27, RBC Capital also maintained a Buy rating on the stock with a $92.00 price target. Barclays analyst Theresa Chen maintained a Hold rating on LandBridge Company LLC Class A today and set a price target of $84.00 . The company’s shares closed last Tuesday at $80.37, close to its 52-week high of $84.70. According to TipRanks.com , Chen is a top 100 analyst with an average return of 17.1% and a 72.8% success rate. Chen covers the NA sector, focusing on stocks such as Waterbridge Infrastructure LLC Class A, Excelerate Energy, Inc. Class A, and Enterprise Products Partners.",
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/LEU/pressreleases/9221000/analysts-offer-insights-on-energy-companies-centrus-energy-leu-ovintiv-ovv-and-landbridge-company-llc-class-a-lb/",
@@ -6368,7 +6370,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "numbers": [
           "$149.00",
           "$76.99.",
@@ -6376,7 +6378,7 @@
           "$87.00"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -11179,7 +11181,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，西部數據 (WDC) 股票公允價值下調",
-      "summary": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+      "summary": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
       "originalTitle": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The fair value estimate for Western Digital has shifted from US$600.46 to US$569.50, signalling a modest reset in where analysts currently see the stock’s long term potential. That move lines up with recent research that trims targets while still pointing to drivers such as hyperscaler demand, HDD pricing and the company’s position in high capacity storage. Ahead, you will see how these updated targets fit into a broader narrative that you can track as it evolves. Stay updated as the Fair...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html",
@@ -11195,18 +11197,18 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "event": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "numbers": [
           "$600.46",
           "$569.50,"
         ],
-        "why": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
-        "stance": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "why": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "stance": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "takeaway": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "sourceQuality": "body"
       }
     },
@@ -11244,7 +11246,7 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "Nebius Group (NBIS) 股價因新的人工智慧合作夥伴擴張而顯得合理",
-      "summary": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級 AI 客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支持。",
+      "summary": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級人工智慧客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支援。",
       "originalTitle": "Nebius Group (NBIS) Stock May Look Reasonable On Fresh AI Partner Expansion",
       "originalSummary": "Nebius Group has ridden a sharp five year climb in its share price, even as recent swings around AI spending and data center funding have turned the sector into a tougher place to read. With Nebius now tightly linked to heavyweight AI clients and partners, the key issue for you is whether the current US$100.11 price is properly supported by the sales the business is generating.",
       "url": "https://uk.finance.yahoo.com/news/nebius-group-nbis-stock-may-210853629.html",
@@ -11261,12 +11263,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級 AI 客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支持。",
+        "event": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級人工智慧客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支援。",
         "numbers": [
           "$100.11"
         ],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級 AI 客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支持。",
+        "stance": "儘管最近圍繞人工智慧支出和資料中心資金的波動使該行業變得更加難以解讀，但 Nebius Group 的股價在過去五年中大幅上漲。由於 Nebius 現在與重量級人工智慧客戶和合作夥伴緊密聯繫，您面臨的關鍵問題是當前 100.11 美元的價格是否能得到業務產生的銷售額的適當支援。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -12557,7 +12559,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "遠距離相干量子通訊網路超越無中繼網路容量限制",
-      "summary": "研究人員展示了一種違反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
+      "summary": "研究人員展示了一種反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
       "originalTitle": "Long-distance coherent quantum communication network surpassing the repeaterless network capacity bound",
       "originalSummary": "Researchers have demonstrated a counterintuitive method for long-distance quantum communication, placing a quantum amplifier midway along a transmission channel",
       "url": "https://www.openaccessgovernment.org/scientists-solve-major-quantum-communication-hurdle/217173/",
@@ -12574,10 +12576,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "研究人員展示了一種違反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
+        "event": "研究人員展示了一種反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
         "numbers": [],
         "why": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "stance": "研究人員展示了一種違反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
+        "stance": "研究人員展示了一種反直覺的長距離量子通訊方法，將量子放大器放置在傳輸通道的中間",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善"
         ],
@@ -12590,7 +12592,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，希捷（STX）股票的公允價值被下調",
-      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
       "originalTitle": "Seagate (STX) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The latest fair value estimate for Seagate Technology Holdings has shifted from US$1,022.75 to US$975.88, pointing to a more restrained view of the stock's upside. Analysts are reworking price targets as they balance enthusiasm around hard disk drive supply conditions, AI related demand and Seagate's product roadmap with concerns about valuation, potential multiple compression and future industry capacity. As you read on, you will see how to track this evolving Seagate story and what to watch...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-gets-fair-100910582.html",
@@ -12606,19 +12608,19 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "numbers": [
           "$1,022.75",
           "$975.88,"
         ],
-        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
-        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
+        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "sourceQuality": "body"
       }
     },
@@ -13978,7 +13980,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通給予樂觀前景，收入和利潤超乎預期",
-      "summary": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
       "originalTitle": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
       "originalSummary": "Broadcom Inc. (AVGO) came out with quarterly earnings of $3.91 per share, beating the Zacks Consensus Estimate of $3.82 per share. This compares to earnings of $1.95 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +2.36%. A quarter ago, it was expected that this chipmaker would post earnings of $3.22 per share when it actually produced earnings of $3.32, delivering a surprise of +3.11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-tops-q4-213502033.html",
@@ -13995,7 +13997,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "numbers": [
           "$3.91",
           "$3.82",
@@ -14003,7 +14005,7 @@
           "$3.22"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "(AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -15342,7 +15344,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "自上次收益報告以來 AST SpaceMobile (ASTS) 下跌 19.3%：能否反彈？",
-      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound?",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -15358,12 +15360,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -19370,7 +19372,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 重申 10 億美元收入目標，預計內部火箭將衛星成本減半",
-      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -19386,13 +19388,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "$1B",
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -19549,7 +19551,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "為什麼 Bloom Energy 股票因 SpaceX 資料中心提案而受到關注",
-      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
       "originalTitle": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
       "originalSummary": "Bloom Energy is at the center of a proposed plan to supply 4.3 GW of fuel cells for a US$24b SpaceX AI data center in Texas, supported by reported quarterly revenue growth of 122% year over year and rising demand from power constrained data centers. The interest around Bloom Energy reflects how its solid oxide fuel cell systems are increasingly viewed as an on-site power option for AI infrastructure, even as analysts highlight cash flow pressures and a sharp forecast cut for capital spending from neocloud customers. We will now look at how Bloom Energy's potential 4.3 GW SpaceX data center deal could influence the broader investment narrative.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
@@ -19567,14 +19569,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
         "numbers": [
           "$24b",
           "122%",
           "4.3 GW"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶資本支出的大幅削減預測。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -24344,7 +24346,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "SK 海力士 (KOSE:A000660) 股票可能因回購和美國工廠計劃而被低估",
-      "summary": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這給其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
+      "summary": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這對其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
       "originalTitle": "SK Hynix (KOSE:A000660) Stock May Be Undervalued On Buyback And US Factory Plan",
       "originalSummary": "SK hynix has delivered huge gains over the past few years, and the question now is whether the current share price lines up with what the business is earning. After such a strong run, the stock's valuation story rests squarely on its profit engine rather than on headlines alone. Over the past 5 years, SK hynix has returned about 1,018%, which puts a lot of pressure on its earnings to justify how far the stock has come. The company's decision to double its daily share buyback and commit to a new US memory plant ties its valuation more closely to the durability of AI driven demand, future profitability and the timing of heavy investment spending. The analysts covering SK hynix have run their own numbers. See what analysts think SK hynix's shares could be worth .",
       "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-121247525.html",
@@ -24360,12 +24362,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這給其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
+        "event": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這對其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
         "numbers": [
           "018%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這給其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
+        "stance": "SK海力士在過去幾年中取得了巨大收益，現在的問題是當前股價是否與業務盈利相符。經過如此強勁的上漲，該股的估值故事完全取決於其利潤引擎，而不僅僅是頭條新聞。在過去 5 年裡，SK 海力士的回報率約為 1,018%，這對其盈利帶來了巨大壓力，無法證明該股的上漲水平。該公司決定將每日股票回購量增加一倍，並致力於在美國建立一家新的內存工廠，使其估值與人工智能驅動的需求的持久性、未來盈利能力和大量投資支出的時機更加緊密地聯繫在一起。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -25862,7 +25864,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Fabrinet 的 2027 年展望：擴大光學製造以滿足人工智慧基礎設施需求",
-      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
       "originalTitle": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 794 %* — a market-crushing outperformance compared to 204 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 5, 2026 .",
       "url": "https://www.fool.com/coverage/moneyball/2026/12/04/fabrinet-s-2027-outlook-scaling-optical-manufacturing-for-ai-infrastructure-demand/",
@@ -25878,13 +25880,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
         "numbers": [
           "794 %",
           "204 %"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回本。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 794%*，與標準普爾 500 指數的 204% 相比，這一表現足以壓倒市場。他們剛剛公佈了他們認為最適合投資者立即購買的 10 隻股票，只要您加入 Stock Advisor，即可購買。 *股票顧問截至 2026 年 12 月 5 日回國。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "供需是否持續，以及價格／毛利是否同步改善",
