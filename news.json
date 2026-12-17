@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 12:39 台灣時間",
+  "updatedAt": "2026-12-17 12:54 台灣時間",
   "historyUpdatedDate": "2026-12-17",
   "historyLastAttemptAt": "2026-12-16T16:02:10.694721+00:00",
   "historyItemCount": 800,
@@ -7,44 +7,87 @@
   "top10Count": 10,
   "items": [
     {
+      "ticker": "CBRS",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "Susquehanna 初評 CBRS，目標價 $150",
+      "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm's bullish coverage for the stock. In a market note, Susquehanna initiated a price target of $150 and a positive rating on shares of Cerebras Systems Inc. (NASDAQ:CBRS)",
+      "originalTitle": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+      "originalSummary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm's bullish coverage for the stock. In a market note, Susquehanna initiated a price target of $150 and a positive rating on shares of Cerebras Systems Inc. (NASDAQ:CBRS), implying a 17.5 percent upside potential from its latest closing price.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html",
+      "ts": "2026-12-17T04:25:29+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": true,
+      "movePct": 17.105625401486655,
+      "detailSource": "yahoo_or_article_metadata",
+      "analystDetails": [
+        {
+          "broker": "Susquehanna",
+          "analyst": "",
+          "rating": "",
+          "action": "初評",
+          "newTarget": "$150",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "CBRS",
+          "targetCompany": "Cerebras Systems"
+        }
+      ],
+      "relatedTickers": [
+        "CBRS"
+      ],
+      "eventType": "新題材",
+      "score": 217.5,
+      "featured": true,
+      "translated": false,
+      "investorBrief": {
+        "event": "被評級公司：Cerebras Systems（CBRS）｜券商：Susquehanna｜動作：初評｜目標價：$150｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$150"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 2
+    },
+    {
       "ticker": "COHR",
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Why Wall Street Is Turning Bullish on Coherent Stock",
-      "summary": "Bank of America, JPMorgan and Piper Sandler have issued bullish recommendations on Coherent, with price targets implying upside of approximately 25% to 49%. Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through",
+      "summary": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch.",
       "originalTitle": "Why Wall Street Is Turning Bullish on Coherent Stock",
-      "originalSummary": "Bank of America, JPMorgan and Piper Sandler have issued bullish recommendations on Coherent, with price targets implying upside of approximately 25% to 49%. Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through fiscal […]",
+      "originalSummary": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-turning-bullish-041019230.html",
       "ts": "2026-12-17T04:10:19+00:00",
       "sourceType": "ticker_feed",
-      "analystPriority": true,
+      "analystPriority": false,
       "movePct": 3.101238106612536,
-      "analystDetails": [],
       "relatedTickers": [
         "COHR"
       ],
       "eventType": "",
-      "score": 201.0,
+      "score": 6.0,
       "featured": true,
       "translated": false,
       "investorBrief": {
-        "event": "Bank of America, JPMorgan and Piper Sandler have issued bullish recommendations on Coherent, with price targets implying upside of approximately 25% to 49%. Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through",
-        "numbers": [
-          "25%",
-          "49%",
-          "85%"
-        ],
-        "why": "券商調整理由：Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through",
-        "stance": "Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through",
+        "event": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch.",
+        "numbers": [],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "Three major brokerages just piled into the same optical networking stock, even as AI spending growth cools. One segment of the business holds nearly all the promised upside, and a hefty cash burn is the catch.",
         "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：Architectural changes within AI infrastructure could drive optical networking growth even as hyperscaler capital expenditure growth moderates. High-speed optical networking products account for approximately 85% of Coherent’s projected incremental revenue through",
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 9
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MU",
@@ -364,7 +407,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 8
     },
     {
       "ticker": "MARKET",
@@ -791,7 +834,7 @@
       ],
       "eventType": "",
       "score": 207.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Broadcom 更新後的公允價值估計已從 521.05 美元調整為 502.07 美元，表明該股的隱含價格目標更加謹慎。這項調整符合分析師的分裂背景，即對博通人工智慧執行和客戶需求的熱情透過對估值、整個行業的多重走勢以及長期競爭和監管問題的更嚴格審查來平衡。當您繼續閱讀時，您將",
@@ -810,7 +853,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 5
     },
     {
       "ticker": "GOOGL",
@@ -1427,6 +1470,36 @@
     {
       "ticker": "MARKET",
       "group": "市場重點",
+      "tag": "利多",
+      "title": "Wall Street Rebounds as Tech Stocks Rally; Gold and Oil Prices",
+      "summary": "",
+      "originalTitle": "Wall Street Rebounds as Tech Stocks Rally; Gold and Oil Prices",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzJucHN2SHNqd1JfZnlZZExHVlRYMW95RFdMbFl6ZU1NWmNfYUllU0ZwclI2Z2NoLUpscU84SUxqMU8teXFqaXd4bnpUQmVGUjhxMzd2cXhRSFA4LWpYR1lITDlGLVRmYWVUQTctN3F6cTJIbm5lelhlQVJ5OHAyYVFwSDhYVkVxY1RfaS1jaTdJdW5MZHBINU44MmdiZ25SVUNDU1N6QVdEbHhSY2xhclgwekVIai1FU0w3ZHAtNTR0bGI3dVVUTExzUlpyTDk2RUxwamNOWQ?oc=5",
+      "ts": "2026-12-17T00:44:21+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
+      "featured": false,
+      "translated": false,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
       "tag": "題材",
       "title": "隨著人工智慧情緒改善，股市收盤大幅走高",
       "summary": "",
@@ -1874,7 +1947,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 5
+      "top10Rank": 6
     },
     {
       "ticker": "CRDO",
@@ -1922,7 +1995,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 7
     },
     {
       "ticker": "AVGO",
@@ -2042,7 +2115,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2
+      "top10Rank": 3
     },
     {
       "ticker": "MU",
@@ -2127,7 +2200,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "TSLA",
@@ -2372,7 +2445,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 10
+      "top10Rank": 9
     },
     {
       "ticker": "MARKET",
@@ -2447,8 +2520,8 @@
         "takeaway": "調整原因：Symbotic stock rating maintained at Buy by DA Davidson on raised EBITDA outlook",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10
     },
     {
       "ticker": "RKLB",
@@ -2573,7 +2646,7 @@
         "ORCL"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 5.2,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2624,7 +2697,7 @@
         "CAT"
       ],
       "eventType": "",
-      "score": 202.5,
+      "score": 175.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2638,8 +2711,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 8
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "ORCL",
@@ -2658,7 +2731,7 @@
         "ORCL"
       ],
       "eventType": "新題材",
-      "score": 19.5,
+      "score": 16.9,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2699,7 +2772,7 @@
         "SPCX"
       ],
       "eventType": "跨公司事件",
-      "score": 34.5,
+      "score": 29.9,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2740,7 +2813,7 @@
         "AVGO"
       ],
       "eventType": "",
-      "score": 12.0,
+      "score": 10.4,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2757,86 +2830,6 @@
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "去年博通一半的收入來自五家客戶，其中包括 SpaceX",
-      "summary": "",
-      "originalTitle": "Half of Broadcom's revenue came from five customers last year—including SpaceX",
-      "originalSummary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing . That growing concentration leaves Broadcom with less room for a setback as it counts on five companies to drive its AI growth. As Broadcom noted, \"The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.\"",
-      "url": "https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-yearincluding-spacex-223556809.html",
-      "ts": "2026-12-16T22:35:56+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.3668341708542697,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "SPCX",
-        "AVGO"
-      ],
-      "eventType": "跨公司事件",
-      "score": 28.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing . That growing concentration leaves Broadcom with less room for a setback as it counts on five companies to drive its AI growth. As Broadcom noted, \"The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.\"",
-        "numbers": [
-          "50%",
-          "40%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "As Broadcom noted, \"The loss of, or significant decrease in demand from, any of our top five end customers could have a material adverse effect on our business, results of operations and financial condition.\"",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "利多",
-      "title": "路透社報道，SpaceX 與博通合作開發客製化人工智慧晶片",
-      "summary": "",
-      "originalTitle": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-      "originalSummary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
-      "ts": "2026-12-16T22:33:11+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.3668341708542697,
-      "relatedTickers": [
-        "SPCX",
-        "NVDA",
-        "AVGO"
-      ],
-      "eventType": "跨公司事件",
-      "score": 39.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
       "top10": false,
