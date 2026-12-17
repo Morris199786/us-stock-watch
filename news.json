@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 23:44 台灣時間",
+  "updatedAt": "2026-12-17 23:48 台灣時間",
   "historyUpdatedDate": "2026-12-17",
   "historyLastAttemptAt": "2026-12-16T16:02:10.694721+00:00",
   "historyItemCount": 800,
@@ -7,24 +7,69 @@
   "top10Count": 10,
   "items": [
     {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "利空",
+      "title": "Wells Fargo 下修 INTC 目標價至 $50",
+      "summary": "",
+      "originalTitle": "Intel (NASDAQ:INTC) Price Target Cut to $50.00 by Analysts at Wells Fargo & Company",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEEwUHM0RE9jNTVjci1CYWUyX1pMLTI5NXF6ZzMyR00tZFpKbXJMb3l2T2E4UEdrcTFwRTBKM0FnMzkyS1Ffa05PVVpTd2xzUFROakZ5alRfYW9sQjY1WUR4TmplcDRHZ3BqYUJCcEt6N1dfajFtWDNsMDlrV3BMMU9iUUhKN2dOUUU2VU5YV1JlMDVNenZYdDdjQmdxeVlHWklhcVlFYWNqREpFVXRoUVRnUWV3cGduZTE4REFxYjhuR3hoaUVWdmxSLUJVZld0UDZZTF9B?oc=5",
+      "ts": "2026-12-17T15:43:17+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Wells Fargo",
+          "analyst": "",
+          "rating": "",
+          "action": "下修",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "INTC",
+          "targetCompany": "Intel"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "",
+      "score": 202.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Intel（INTC）｜券商：Wells Fargo｜動作：下修｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 8
+    },
+    {
       "ticker": "AVGO",
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "馬斯克否認 SpaceX、博通晶片報告；將股票質押至川普帳戶",
       "summary": "Elon Musk denied a Reuters report that SpaceX is developing an in-house, artificial-intelligence chip with Broadcom Inc . Broadcom shares trimmed gains to 0.9% in overnight trading session from about 1.3% before the denial. SpaceX maintained its gain of about 0.7%. Musk’s social media post on X pushed back on the report, which said that the firm plans to produce the chip as early as the middle of 2028 — an effort that could potentially reduce SpaceX’s reliance on Nvidia Corp . It’s possible SpaceX and Broadcom will",
       "originalTitle": "Musk Denies SpaceX, Broadcom Chip Report; Pledges Shares To Trump Accounts",
-      "originalSummary": "Elon Musk denied a Reuters report that SpaceX is developing an in-house, artificial-intelligence chip with Broadcom Inc . Broadcom shares trimmed gains to 0.9% in overnight trading session from about 1.3% before the denial. SpaceX maintained its gain of about 0.7%. Musk’s social media post on X pushed back on the report, which said that the firm plans to produce the chip as early as the middle of 2028 — an effort that could potentially reduce SpaceX’s reliance on Nvidia Corp . It’s possible SpaceX and Broadcom will not have ⁠the chip design ready for fabrication until 2029, according to ... Bloomberg Law provides trusted coverage of current events enhanced with legal analysis. Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world",
-      "url": "https://news.bloomberglaw.com/artificial-intelligence/musk-denies-report-spacex-is-developing-ai-chip-with-broadcom",
+      "originalSummary": "Elon Musk has dismissed a Reuters report about a potential collaboration between SpaceX and Broadcom on AI chips, refuting claims about the companies’ reported plans.On Wednesday, Reuters...",
+      "url": "https://www.thenews.com.pk/latest/1428050-elon-musk-responds-to-reuters-report-linking-spacex-and-broadcom-on-ai-chips",
       "ts": "2026-12-17T15:30:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.145835643783969,
+      "movePct": 5.187423755129195,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
         "AVGO",
-        "SPCX",
-        "NVDA"
+        "SPCX"
       ],
       "eventType": "",
       "score": 25.5,
@@ -32,17 +77,13 @@
       "translated": true,
       "investorBrief": {
         "event": "Elon Musk denied a Reuters report that SpaceX is developing an in-house, artificial-intelligence chip with Broadcom Inc . Broadcom shares trimmed gains to 0.9% in overnight trading session from about 1.3% before the denial. SpaceX maintained its gain of about 0.7%. Musk’s social media post on X pushed back on the report, which said that the firm plans to produce the chip as early as the middle of 2028 — an effort that could potentially reduce SpaceX’s reliance on Nvidia Corp .",
-        "numbers": [
-          "0.9%",
-          "1.3%",
-          "0.7%"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "numbers": [],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "stance": "Musk’s social media post on X pushed back on the report, which said that the firm plans to produce the chip as early as the middle of 2028 — an effort that could potentially reduce SpaceX’s reliance on Nvidia Corp .",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -60,7 +101,7 @@
       "ts": "2026-12-17T15:25:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.387432608291508,
+      "movePct": 4.559397657557174,
       "relatedTickers": [
         "RKLB"
       ],
@@ -99,12 +140,12 @@
       "ts": "2026-12-17T15:25:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.287743850720954,
+      "movePct": 10.13570822731129,
       "relatedTickers": [
         "CRWV"
       ],
       "eventType": "新題材",
-      "score": 19.5,
+      "score": 21.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -135,7 +176,7 @@
       "ts": "2026-12-17T15:19:31+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -177,7 +218,7 @@
       "ts": "2026-12-17T15:19:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -216,13 +257,13 @@
       "ts": "2026-12-17T15:19:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.780723952029932,
+      "movePct": 7.45736604686984,
       "relatedTickers": [
         "AMD",
         "ORCL"
       ],
       "eventType": "",
-      "score": 19.5,
+      "score": 21.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -284,7 +325,7 @@
       "ts": "2026-12-17T15:17:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.445040214477206,
+      "movePct": 8.718498659517437,
       "relatedTickers": [
         "ONDS"
       ],
@@ -311,31 +352,27 @@
       "title": "您應該立即購買 Ciena 股票還是等待？",
       "summary": "Ciena 股價自 6 月初以來已下跌一半以上，儘管週三上漲了約 14%。如果您一直在等待更好的價格，那麼您已經擁有了。但這個價格似乎仍然假設 Ciena 在其購買的零件變得越來越貴的情況下，會保留更多的每一美元銷售。現在是時候了，還是你還早呢？",
       "originalTitle": "Should You Buy Ciena Stock Now Or Wait?",
-      "originalSummary": "Ciena stock has lost more than half its value since early June, even after a jump of about 14% on Wednesday. If you've been waiting for a better price, you have one. But that price still appears to assume that Ciena will keep more of every dollar it sells, at a time when the parts it buys are getting more expensive. So is this the moment, or are you early.",
+      "originalSummary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ciena-stock-now-wait-151644038.html",
       "ts": "2026-12-17T15:16:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.192054971011384,
+      "movePct": 5.185741893923135,
       "relatedTickers": [
         "CIEN"
       ],
       "eventType": "",
-      "score": 10.5,
+      "score": 16.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "Ciena 股價自 6 月初以來已下跌一半以上，儘管週三上漲了約 14%。如果您一直在等待更好的價格，那麼您已經擁有了。但這個價格似乎仍然假設 Ciena 在其購買的零件變得越來越貴的情況下，會保留更多的每一美元銷售。現在是時候了，還是你還早呢？",
-        "numbers": [
-          "14%"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "Ciena 股價自 6 月初以來已下跌一半以上，儘管週三上漲了約 14%。如果您一直在等待更好的價格，那麼您已經擁有了。但這個價格似乎仍然假設 Ciena 在其購買的零件變得越來越貴的情況下，會保留更多的每一美元銷售。現在是時候了，還是你還早呢？",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -386,8 +423,8 @@
         "takeaway": "調整原因：富國銀行維持 Lam Research 評級為“增持”，並將目標價從 355 美元下調至 215 美元",
         "sourceQuality": "analyst_structured"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10
     },
     {
       "ticker": "NET",
@@ -401,7 +438,7 @@
       "ts": "2026-12-17T15:13:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.327049439040496,
+      "movePct": 2.026785458093028,
       "analystDetails": [],
       "relatedTickers": [
         "NET",
@@ -442,7 +479,7 @@
       "ts": "2026-12-17T15:13:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.990353916174148,
+      "movePct": 2.054615854901165,
       "relatedTickers": [
         "SPCX"
       ],
@@ -480,7 +517,7 @@
       "ts": "2026-12-17T15:13:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.834196891191714,
+      "movePct": 8.98445595854922,
       "relatedTickers": [
         "MXL"
       ],
@@ -515,7 +552,7 @@
       "ts": "2026-12-17T15:13:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 5.693421990026137,
+      "movePct": 6.019947755877464,
       "analystDetails": [],
       "relatedTickers": [
         "NXPI"
@@ -539,7 +576,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 6
     },
     {
       "ticker": "KLAC",
@@ -602,7 +639,7 @@
       "ts": "2026-12-17T15:12:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.145835643783969,
+      "movePct": 5.187423755129195,
       "relatedTickers": [
         "AVGO"
       ],
@@ -676,26 +713,26 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "福特、通用汽車和特斯拉股票可能獲得中國汽車 16 年的保護",
-      "summary": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
+      "summary": "",
       "originalTitle": "Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars",
       "originalSummary": "The Senate just voted unanimously to wall off Chinese carmakers for years, yet one Detroit automaker may gain far more than its rivals. Before the House votes again, one price line decides whether the shield even matters.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ford-gm-tesla-stock-could-150816498.html",
       "ts": "2026-12-17T15:08:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.6445153482231207,
+      "movePct": 3.732533832104745,
       "relatedTickers": [
         "TSLA"
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
+        "event": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過其競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
+        "stance": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過其競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -766,7 +803,7 @@
       "ts": "2026-12-17T15:02:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.245457495133035,
+      "movePct": 8.484831278390658,
       "relatedTickers": [
         "NVDA"
       ],
@@ -884,7 +921,7 @@
         "sourceQuality": "headline_only"
       },
       "top10": true,
-      "top10Rank": 10
+      "top10Rank": 9
     },
     {
       "ticker": "MU",
@@ -898,7 +935,7 @@
       "ts": "2026-12-17T14:56:39+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [
         {
@@ -973,7 +1010,7 @@
       "ts": "2026-12-17T14:55:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "relatedTickers": [
         "MU"
       ],
@@ -1011,7 +1048,7 @@
       "ts": "2026-12-17T14:53:42+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4466835586918876,
+      "movePct": 3.7332165099812853,
       "relatedTickers": [
         "MSFT",
         "ORCL"
@@ -1049,7 +1086,7 @@
       "ts": "2026-12-17T14:53:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.9856470622944054,
+      "movePct": 3.0667787759437237,
       "relatedTickers": [
         "META"
       ],
@@ -1126,7 +1163,7 @@
       "ts": "2026-12-17T14:52:47+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.93548387096774,
+      "movePct": 6.827956989247319,
       "relatedTickers": [
         "OKLO"
       ],
@@ -1162,7 +1199,7 @@
       "ts": "2026-12-17T14:52:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.18550502142902214,
+      "movePct": 0.6716561120706066,
       "relatedTickers": [
         "CRM"
       ],
@@ -1199,12 +1236,12 @@
       "ts": "2026-12-17T14:48:14+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.984962406015047,
+      "movePct": 4.062819548872176,
       "relatedTickers": [
         "GOOGL"
       ],
       "eventType": "",
-      "score": 12.0,
+      "score": 16.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1237,7 +1274,7 @@
       "ts": "2026-12-17T14:47:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1277,7 +1314,7 @@
       "ts": "2026-12-17T14:47:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.448841276781822,
+      "movePct": 3.5745518146042876,
       "relatedTickers": [
         "PLTR"
       ],
@@ -1313,7 +1350,7 @@
       "ts": "2026-12-17T14:46:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "relatedTickers": [
         "MU",
         "WOLF"
@@ -1353,7 +1390,7 @@
       "ts": "2026-12-17T14:46:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.18896220755849,
+      "movePct": 5.323935212957398,
       "relatedTickers": [
         "TSM"
       ],
@@ -1374,6 +1411,101 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRM",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "Citigroup 調整 CRM 目標價至 $198",
+      "summary": "",
+      "originalTitle": "Citigroup cuts Salesforce price target to $198, keeps neutral rating",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3ZNWDdqMjJFa1BvRnZpM3JxODFlTHJzNWlvMnFyVlpZT1VJZDFvTEZyTGNsVGxiV25GY0trNVFkR012dVJDS1Q0dUpPc211ZWhNRmlhVkJ6aGlBd1pTZnVYZHZoN01VWEpFLUcyNGFWVTcyMERlWTRBS2ZGb21OczV6MFc5NXU0MENOSVlJVXZGaWVnYmEtdG9NcjFpOG9XUGZTRUlFSzltYlFHVVhLeTg2ZU5rRXM4RFBMenhHODZxRi16OXc?oc=5",
+      "ts": "2026-12-17T14:45:44+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Citigroup",
+          "analyst": "",
+          "rating": "neutral",
+          "action": "",
+          "newTarget": "$198",
+          "oldTarget": "",
+          "reason": "花旗集團將 Salesforce 目標價下調至 198 美元，維持中立評級",
+          "reasonConfidence": "medium",
+          "targetTicker": "CRM",
+          "targetCompany": "Salesforce"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "CRM"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Salesforce（CRM）｜券商：Citigroup｜評等：neutral｜目標價：$198｜調整原因：花旗集團將 Salesforce 目標價下調至 198 美元，維持中立評級",
+        "numbers": [
+          "$198"
+        ],
+        "why": "調整原因：花旗集團將 Salesforce 目標價下調至 198 美元，維持中立評級",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：花旗集團將 Salesforce 目標價下調至 198 美元，維持中立評級",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "SNDK",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "Evercore ISI 調整 SNDK 目標價至 $175，維持 Outperform",
+      "summary": "",
+      "originalTitle": "Evercore ISI maintains Outperform on SanDisk, cuts target to $175",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUVJVWNMMFlQSXhWMG5wWEpKcTBvanAyXzR6RExHNkVtdXh4Zm5wZDVCQ3MybW5ucFY1VVh6VGU4b0xIWGhCa3Q5Ukd4d1NPWW95ckpGWXJkbkNFR1JoNVA1eVJnVGh6S21JcEtfRzNIaEhRQ1VWSThpSTIyb3hYSTgtaFc1endIeHpGTEFGa0dvUXVVWUJJWVQ1WjhncURtLUhIdUpyYWdnVktaMXFiSmhwT3o?oc=5",
+      "ts": "2026-12-17T14:45:18+00:00",
+      "sourceType": "broker_priority_scan",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Evercore ISI",
+          "analyst": "",
+          "rating": "Outperform",
+          "action": "重申",
+          "newTarget": "$175",
+          "oldTarget": "",
+          "reason": "Evercore ISI 維持 SanDisk 跑贏大盤的評級，將目標下調至 175 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "SNDK",
+          "targetCompany": "Sandisk"
+        }
+      ],
+      "relatedTickers": [
+        "SNDK"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Sandisk（SNDK）｜券商：Evercore ISI｜動作：重申｜評等：Outperform｜目標價：$175｜調整原因：Evercore ISI 維持 SanDisk 跑贏大盤的評級，將目標下調至 175 美元",
+        "numbers": [
+          "$175"
+        ],
+        "why": "調整原因：Evercore ISI 維持 SanDisk 跑贏大盤的評級，將目標下調至 175 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：Evercore ISI 維持 SanDisk 跑贏大盤的評級，將目標下調至 175 美元",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "KTOS",
       "group": "太空／國防／無人系統",
       "tag": "題材",
@@ -1385,7 +1517,7 @@
       "ts": "2026-12-17T14:43:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.823660006343153,
+      "movePct": 1.6175071360608806,
       "relatedTickers": [
         "KTOS",
         "ONDS"
@@ -1452,7 +1584,7 @@
       "ts": "2026-12-17T14:37:38+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.893170650913726,
+      "movePct": 5.650637663556579,
       "relatedTickers": [
         "VRT",
         "BE",
@@ -1699,7 +1831,7 @@
       "ts": "2026-12-17T14:32:43+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.327049439040496,
+      "movePct": 2.026785458093028,
       "relatedTickers": [
         "NET",
         "SNOW"
@@ -1803,6 +1935,39 @@
       "top10Rank": null
     },
     {
+      "ticker": "CRDO",
+      "group": "高速傳輸",
+      "tag": "題材",
+      "title": "Credo 與 Astera Labs：哪隻人工智慧連結股票更有上漲空間？",
+      "summary": "",
+      "originalTitle": "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?",
+      "originalSummary": "CRDO's optical ambitions meet ALAB's surging switch sales. Which AI connectivity stock offers the stronger investment case?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/credo-vs-astera-labs-ai-143100733.html",
+      "ts": "2026-12-17T14:31:00+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 10.54733887509447,
+      "relatedTickers": [
+        "CRDO",
+        "ALAB"
+      ],
+      "eventType": "",
+      "score": 22.5,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "TSLA",
       "group": "EV／AI／機器人",
       "tag": "題材",
@@ -1814,7 +1979,7 @@
       "ts": "2026-12-17T14:30:55+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.6445153482231207,
+      "movePct": 3.732533832104745,
       "relatedTickers": [
         "TSLA"
       ],
@@ -1848,7 +2013,7 @@
       "ts": "2026-12-17T14:30:48+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.990353916174148,
+      "movePct": 2.054615854901165,
       "relatedTickers": [
         "SPCX",
         "GOOGL"
@@ -1885,7 +2050,7 @@
       "ts": "2026-12-17T14:30:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4466835586918876,
+      "movePct": 3.7332165099812853,
       "relatedTickers": [
         "MSFT"
       ],
@@ -1953,7 +2118,7 @@
       "ts": "2026-12-17T14:26:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.802479452225648,
+      "movePct": 2.9795831826288754,
       "analystDetails": [
         {
           "broker": "Wells Fargo",
@@ -1987,7 +2152,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 7
     },
     {
       "ticker": "TSLA",
@@ -2001,7 +2166,7 @@
       "ts": "2026-12-17T14:25:24+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.6445153482231207,
+      "movePct": 3.732533832104745,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2146,7 +2311,7 @@
       "ts": "2026-12-17T14:20:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4466835586918876,
+      "movePct": 3.7332165099812853,
       "relatedTickers": [
         "MSFT"
       ],
@@ -2183,7 +2348,7 @@
       "ts": "2026-12-17T14:20:31+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.6445153482231207,
+      "movePct": 3.732533832104745,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2219,7 +2384,7 @@
       "ts": "2026-12-17T14:18:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.2082783970594164,
+      "movePct": 3.156338647169288,
       "relatedTickers": [
         "AMZN"
       ],
@@ -2322,7 +2487,7 @@
       "ts": "2026-12-17T14:17:09+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.445040214477206,
+      "movePct": 8.718498659517437,
       "relatedTickers": [
         "ONDS"
       ],
@@ -2361,7 +2526,7 @@
       "ts": "2026-12-17T14:16:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.4466835586918876,
+      "movePct": 3.7332165099812853,
       "relatedTickers": [
         "MSFT"
       ],
@@ -2521,7 +2686,7 @@
       "ts": "2026-12-17T14:12:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.677382726563063,
+      "movePct": 5.9293165850542895,
       "relatedTickers": [
         "KLAC"
       ],
@@ -2553,7 +2718,7 @@
       "ts": "2026-12-17T14:09:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.9856470622944054,
+      "movePct": 3.0667787759437237,
       "relatedTickers": [
         "META",
         "CRM"
@@ -2625,7 +2790,7 @@
       "ts": "2026-12-17T14:08:07+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 6.561043802423128,
+      "movePct": 6.877912395153785,
       "analystDetails": [
         {
           "broker": "Bank of America",
@@ -2660,7 +2825,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 6
+      "top10Rank": 5
     },
     {
       "ticker": "MU",
@@ -2706,14 +2871,14 @@
       "ts": "2026-12-17T14:06:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.780723952029932,
+      "movePct": 7.45736604686984,
       "relatedTickers": [
         "AMD",
         "GOOGL",
         "AVGO"
       ],
       "eventType": "",
-      "score": 16.5,
+      "score": 18.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2871,161 +3036,6 @@
         "watch": [],
         "takeaway": "調整原因：摩根士丹利維持 Salesforce 的同等權重評級，將目標股價從 235 美元下調至 185 美元",
         "sourceQuality": "analyst_structured"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "DELL",
-      "group": "AI Server／資料中心硬體",
-      "tag": "題材",
-      "title": "SMCI 與戴爾：哪種人工智慧基礎設施股票更安全？",
-      "summary": "",
-      "originalTitle": "SMCI vs. DELL: Which AI Infrastructure Stock is a Safer Bet?",
-      "originalSummary": "Super Micro Computer and Dell Technologies are gaining from rising AI demand. How do DELL's AI backlog and SMCI's push into modular data centers stack up?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/smci-vs-dell-ai-infrastructure-140300611.html",
-      "ts": "2026-12-17T14:03:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 7.316392934614191,
-      "relatedTickers": [
-        "DELL"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "隨著人工智慧支出的瘋狂，馬斯克 (Elon Musk) 的 SpaceX 面臨 4000 億美元的債務大山",
-      "summary": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. SpaceX outlined $164 billion in projected investment across four U.S. supercomputer campuses, including planned expansions in Arizona and Texas, with the company estimating the projects will create thousands of additional jobs. The company says the campuses will generate $1.6 billion in tax contributions and fund local infrastructure, including $3.6 billion in Arizona grid upgrades and a large battery-storage system",
-      "originalTitle": "Elon Musk's SpaceX faces a $400 billion debt mountain as AI spending goes wild",
-      "originalSummary": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. SpaceX outlined $164 billion in projected investment across four U.S. supercomputer campuses, including planned expansions in Arizona and Texas, with the company estimating the projects will create thousands of additional jobs. The company says the campuses will generate $1.6 billion in tax contributions and fund local infrastructure, including $3.6 billion in Arizona grid upgrades and a large battery-storage system. SpaceX also projects electricity costs for some Arizona cooperative customers could fall by 10% to 40% as AI data-center power demand grows. Sponsored: Have $1M+ in Investments? Match With a Financial Advisor for Free to Review Your AI and Technology Holdings as Data Center Spending Reshapes the Market.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
-      "ts": "2026-12-17T14:00:25+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": true,
-      "movePct": 1.990353916174148,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "SPCX"
-      ],
-      "eventType": "",
-      "score": 205.5,
-      "featured": false,
-      "translated": true,
-      "analystDetails": [],
-      "investorBrief": {
-        "event": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. SpaceX outlined $164 billion in projected investment across four U.S. supercomputer campuses, including planned expansions in Arizona and Texas, with the company estimating the projects will create thousands of additional jobs. The company says the campuses will generate $1.6 billion in tax contributions and fund local infrastructure, including $3.6 billion in Arizona grid upgrades and a large battery-storage system",
-        "numbers": [
-          "$400 billion",
-          "$164 billion",
-          "$1.6 billion",
-          "$3.6 billion"
-        ],
-        "why": "券商調整理由：Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-        "stance": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "合作金額、出貨時程與實際營收貢獻",
-          "供需是否持續，以及價格／毛利是否同步改善"
-        ],
-        "takeaway": "券商調整理由：Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-        "sourceQuality": "body"
-      },
-      "top10": true,
-      "top10Rank": 9
-    },
-    {
-      "ticker": "MSFT",
-      "group": "CSP",
-      "tag": "利空",
-      "title": "華爾街週四派息最多的股票：微軟、富國銀行、德文能源等",
-      "summary": "摩根士丹利將微軟（納斯達克股票代碼：MSFT）評為其大型軟體首選公司。這是周四最看漲的股息股票電話。摩根大通將 M&T Bank (NYSE:MTB) 的評級下調至減持，這是最悲觀的。摩根大通也升級了富國銀行 (NYSE:WFC) 的評級，並下調了 W. P. Carey (NYSE:WPC) 的評級。花旗下調了 Devon Energy (NYSE:DVN) 的評級，Keefe Bruyette 升級了 Blue Owl Capital Corp. (NYSE:OBDC)，美國銀行 [...]",
-      "originalTitle": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
-      "originalSummary": "Morgan Stanley named Microsoft its large cap software Top Pick, while JPMorgan downgraded M&T Bank to Underweight in Thursday's most bearish call. Citi downgraded Devon Energy, and Keefe Bruyette upgraded Blue Owl Capital, which yields 12% and tops the eight stocks. JPMorgan upgraded Wells Fargo while cutting M&T, splitting on banks the same day, and every new target sits above Wednesday's close. Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Microsoft didn't make the cut. Enter your email to see the names that beat MSFT. The report is free. Enter your email and see if any of your stocks made the cut.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/thursday-biggest-dividend-stock-calls-135913406.html",
-      "ts": "2026-12-17T13:59:13+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": true,
-      "movePct": 3.5425892159416383,
-      "detailSource": "yahoo_or_article_metadata",
-      "analystDetails": [
-        {
-          "broker": "JPMorgan",
-          "analyst": "",
-          "rating": "Underweight",
-          "action": "",
-          "newTarget": "",
-          "oldTarget": "",
-          "reason": "",
-          "reasonConfidence": "none",
-          "targetTicker": "MSFT",
-          "targetCompany": "Microsoft"
-        }
-      ],
-      "relatedTickers": [
-        "MSFT"
-      ],
-      "eventType": "",
-      "score": 211.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Microsoft（MSFT）｜券商：JPMorgan｜評等：Underweight｜調整原因：來源未提供具體理由",
-        "numbers": [],
-        "why": "調整原因：來源未提供具體調整理由",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：來源未提供具體調整理由",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 5
-    },
-    {
-      "ticker": "OKLO",
-      "group": "核能／鈾",
-      "tag": "題材",
-      "title": "人工智慧推動能源需求，2027 年值得關注的 3 檔核電股",
-      "summary": "",
-      "originalTitle": "3 Nuclear Power Stocks to Watch in 2027 as AI Drives Energy Demand",
-      "originalSummary": "CEG, CCJ and OKLO offer different ways to tap nuclear power demand as AI expands, from existing plants and uranium supply to advanced reactors.",
-      "url": "https://finance.yahoo.com/energy/articles/3-nuclear-power-stocks-watch-135900896.html",
-      "ts": "2026-12-17T13:59:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 6.93548387096774,
-      "relatedTickers": [
-        "OKLO"
-      ],
-      "eventType": "",
-      "score": 10.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
