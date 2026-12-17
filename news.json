@@ -1,11 +1,59 @@
 {
-  "updatedAt": "2026-12-18 00:25 台灣時間",
+  "updatedAt": "2026-12-18 00:31 台灣時間",
   "historyUpdatedDate": "2026-12-18",
   "historyLastAttemptAt": "2026-12-17T16:02:53.534093+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-17",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "Wells Fargo 調整 INTC 目標價至 $50",
+      "summary": "一位華爾街分析師剛剛大幅下調了英特爾的目標，但該股卻對此不以為然。真實的故事可能存在於日本設備製造商的機器中，並且是阻礙整個人工智慧晶片繁榮的瓶頸。",
+      "originalTitle": "Intel rose 6% after a report on Toray packaging machines, despite Wells Fargo cutting its price target to $50.",
+      "originalSummary": "A Wall Street analyst just slashed its Intel target, yet the stock shrugged it off. The real story may sit in a Japanese equipment maker's machines and a bottleneck choking the entire AI chip boom.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-climbs-6-nikkei-report-160246456.html",
+      "ts": "2026-12-17T16:25:31+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "detailSource": "ticker_feed_match",
+      "analystDetails": [
+        {
+          "broker": "Wells Fargo",
+          "analyst": "",
+          "rating": "",
+          "action": "",
+          "newTarget": "$50",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "INTC",
+          "targetCompany": "Intel"
+        }
+      ],
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Intel（INTC）｜券商：Wells Fargo｜目標價：$50｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$50"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
     {
       "ticker": "META",
       "group": "CSP",
@@ -42,6 +90,107 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "隨著使用成本上升，Meta 將引入員工人工智慧預算",
+      "summary": "",
+      "originalTitle": "Meta to Introduce Employee AI Budgets as Usage Costs Climb",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmdYUm1IamNOWDlfa3NjT0ZzcTRSeERtX01YZENQRG1TdFJiMzJ1QnB2cGFGQXBiUHpnU1pYWE1mUnpqdDR5dDMtU2I1QmlaUVpWVTV5MXBmdmZaeTZJZkhKRS1qTTh0QjNYRDJWSlpLRzVYbVFoZk1uQlYtSVJ2Y0d1alRKZmJRM2dhUGpGWU1waUFyVWU0dnFIRHdmZE52LWw1VjdCaVBFTUZ2aDNZaDRqR0tuM00?oc=5",
+      "ts": "2026-12-17T16:16:49+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 15.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "CIEN",
+      "group": "光通訊／網通",
+      "tag": "題材",
+      "title": "Susquehanna 預計 Cerebras 股價為 150 美元，Ciena 股價為 350 美元",
+      "summary": "Susquehanna just called Cerebras a buy, yet its target sits far below what IPO buyers paid. Meanwhile Ciena shook off an ugly earnings drop. Which AI infrastructure bet carries the heavier execution risk, and why does one analyst stay cautious?",
+      "originalTitle": "Susquehanna Sees Cerebras Stock at $150 and Ciena at $350",
+      "originalSummary": "Susquehanna just called Cerebras a buy, yet its target sits far below what IPO buyers paid. Meanwhile Ciena shook off an ugly earnings drop. Which AI infrastructure bet carries the heavier execution risk, and why does one analyst stay cautious?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-sees-cerebras-stock-150-161244152.html",
+      "ts": "2026-12-17T16:12:44+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 5.761935437692345,
+      "relatedTickers": [
+        "CIEN"
+      ],
+      "eventType": "",
+      "score": 16.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Susquehanna just called Cerebras a buy, yet its target sits far below what IPO buyers paid. Meanwhile Ciena shook off an ugly earnings drop. Which AI infrastructure bet carries the heavier execution risk, and why does one analyst stay cautious?",
+        "numbers": [
+          "$150",
+          "$350"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Susquehanna just called Cerebras a buy, yet its target sits far below what IPO buyers paid. Meanwhile Ciena shook off an ugly earnings drop.",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "除美光股票外，3檔值得關注的人工智慧記憶體股票",
+      "summary": "隨著科技巨頭投入數百億美元用於資料中心、晶片和高頻寬內存，人工智慧硬體支出突然重新成為人們關注的焦點，將美光等供應商拉入有關本週期下一階段的每一次討論。投資人不想錯過資金可以悄悄聚集的地方。本文將介紹 3 隻與人工智慧記憶相關的股票，並解釋為什麼每隻股票都值得仔細研究",
+      "originalTitle": "3 AI Memory Stocks To Watch Beyond Micron Stock",
+      "originalSummary": "AI hardware spending is suddenly back in the spotlight as tech giants commit tens of billions to data centers, chips, and high-bandwidth memory, pulling suppliers like Micron into every conversation about the next leg of this cycle. Investors do not want to miss where that capital could quietly pool. This article walks through 3 stocks exposed to that AI memory story and explains why each might deserve a closer look right now. The three stocks covered below are just a sample, and the wider AI...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-memory-stocks-watch-160919779.html",
+      "ts": "2026-12-17T16:09:19+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 4.097706381970334,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "隨著科技巨頭投入數百億美元用於資料中心、晶片和高頻寬內存，人工智慧硬體支出突然重新成為人們關注的焦點，將美光等供應商拉入有關本週期下一階段的每一次討論。投資人不想錯過資金可以悄悄聚集的地方。本文將介紹 3 隻與人工智慧記憶相關的股票，並解釋為什麼每隻股票都值得仔細研究",
+        "numbers": [],
+        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "stance": "隨著科技巨頭投入數百億美元用於資料中心、晶片和高頻寬內存，人工智慧硬體支出突然重新成為人們關注的焦點，將美光等供應商拉入有關本週期下一階段的每一次討論。投資人不想錯過資金可以悄悄聚集的地方。本文將介紹 3 隻與人工智慧記憶相關的股票，並解釋為什麼每隻股票都值得仔細研究",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "RKLB",
       "group": "太空／國防／無人系統",
       "tag": "題材",
@@ -53,7 +202,7 @@
       "ts": "2026-12-17T16:08:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.954452500464779,
+      "movePct": 5.112474437627812,
       "relatedTickers": [
         "RKLB"
       ],
@@ -76,6 +225,148 @@
       "top10Rank": null
     },
     {
+      "ticker": "FN",
+      "group": "光通訊／網通",
+      "tag": "題材",
+      "title": "Fabrinet (FN) 股價五年上漲 208% 後看來較為合理",
+      "summary": "Fabrinet 为股东带来了强大的长期利益，这让今天的一个简单问题得到了新的关注。目前的股價是否受到企業預期隨著時間的推移所產生的現金流的支撐，或者市場的走勢是否超出了其基本經濟學所證明的合理範圍？过去 5 年里，该股的回报率为 207.7%，这就提出了这样的收益是否与实际收益相符的问题：",
+      "originalTitle": "Fabrinet (FN) Stock Seems Reasonable Following Its 208% Five Year Run",
+      "originalSummary": "Fabrinet has delivered a powerful long run for shareholders, which puts fresh attention on a simple question for today. Is the current share price supported by the cash flows the business is expected to generate over time, or has the market moved ahead of what its underlying economics can justify? Over the past 5 years the stock has returned 207.7%, which raises the issue of whether that kind of gain is aligned with the cash the business can produce. The company’s value hinges on how...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fabrinet-fn-stock-seems-reasonable-160819282.html",
+      "ts": "2026-12-17T16:08:19+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 7.85738004316785,
+      "relatedTickers": [
+        "FN"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "Fabrinet 为股东带来了强大的长期利益，这让今天的一个简单问题得到了新的关注。目前的股價是否受到企業預期隨著時間的推移所產生的現金流的支撐，或者市場的走勢是否超出了其基本經濟學所證明的合理範圍？过去 5 年里，该股的回报率为 207.7%，这就提出了这样的收益是否与实际收益相符的问题：",
+        "numbers": [
+          "208%",
+          "207.7%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "Fabrinet 为股东带来了强大的长期利益，这让今天的一个简单问题得到了新的关注。目前的股價是否受到企業預期隨著時間的推移所產生的現金流的支撐，或者市場的走勢是否超出了其基本經濟學所證明的合理範圍？过去 5 年里，该股的回报率为 207.7%，这就提出了这样的收益是否与实际收益相符的问题：",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "ONDS",
+      "group": "太空／國防／無人系統",
+      "tag": "題材",
+      "title": "儘管有新的人工智慧平台新聞，Ondas (ONDS) 股票可能已完全定價",
+      "summary": "儘管 Ondas 股價近幾個月大幅回落，但 Ondas 的股價在過去三年中仍實現了 213.4% 的強勁上漲，這給關心基本面的投資者提出了一個直截了當的問題。公司目前的獲利是否足以支持市場對目前業務的估值，或者情緒是否超出了損益表所能證明的合理程度？ 213.4% 轉移",
+      "originalTitle": "Ondas (ONDS) Stock May Be Fully Priced Despite Fresh AI Platform News",
+      "originalSummary": "Ondas has delivered a very strong 213.4% share price gain over the past three years, even as the stock has retreated sharply in recent months, which raises a straightforward question for investors who care about fundamentals. Are the company’s current earnings enough to support where the market is valuing the business today, or is sentiment running ahead of what the income statement can justify? The 213.4% move over three years puts a lot of weight on whether Ondas’ earnings profile can...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-onds-stock-may-fully-160747938.html",
+      "ts": "2026-12-17T16:07:47+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 8.176943699731897,
+      "relatedTickers": [
+        "ONDS"
+      ],
+      "eventType": "",
+      "score": 18.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "儘管 Ondas 股價近幾個月大幅回落，但 Ondas 的股價在過去三年中仍實現了 213.4% 的強勁上漲，這給關心基本面的投資者提出了一個直截了當的問題。公司目前的獲利是否足以支持市場對目前業務的估值，或者情緒是否超出了損益表所能證明的合理程度？ 213.4% 轉移",
+        "numbers": [
+          "213.4%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "儘管 Ondas 股價近幾個月大幅回落，但 Ondas 的股價在過去三年中仍實現了 213.4% 的強勁上漲，這給關心基本面的投資者提出了一個直截了當的問題。公司目前的獲利是否足以支持市場對目前業務的估值，或者情緒是否超出了損益表所能證明的合理程度？ 213.4% 轉移",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "ASML",
+      "group": "半導體設備／測試",
+      "tag": "題材",
+      "title": "中國銷售限制後，ASML (NasdaqGS:ASML) 股價可能被高估 27%",
+      "summary": "過去幾年，阿斯麥控股公司取得了強勁的收益，該股仍在對其中國銷售限制的新消息做出反應。這向投資人提出了一個直截了當的問題：該業務所能產生的現金能在多大程度上支撐其當前價格。過去3年，ASML控股的報酬率約為85.9%，這很大程度取決於其基礎現金流是否穩定",
+      "originalTitle": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
+      "originalSummary": "ASML Holding has delivered powerful gains over the past few years, and the stock is still reacting to fresh headlines around restrictions on its China sales. That raises a straightforward question for investors about how far its current price is supported by the cash the business can generate. Over the past 3 years, ASML Holding has returned about 85.9%, which puts a lot of weight on whether the underlying cash flows can justify that kind of share price climb. Recent debate around the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-nasdaqgs-asml-stock-could-160744471.html",
+      "ts": "2026-12-17T16:07:44+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 4.968182570366908,
+      "relatedTickers": [
+        "ASML"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "過去幾年，阿斯麥控股公司取得了強勁的收益，該股仍在對其中國銷售限制的新消息做出反應。這向投資人提出了一個直截了當的問題：該業務所能產生的現金能在多大程度上支撐其當前價格。過去3年，ASML控股的報酬率約為85.9%，這很大程度取決於其基礎現金流是否穩定",
+        "numbers": [
+          "27%",
+          "85.9%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "過去幾年，阿斯麥控股公司取得了強勁的收益，該股仍在對其中國銷售限制的新消息做出反應。這向投資人提出了一個直截了當的問題：該業務所能產生的現金能在多大程度上支撐其當前價格。過去3年，ASML控股的報酬率約為85.9%，這很大程度取決於其基礎現金流是否穩定",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "TSM",
+      "group": "晶圓代工／封測／EMS",
+      "tag": "題材",
+      "title": "耗資 226 億美元的德州 2 奈米晶圓廠計畫後，台積電股價上漲 4.72%",
+      "summary": "隨著人工智慧需求推動產能更接近美國客戶，該鑄造廠在美國的第三個工廠已經觸發了設備訂單。",
+      "originalTitle": "TSMC Stocks Rise 4.72% After $22.6 Billion Texas 2-Nanometer Fab Plan",
+      "originalSummary": "The foundry's third U.S. site has already triggered equipment orders as AI demand pushes capacity closer to American customers.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-rise-4-72-160515407.html",
+      "ts": "2026-12-17T16:05:15+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 6.069286142771446,
+      "relatedTickers": [
+        "TSM"
+      ],
+      "eventType": "",
+      "score": 10.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "GOOGL",
       "group": "CSP",
       "tag": "題材",
@@ -87,7 +378,7 @@
       "ts": "2026-12-17T16:05:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.8872180451127845,
+      "movePct": 4.543270676691735,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -110,16 +401,16 @@
     {
       "ticker": "INTC",
       "group": "CPU 概念股",
-      "tag": "利空",
-      "title": "Wells Fargo 下修 INTC 目標價至 $50",
+      "tag": "題材",
+      "title": "Wells Fargo 調整 INTC 目標價至 $50",
       "summary": "A report on a Japanese packaging partnership is lifting Intel (NASDAQ:INTC) stock despite a fresh Wall Street price target cut. Intel stock is up $57.13 in early trading, rising 6%. The chipmaker's shares are up 55% year to date (YTD). In Q3 2026, Intel's Data Center and AI segment revenue rose 78% year over year […]",
       "originalTitle": "Intel Climbs 6% on a Nikkei Report of a Toray Chip Packaging Deal, Despite Wells Fargo Cutting Its Price Target to $50",
-      "originalSummary": "A report on a Japanese packaging partnership is lifting Intel (NASDAQ:INTC) stock despite a fresh Wall Street price target cut. Intel stock is up $57.13 in early trading, rising 6%. The chipmaker's shares are up 55% year to date (YTD). In Q3 2026, Intel's Data Center and AI segment revenue rose 78% year over year […]",
+      "originalSummary": "A Wall Street analyst just slashed its Intel target, yet the stock shrugged it off. The real story may sit in a Japanese equipment maker's machines and a bottleneck choking the entire AI chip boom.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/intel-climbs-6-nikkei-report-160246456.html",
       "ts": "2026-12-17T16:02:46+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 7.446411929170549,
+      "movePct": 8.154706430568503,
       "analystDetails": [
         {
           "broker": "Wells Fargo",
@@ -128,8 +419,8 @@
           "action": "",
           "newTarget": "$50",
           "oldTarget": "",
-          "reason": "2026 年第三季度，英特爾資料中心和人工智慧部門營收年增 78% […]",
-          "reasonConfidence": "medium",
+          "reason": "",
+          "reasonConfidence": "none",
           "targetTicker": "INTC",
           "targetCompany": "Intel"
         }
@@ -138,22 +429,22 @@
         "INTC"
       ],
       "eventType": "",
-      "score": 217.5,
+      "score": 207.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
-        "event": "被評級公司：Intel（INTC）｜券商：Wells Fargo｜目標價：$50｜調整原因：2026 年第三季度，英特爾資料中心和人工智慧部門營收年增 78% […]",
+        "event": "被評級公司：Intel（INTC）｜券商：Wells Fargo｜目標價：$50｜調整原因：來源未提供具體理由",
         "numbers": [
           "$50"
         ],
-        "why": "調整原因：2026 年第三季度，英特爾資料中心和人工智慧部門營收年增 78% […]",
+        "why": "調整原因：來源未提供具體調整理由",
         "stance": "",
         "watch": [],
-        "takeaway": "調整原因：2026 年第三季度，英特爾資料中心和人工智慧部門營收年增 78% […]",
+        "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "MARKET",
@@ -197,12 +488,12 @@
       "ts": "2026-12-17T16:00:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.8102246224073655,
+      "movePct": 4.097706381970334,
       "relatedTickers": [
         "MU"
       ],
       "eventType": "新題材",
-      "score": 19.5,
+      "score": 24.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -231,7 +522,7 @@
       "ts": "2026-12-17T16:00:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.65860352777574,
+      "movePct": 4.669545487813798,
       "relatedTickers": [
         "TXN"
       ],
@@ -319,7 +610,7 @@
       "ts": "2026-12-17T15:57:55+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.073030381965004,
+      "movePct": 4.203272632551092,
       "relatedTickers": [
         "MSFT"
       ],
@@ -353,7 +644,7 @@
       "ts": "2026-12-17T15:57:40+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.8102246224073655,
+      "movePct": 4.097706381970334,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -361,7 +652,7 @@
         "SK HYNIX"
       ],
       "eventType": "跨公司事件",
-      "score": 28.5,
+      "score": 33.0,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -415,7 +706,7 @@
       ],
       "eventType": "",
       "score": 202.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "被評級公司：KLA（KLAC）｜券商：Wells Fargo｜動作：下修｜調整原因：來源未提供具體理由",
@@ -445,7 +736,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -464,20 +755,20 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "今天公佈財報後，美光股價可能上漲 7%",
-      "summary": "美光股票面臨高風險獲利測試，隱含波動率高達 134%",
+      "summary": "",
       "originalTitle": "Micron Stock Could Move 7% After Today's Earnings",
       "originalSummary": "Micron Stock Faces a High-Stakes Earnings Test as Implied Volatility Hits 134%",
       "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-could-move-7-155510964.html",
       "ts": "2026-12-17T15:55:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.8102246224073655,
+      "movePct": 4.097706381970334,
       "relatedTickers": [
         "MU"
       ],
       "eventType": "新題材",
-      "score": 16.5,
-      "featured": true,
+      "score": 21.0,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -534,20 +825,20 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs 贏得價值七位數的美國海軍太平洋海上監視合約後 PL 股票上漲",
-      "summary": "Planet的全球防禦與情報副總裁表示，直接存取其衛星數據將有助於海軍追蹤海上活動並做出更明智的作戰決策。",
+      "summary": "",
       "originalTitle": "PL Stock Gains After Planet Labs Wins Seven-Figure U.S. Navy Contract For Pacific Maritime Surveillance",
       "originalSummary": "Planet's VP of Global Defense & Intelligence said direct access to its satellite data will help the Navy track maritime activity and make more informed operational decisions.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/pl-stock-gains-planet-labs-155308602.html",
       "ts": "2026-12-17T15:53:08+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3559322033898313,
+      "movePct": 1.1440677966101598,
       "relatedTickers": [
         "PL"
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Planet的全球防禦與情報副總裁表示，直接存取其衛星數據將有助於海軍追蹤海上活動並做出更明智的作戰決策。",
@@ -569,27 +860,27 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Nvidia vs. Broadcom：一個創 52 週新低，另一個橫掃全部 5 個 AI 實驗室",
-      "summary": "Both chipmakers delivered blowout AI quarters, yet Wall Street treated them like opposites. One sells to everyone, the other builds for a handful of labs, and the real fight may be over who controls the next wave of AI hardware.",
+      "summary": "",
       "originalTitle": "Nvidia vs. Broadcom: One Hits a 52-Week Low While the Other Sweeps All 5 AI Labs",
       "originalSummary": "Both chipmakers delivered blowout AI quarters, yet Wall Street treated them like opposites. One sells to everyone, the other builds for a handful of labs, and the real fight may be over who controls the next wave of AI hardware.",
       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vs-broadcom-one-hits-155116265.html",
       "ts": "2026-12-17T15:51:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.664300765221242,
+      "movePct": 5.728069202617259,
       "relatedTickers": [
         "AVGO",
         "NVDA"
       ],
       "eventType": "",
       "score": 25.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Both chipmakers delivered blowout AI quarters, yet Wall Street treated them like opposites. One sells to everyone, the other builds for a handful of labs, and the real fight may be over who controls the next wave of AI hardware.",
+        "event": "兩家晶片製造商都在人工智慧領域取得了井噴式的業績，但華爾街卻將他們視為對立面。一個賣給所有人，另一個為少數實驗室構建，真正的鬥爭可能是誰控制下一波人工智慧硬體。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Both chipmakers delivered blowout AI quarters, yet Wall Street treated them like opposites. One sells to everyone, the other builds for a handful of labs, and the real fight may be over who controls the next wave of AI hardware.",
+        "stance": "兩家晶片製造商都在人工智慧領域取得了井噴式的業績，但華爾街卻將他們視為對立面。一個賣給所有人，另一個為少數實驗室構建，真正的鬥爭可能是誰控制下一波人工智慧硬體。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -604,20 +895,20 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "為什麼我仍然在反彈後做空甲骨文",
-      "summary": "雲端收入正在蓬勃發展，那麼為什麼現金支出多於收入呢？",
+      "summary": "",
       "originalTitle": "Why I'm Still Short Oracle After the Rally",
       "originalSummary": "Cloud revenue is booming, so why is more cash going out than coming in?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-im-still-short-oracle-155028183.html",
       "ts": "2026-12-17T15:50:28+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.066536203522488,
+      "movePct": 6.1821739903931805,
       "relatedTickers": [
         "ORCL"
       ],
       "eventType": "",
       "score": 7.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -636,20 +927,20 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "甘迺迪參議員就中國對英偉達晶片的依賴向盧特尼克施壓",
-      "summary": "參議員約翰甘迺迪（路易斯安那州共和黨人）在國會山莊舉行的參議院銀行委員會聽證會上向商務部長霍華德盧特尼克發起挑戰，引用了英偉達 (NVDA) 佔中國人工智慧運算能力 50% 的數據。",
+      "summary": "",
       "originalTitle": "Sen. Kennedy presses Lutnick on China's reliance on Nvidia chips",
       "originalSummary": "Sen. John Kennedy (R-La.) challenges Commerce Secretary Howard Lutnick during a Senate Banking Committee hearing on Capitol Hill, citing figures that suggest Nvidia (NVDA) accounts for 50% of China's AI computing power.",
       "url": "https://finance.yahoo.com/video/sen-kennedy-presses-lutnick-on-chinas-reliance-on-nvidia-chips-154854063.html",
       "ts": "2026-12-17T15:48:54+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.863724853990918,
+      "movePct": 10.26322193380922,
       "relatedTickers": [
         "NVDA"
       ],
       "eventType": "",
-      "score": 18.0,
-      "featured": true,
+      "score": 19.5,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "參議員約翰甘迺迪（路易斯安那州共和黨人）在國會山莊舉行的參議院銀行委員會聽證會上向商務部長霍華德盧特尼克發起挑戰，引用了英偉達 (NVDA) 佔中國人工智慧運算能力 50% 的數據。",
@@ -684,7 +975,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 12.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -710,7 +1001,7 @@
       "ts": "2026-12-17T15:47:42+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.762837811412247,
+      "movePct": 5.6174794999152455,
       "relatedTickers": [
         "GEV",
         "TSLA"
@@ -904,7 +1195,7 @@
       "ts": "2026-12-17T15:41:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.580496413526117,
+      "movePct": 8.906410110440621,
       "relatedTickers": [
         "ONTO"
       ],
@@ -913,7 +1204,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "股權投資公司 Argent Capital Management 發布了「Argent Mid Cap Strategy」的 2026 年第三季投資者信函。這封信可以在這裡下載。第三季中型股面臨挑戰，但 Argent 中型股投資組合表現出色，下跌 0.56%，而羅素中型股指數下跌 3.00%。本季的關鍵因素包括彈性[...]",
+        "event": "股权投资公司 Argent Capital Management 发布了“Argent Mid Cap Strategy”的 2026 年第三季度投资者信函。這封信可以在這裡下載。第三季度中型股面临挑战，但 Argent 中型股投资组合表现出色，下跌 0.56%，而罗素中型股指数下跌 3.00%。本季的關鍵因素包括彈性[...]",
         "numbers": [
           "0.56%",
           "3.00%"
@@ -941,7 +1232,7 @@
       "ts": "2026-12-17T15:40:59+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.854493580599148,
+      "movePct": 1.8612865973778758,
       "relatedTickers": [
         "SPCX"
       ],
@@ -975,7 +1266,7 @@
       "ts": "2026-12-17T15:37:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.8872180451127845,
+      "movePct": 4.543270676691735,
       "relatedTickers": [
         "GOOGL",
         "PL"
@@ -1012,7 +1303,7 @@
       "ts": "2026-12-17T15:36:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 11.099044309296268,
+      "movePct": 11.663770634231096,
       "relatedTickers": [
         "ASTS",
         "SPCX"
@@ -1050,7 +1341,7 @@
       "ts": "2026-12-17T15:35:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 10.642398286937894,
+      "movePct": 10.829764453961443,
       "relatedTickers": [
         "NBIS",
         "NVDA",
@@ -1091,7 +1382,7 @@
       "ts": "2026-12-17T15:35:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.8872180451127845,
+      "movePct": 4.543270676691735,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -1123,7 +1414,7 @@
       "ts": "2026-12-17T15:35:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.854493580599148,
+      "movePct": 1.8612865973778758,
       "hasArticleBody": false,
       "relatedTickers": [
         "SPCX"
@@ -1187,7 +1478,7 @@
       "ts": "2026-12-17T15:32:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.633364750235618,
+      "movePct": 8.595664467483498,
       "relatedTickers": [
         "MRVL",
         "MU"
@@ -1226,7 +1517,7 @@
       "ts": "2026-12-17T15:31:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.619460799504175,
+      "movePct": 8.52184691664084,
       "relatedTickers": [
         "DELL",
         "NVDA"
@@ -1304,38 +1595,35 @@
       "top10Rank": null
     },
     {
-      "ticker": "AVGO",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "SPCX",
+      "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "馬斯克否認 SpaceX、博通晶片報告；將股票質押至川普帳戶",
       "summary": "",
       "originalTitle": "Musk Denies SpaceX, Broadcom Chip Report; Pledges Shares To Trump Accounts",
-      "originalSummary": "Elon Musk has dismissed a Reuters report about a potential collaboration between SpaceX and Broadcom on AI chips, refuting claims about the companies’ reported plans.On Wednesday, Reuters...",
-      "url": "https://www.thenews.com.pk/latest/1428050-elon-musk-responds-to-reuters-report-linking-spacex-and-broadcom-on-ai-chips",
+      "originalSummary": "",
+      "url": "https://www.investors.com/news/spacex-broadcom-elon-musk-nvidia-ai-chips-tesla-trump-accounts/?src=A00220&yptr=yahoo",
       "ts": "2026-12-17T15:30:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.664300765221242,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "movePct": 1.8612865973778758,
+      "hasArticleBody": false,
       "relatedTickers": [
-        "AVGO",
-        "SPCX"
+        "SPCX",
+        "AVGO"
       ],
       "eventType": "",
-      "score": 25.5,
+      "score": 12.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "伊隆馬斯克駁斥了路透社關於 SpaceX 和博通在人工智慧晶片方面潛在合作的報道，駁斥了有關兩家公司報道計劃的說法。週三，路透社...",
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "伊隆馬斯克駁斥了路透社關於 SpaceX 和博通在人工智慧晶片方面潛在合作的報道，駁斥了有關兩家公司報道計劃的說法。週三，路透社...",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1383,7 +1671,7 @@
       "ts": "2026-12-17T15:28:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.2082783970594164,
+      "movePct": 3.120380358783814,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1468,7 +1756,7 @@
       "ts": "2026-12-17T15:25:45+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 4.954452500464779,
+      "movePct": 5.112474437627812,
       "relatedTickers": [
         "RKLB"
       ],
@@ -1507,7 +1795,7 @@
       "ts": "2026-12-17T15:25:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 10.60220525869382,
+      "movePct": 10.962680237489408,
       "relatedTickers": [
         "CRWV"
       ],
@@ -1527,6 +1815,36 @@
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "利多",
+      "title": "科技股提振美國股市，而石油上漲衝擊債券：市場總結",
+      "summary": "",
+      "originalTitle": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+      "ts": "2026-12-17T15:25:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -1585,14 +1903,14 @@
       "ts": "2026-12-17T15:19:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.8102246224073655,
+      "movePct": 4.097706381970334,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
         "MU"
       ],
       "eventType": "新題材",
-      "score": 19.5,
+      "score": 24.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1624,7 +1942,7 @@
       "ts": "2026-12-17T15:19:05+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 8.716030366376938,
+      "movePct": 9.01309274947739,
       "relatedTickers": [
         "AMD",
         "ORCL"
@@ -1692,7 +2010,7 @@
       "ts": "2026-12-17T15:17:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 7.9088471849866115,
+      "movePct": 8.176943699731897,
       "relatedTickers": [
         "ONDS"
       ],
@@ -1724,7 +2042,7 @@
       "ts": "2026-12-17T15:16:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.758356595805592,
+      "movePct": 5.761935437692345,
       "relatedTickers": [
         "CIEN"
       ],
@@ -1872,7 +2190,7 @@
       "ts": "2026-12-17T15:13:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.8004935295974365,
+      "movePct": 2.9755243751972804,
       "analystDetails": [],
       "relatedTickers": [
         "NET",
@@ -1951,7 +2269,7 @@
       "ts": "2026-12-17T15:13:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 11.046632124352328,
+      "movePct": 11.564766839378237,
       "relatedTickers": [
         "MXL"
       ],
@@ -1986,7 +2304,7 @@
       "ts": "2026-12-17T15:13:10+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 6.110979181508758,
+      "movePct": 6.059526636586732,
       "analystDetails": [],
       "relatedTickers": [
         "NXPI"
@@ -2010,7 +2328,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 4
+      "top10Rank": 3
     },
     {
       "ticker": "KLAC",
@@ -2154,7 +2472,7 @@
       "ts": "2026-12-17T15:11:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.5950049510397264,
+      "movePct": 3.698151611838485,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2186,7 +2504,7 @@
       "ts": "2026-12-17T15:08:16+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 3.5950049510397264,
+      "movePct": 3.698151611838485,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2195,10 +2513,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過其競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
+        "event": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過其競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
+        "stance": "參議院剛剛一致投票決定將中國汽車製造商拒之門外數年，但底特律一家汽車製造商的收益可能遠遠超過競爭對手。在眾議院再次投票之前，一條價格線將決定盾牌是否重要。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -2220,7 +2538,7 @@
       "ts": "2026-12-17T15:08:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3559322033898313,
+      "movePct": 1.1440677966101598,
       "relatedTickers": [
         "PL"
       ],
@@ -2252,7 +2570,7 @@
       "ts": "2026-12-17T15:06:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 2.8004935295974365,
+      "movePct": 2.9755243751972804,
       "analystDetails": [
         {
           "broker": "Citi",
@@ -2380,12 +2698,12 @@
       "ts": "2026-12-17T15:02:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 9.863724853990918,
+      "movePct": 10.26322193380922,
       "relatedTickers": [
         "NVDA"
       ],
       "eventType": "",
-      "score": 18.0,
+      "score": 19.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2619,7 +2937,7 @@
       "ts": "2026-12-17T14:56:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3559322033898313,
+      "movePct": 1.1440677966101598,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -2669,360 +2987,18 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "伯恩斯坦半導體分析師史黛西·拉斯貢 (Stacy Rasgon) 表示，晶片投資者越來越相信人工智慧支出已經達到頂峰。美光科技 (MU) 揭露了 26 項策略客戶協議，預計到 2030 年將涵蓋 35% 以上的收入，另外還有 8 美元。",
+        "event": "伯恩斯坦半導體分析師史黛西·拉斯貢 (Stacy Rasgon) 表示，晶片投資者越來越相信人工智慧支出已經達到頂峰。美光科技 (MU) 揭露了 26 項策略客戶協議，預計到 2030 年將佔收入的 35% 以上，另外還有 8 美元。",
         "numbers": [
           "$8.",
           "35%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "伯恩斯坦半導體分析師史黛西·拉斯貢 (Stacy Rasgon) 表示，晶片投資者越來越相信人工智慧支出已經達到頂峰。美光科技 (MU) 揭露了 26 項策略客戶協議，預計到 2030 年將涵蓋 35% 以上的收入，另外還有 8 美元。",
+        "stance": "伯恩斯坦半導體分析師史黛西·拉斯貢 (Stacy Rasgon) 表示，晶片投資者越來越相信人工智慧支出已經達到頂峰。美光科技 (MU) 揭露了 26 項策略客戶協議，預計到 2030 年將佔收入的 35% 以上，另外還有 8 美元。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MSFT",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "Jim Cramer：「也許 OpenAI 就是雅虎。」這對微軟和甲骨文來說是一個很大的風險",
-      "summary": "",
-      "originalTitle": "Jim Cramer: “Maybe OpenAI Is Yahoo.” That’s a Big Risk for Microsoft and Oracle",
-      "originalSummary": "Key TakeawaysJim Cramer suggested on CNBC that OpenAI could fade the way Yahoo did, which would hurt the public companies it pays for computing power. Oracle is the most exposed: OpenAI reportedly makes up nearly half of its $638 billion backlog, and Oracle has borrowed heavily to build for it.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-maybe-openai-yahoo-145342284.html",
-      "ts": "2026-12-17T14:53:42+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.073030381965004,
-      "relatedTickers": [
-        "MSFT",
-        "ORCL"
-      ],
-      "eventType": "",
-      "score": 25.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "關鍵要點吉姆·克萊默 (Jim Cramer) 在 CNBC 上表示，OpenAI 可能會像雅虎一樣逐漸衰落，這將損害其為計算能力付費的上市公司。甲骨文是受影響最大的：據報道，OpenAI 佔其 6,380 億美元積壓訂單的近一半，甲骨文已經大量舉債為其建設。",
-        "numbers": [
-          "$638 billion",
-          "638 billion"
-        ],
-        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "關鍵要點吉姆·克萊默 (Jim Cramer) 在 CNBC 上表示，OpenAI 可能會像雅虎一樣逐漸衰落，這將損害其為計算能力付費的上市公司。甲骨文是受影響最大的：據報道，OpenAI 佔其 6,380 億美元積壓訂單的近一半，甲骨文已經大量舉債為其建設。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "META",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "英國命令 WhatsApp 允許競爭對手人工智慧代理進入。這是 Meta 的 Muse 策略的缺陷",
-      "summary": "",
-      "originalTitle": "UK Orders WhatsApp to Let Rival AI Agents In. That’s a Dent in Meta’s Muse Strategy",
-      "originalSummary": "Key TakeawaysThe UK’s Competition and Markets Authority told Meta Platforms to let rival AI agents onto WhatsApp while it investigates. The order cuts into Muse’s biggest advantage, distribution through Meta’s apps, but covers only the UK and WhatsApp’s business channel.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/uk-orders-whatsapp-let-rival-145329318.html",
-      "ts": "2026-12-17T14:53:29+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.8618695697069105,
-      "relatedTickers": [
-        "META"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "關鍵要點英國競爭和市場管理局告訴 Meta Platforms，在調查期間允許競爭對手的人工智慧代理商進入 WhatsApp。該命令削弱了 Muse 的最大優勢，即透過 Meta 的應用程式進行分發，但僅涵蓋英國和 WhatsApp 的業務管道。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "關鍵要點英國競爭和市場管理局告訴 Meta Platforms，在調查期間允許競爭對手的人工智慧代理商進入 WhatsApp。該命令削弱了 Muse 的最大優勢，即透過 Meta 的應用程式進行分發，但僅涵蓋英國和 WhatsApp 的業務管道。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "今日股市：路特尼克作證，道瓊指數上漲；美光科技獲利躍升（現場通報）",
-      "summary": "",
-      "originalTitle": "Stock Market Today: Dow Rallies As Lutnick Testifies; Micron Jumps With Earnings On Tap (Live Coverage)",
-      "originalSummary": "Commerce Secretary Lutnick is scheduled to testify before the Senate Banking Committee at 9 a.m. ET about Nvidia's chip shipments to China. Due at 8:30 a.m. ET are the Labor Department's initial jobless claims. Claims are expected to rise to 195,000 vs. 193,000 in the previous week. Further, the Commerce Department's November housing starts and permits are scheduled for 8:30 a.m. ET as well. Another decline in starts is expected, with the unit rate dropping to 1.26 million from 1.309 million in October. November permits, however, are seen rising to 1.32 million from 1.295 million in October. The housing market continues to struggle from high mortgage rates.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-      "ts": "2026-12-17T14:53:06+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.5420746080644605,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "MU",
-        "NVDA"
-      ],
-      "eventType": "跨公司事件",
-      "score": 34.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "商務部長盧特尼克定於美國東部時間上午 9 點在參議院銀行委員會就 Nvidia 向中國的晶片發貨問題作證。 ET 是勞工部首次申請失業救濟人數。預計索賠人數將上升至 195,000 人，而",
-        "numbers": [
-          "1.26 million",
-          "1.309 million",
-          "1.32 million",
-          "1.295 million"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "商務部長盧特尼克定於美國東部時間上午 9 點在參議院銀行委員會就 Nvidia 向中國的晶片發貨問題作證。勞工部首次申請失業救濟人數將於美東時間上午 8:30 公佈。預計初請失業金人數將增至 195,000 人，而前一周為 193,000 人。此外，商務部 11 月的房屋開工和許可證也定於東部時間上午 8:30 進行。預計開工量將再次下降，單位價格將從 10 月的 130.9 萬輛降至 126 萬輛。然而，11 月的許可證預計將從 10 月的 129.5 萬份增至 132 萬份。房屋市場繼續因高抵押貸款利率而苦苦掙扎。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "OKLO",
-      "group": "核能／鈾",
-      "tag": "利多",
-      "title": "與 Lightbridge 擴大燃料協議後，Oklo 上漲",
-      "summary": "",
-      "originalTitle": "Oklo rises after widening fuel pact with Lightbridge",
-      "originalSummary": "Investing.com -- Oklo Inc (NYSE:OKLO) shares rose about 4% in premarket trading Thursday after the advanced-nuclear developer expanded a fuel partnership with Lightbridge. The announcement gave a small lift to one of the market’s worst-performing stocks this year.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-rises-widening-fuel-pact-145247857.html",
-      "ts": "2026-12-17T14:52:47+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 6.666666666666665,
-      "relatedTickers": [
-        "OKLO"
-      ],
-      "eventType": "",
-      "score": 13.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Investing.com—在先進核子開發商擴大與 Lightbridge 的燃料合作關係後，Oklo Inc (NYSE:OKLO) 週四盤前交易中股價上漲約 4%。該公告小幅提振了今年市場表現最差的股票之一。",
-        "numbers": [
-          "4%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Investing.com—在先進核子開發商擴大與 Lightbridge 的燃料合作關係後，Oklo Inc (NYSE:OKLO) 週四盤前交易中股價上漲約 4%。該公告小幅提振了今年市場表現最差的股票之一。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRM",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "Salesforce 股價下跌 57%，剛獲得賣出評級",
-      "summary": "",
-      "originalTitle": "Salesforce Stock Is Down 57% and Just Got a Sell Rating",
-      "originalSummary": "Wall Street sees a bargain in Salesforce, but one KeyBanc analyst says CIOs will cut its budget first. As AI agents skip the login screen, a decades-old pricing model faces its biggest test.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-down-57-just-145227170.html",
-      "ts": "2026-12-17T14:52:27+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 1.023475980298083,
-      "relatedTickers": [
-        "CRM"
-      ],
-      "eventType": "新題材",
-      "score": 13.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "華爾街認為 Salesforce 很便宜，但一位 KeyBanc 分析師表示，資訊長將首先削減其預算。隨著人工智慧代理跳過登入畫面，已有數十年歷史的定價模型面臨最大的考驗。",
-        "numbers": [
-          "57%"
-        ],
-        "why": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "stance": "華爾街認為 Salesforce 很便宜，但一位 KeyBanc 分析師表示，資訊長將首先削減其預算。隨著人工智慧代理跳過登入畫面，已有數十年歷史的定價模型面臨最大的考驗。",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "GOOGL",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "Anthropic 同意協助支付其 53 億美元資料中心債券的利息後，TeraWulf 股價上漲 9%。這就是為什麼這很重要",
-      "summary": "",
-      "originalTitle": "TeraWulf Jumps 9% After Anthropic Agreed to Help Pay the Interest on Its $5.3 Billion Data Center Bond. Here’s Why That Matters",
-      "originalSummary": "Tenants pay rent, but one AI giant just agreed to chip in on its landlord's interest bill. Behind that unusual deal sit a steep borrowing rate, a Google backstop, and a Kentucky campus that still has to get built.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-jumps-9-anthropic-agreed-144814575.html",
-      "ts": "2026-12-17T14:48:14+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.318007518797007,
-      "relatedTickers": [
-        "GOOGL"
-      ],
-      "eventType": "",
-      "score": 16.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "租戶支付租金，但一家人工智慧巨頭剛剛同意為房東支付利息。這筆不同尋常的交易背後是高昂的借貸利率、谷歌的支持以及尚未建成的肯塔基州園區。",
-        "numbers": [
-          "$5.3 Billion",
-          "9%",
-          "5.3 Billion"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "租戶支付租金，但一家人工智慧巨頭剛剛同意為房東支付利息。這筆不同尋常的交易背後是高昂的借貸利率、谷歌的支持以及尚未建成的肯塔基州園區。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "WOLF",
-      "group": "類比／電源／功率／RF",
-      "tag": "題材",
-      "title": "美光與 Wolfspeed 宣布達成 6 億美元人工智慧晶片封裝交易，其中包括 2 億美元股權投資",
-      "summary": "",
-      "originalTitle": "Micron, Wolfspeed Announce $600M AI Chip Packaging Deal, Including $200M Equity Investment",
-      "originalSummary": "The agreement focuses on 300 mm silicon carbide technology to address heat management in AI data centers. Micron will lease cleanroom space at Wolfspeed's Mohawk Valley facility, with packaging development and sampling expected to begin in 2028. Micron's Scott DeBoer said the Marcy facility will develop and manufacture packaging for future HBM products.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/micron-wolfspeed-announce-600m-ai-144730068.html",
-      "ts": "2026-12-17T14:47:30+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 35.76709796672828,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "WOLF",
-        "MU"
-      ],
-      "eventType": "跨公司事件",
-      "score": 31.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "該協議重點關注 300 毫米碳化矽技術，以解決人工智慧資料中心的熱管理問題。美光科技將在 Wolfspeed 的莫霍克谷工廠租用無塵室空間，預計 2028 年開始封裝開發和取樣。美光科技的 Scott DeBoer 表示，馬西工廠將為未來的 HBM 產品開發和製造封裝。",
-        "numbers": [
-          "$600M",
-          "$200M"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "該協議重點關注 300 毫米碳化矽技術，以解決人工智慧資料中心的熱管理問題。美光科技將在 Wolfspeed 的莫霍克谷工廠租用無塵室空間，預計 2028 年開始封裝開發和取樣。美光科技的 Scott DeBoer 表示，馬西工廠將為未來的 HBM 產品開發和製造封裝。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "PLTR",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "題材",
-      "title": "邁克爾·伯里 (Michael Burry) 稱 Palantir 為“一隻擁有狂熱追隨者的泡沫股”，並押注於它的空頭。股價六個月內上漲 44%",
-      "summary": "",
-      "originalTitle": "Michael Burry Calls Palantir ‘a Bubble Stock With a Cult Following’ and Is Betting Against It. Shares Have Climbed 44% in Six Months",
-      "originalSummary": "The investor from The Big Short is doubling down against Palantir while the stock keeps climbing, and he has a pointed name for the company's business model. Why does Burry see a consultancy where bulls see an AI powerhouse?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-palantir-bubble-144711041.html",
-      "ts": "2026-12-17T14:47:11+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.334280717096628,
-      "relatedTickers": [
-        "PLTR"
-      ],
-      "eventType": "",
-      "score": 10.5,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "在 Palantir 股價不斷攀升的同時，這位來自 The Big Short 的投資者正在加倍下注，他對該公司的商業模式有一個尖銳的名字。為什麼 Burry 認為一家顧問公司是人工智慧強國？",
-        "numbers": [
-          "44%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "在 Palantir 股價不斷攀升的同時，這位來自 The Big Short 的投資者正在加倍下注，他對該公司的商業模式有一個尖銳的名字。為什麼 Burry 認為一家顧問公司是人工智慧強國？",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "WOLF",
-      "group": "類比／電源／功率／RF",
-      "tag": "題材",
-      "title": "Wolfspeed 因 6 億美元的美光交易和債務減免而股價上漲 32%",
-      "summary": "",
-      "originalTitle": "Wolfspeed jumps 32% on $600 million Micron deal, debt relief",
-      "originalSummary": "Investing.com -- Wolfspeed (NYSE: WOLF) shares jumped 32% in premarket trading on Thursday after the silicon carbide semiconductor maker announced a $600 million strategic collaboration with Micron Technology (NASDAQ: MU), providing balance sheet relief and opening a new avenue into the AI semiconductor supply chain.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/wolfspeed-jumps-32-600-million-144645283.html",
-      "ts": "2026-12-17T14:46:45+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 35.76709796672828,
-      "relatedTickers": [
-        "WOLF",
-        "MU"
-      ],
-      "eventType": "",
-      "score": 24.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Investing.com——碳化矽半導體製造商 Wolfspeed（NYSE：WOLF）宣布與美光科技（納斯達克股票代碼：MU）達成 6 億美元的戰略合作，緩解資產負債表並為 AI 半導體供應鏈開闢新途徑後，該公司股價週四在盤前交易中上漲 32%。",
-        "numbers": [
-          "$600 million",
-          "32%",
-          "600 million"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Investing.com——碳化矽半導體製造商 Wolfspeed（NYSE：WOLF）宣布與美光科技（納斯達克股票代碼：MU）達成 6 億美元的戰略合作，緩解資產負債表並為 AI 半導體供應鏈開闢新途徑後，該公司股價週四在盤前交易中上漲 32%。",
-        "watch": [
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
       },
       "top10": false,
@@ -6332,7 +6308,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy 田納西州擴張推動美國製造業供應鏈",
-      "summary": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+      "summary": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
       "originalTitle": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain",
       "originalSummary": "Company has engaged more than 50 American suppliers and contractors to support expansion of its Oak Ridge Technology and Manufacturing Center OAK RIDGE, Tenn., Dec. 15, 2026 /PRNewswire/ -- Centrus Energy Corp. (NYSE: LEU) today announced that its more than $560 million expansion of its Oak Ridge, Tennessee centrifuge manufacturing facility has generated contracts and commitments with over 50 suppliers and contractors. The expansion, which includes orders for more than 150,000 parts, is extending the project's economic impact to manufacturers and businesses across Tennessee and the United States.",
       "url": "https://finance.yahoo.com/energy/articles/centrus-energys-tennessee-expansion-drives-120000043.html",
@@ -6348,13 +6324,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+        "event": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
         "numbers": [
           "$560 million",
           "560 million"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+        "stance": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -7233,7 +7209,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "甲骨文宣布第二季業績強勁，營收超出預期近 10 億美元 - Oracle",
-      "summary": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+      "summary": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
       "originalTitle": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle",
       "originalSummary": "Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion Q2 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.3 billion Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04. Excluding a one-time gain in Q2 FY261 non-GAAP earnings rose 33% in USD and constant currency Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas",
       "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html",
@@ -7251,7 +7227,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+        "event": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
         "numbers": [
           "$1 billion",
           "$22.1 billion",
@@ -7259,7 +7235,7 @@
           "$10.0 billion"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+        "stance": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -9283,7 +9259,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy Corp. (LEU) 最新股票新聞與頭條",
-      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
       "originalTitle": "Centrus Energy Corp. (LEU) Latest Stock News & Headlines",
       "originalSummary": "Analysts have been eager to weigh in on the Energy sector with new ratings on Centrus Energy ( LEU ), Ovintiv ( OVV ) and LandBridge Company LLC Class A ( LB ). Barclays analyst Christine Cho CFA maintained a Hold rating on Centrus Energy today and set a price target of $149.00 . The company’s shares closed last Tuesday at $76.99. According to TipRanks.com , CFA is ranked #11725 out of 12643 analysts. Currently, the analyst consensus on Centrus Energy is a Moderate Buy with an average price target of $172.88, a 129.5% upside from current levels. In a report issued on November 24, TipRanks – PerPlexity also reiterated a Hold rating on the stock with a $87.00 price target. See the top stocks recommended by analysts >> Barclays analyst Betty Jiang maintained a Buy rating on Ovintiv today and set a price target of $85.00 . The company’s shares closed last Tuesday at $61.21. According to TipRanks.com , Jiang is a 3-star analyst with an average return of 1.1% and a 46.3% success rate. Jiang covers the NA sector, focusing on stocks such as California Resources Corp, Occidental Petroleum, and Antero Resources. Ovintiv has an analyst consensus of Strong Buy, with a price target consensus of $80.17, representing a 29.2% upside. In a report issued on November 27, RBC Capital also maintained a Buy rating on the stock with a $92.00 price target. Barclays analyst Theresa Chen maintained a Hold rating on LandBridge Company LLC Class A today and set a price target of $84.00 . The company’s shares closed last Tuesday at $80.37, close to its 52-week high of $84.70. According to TipRanks.com , Chen is a top 100 analyst with an average return of 17.1% and a 72.8% success rate. Chen covers the NA sector, focusing on stocks such as Waterbridge Infrastructure LLC Class A, Excelerate Energy, Inc. Class A, and Enterprise Products Partners.",
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/LEU/pressreleases/9221000/analysts-offer-insights-on-energy-companies-centrus-energy-leu-ovintiv-ovv-and-landbridge-company-llc-class-a-lb/",
@@ -9300,7 +9276,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "numbers": [
           "$149.00",
           "$76.99.",
@@ -9308,7 +9284,7 @@
           "$87.00"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -15756,7 +15732,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，希捷（STX）股票的公允價值被下調",
-      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+      "summary": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
       "originalTitle": "Seagate (STX) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The latest fair value estimate for Seagate Technology Holdings has shifted from US$1,022.75 to US$975.88, pointing to a more restrained view of the stock's upside. Analysts are reworking price targets as they balance enthusiasm around hard disk drive supply conditions, AI related demand and Seagate's product roadmap with concerns about valuation, potential multiple compression and future industry capacity. As you read on, you will see how to track this evolving Seagate story and what to watch...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-stock-gets-fair-100910582.html",
@@ -15772,19 +15748,19 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "event": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "numbers": [
           "$1,022.75",
           "$975.88,"
         ],
-        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
-        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "why": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
+        "stance": "希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷發展的希捷故事以及觀看內容...",
+        "takeaway": "券商調整理由：希捷科技控股公司的最新公允價值估計已從 1,022.75 美元調整至 975.88 美元，顯示對該股上漲的看法更為克制。分析師正在重新制定價格目標，因為他們平衡了對硬碟供應狀況、人工智慧相關需求和希捷產品路線圖的熱情，以及對估值、潛在倍數壓縮和未來產業產能的擔憂。當您繼續閱讀時，您將了解如何追蹤這個不斷演變的希捷故事以及觀看內容...",
         "sourceQuality": "body"
       }
     },
@@ -16112,7 +16088,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "班加羅爾半導體計畫陷入停滯：泛林研究公司取消土地交易，要求收回 160.7 億盧比",
-      "summary": "卡納塔克邦工業區發展委員會 (KIADB) 已下令收回分配給卡杜戈迪工業區大使館東商業園區的 78 英畝土地，理由是涉嫌違反租約。該糾紛涉及以 112.5 億盧比的價格向 Lam Research 出售 25 英畝土地的協議。",
+      "summary": "Karnataka Industrial Areas Development Board (KIADB) has ordered the resumption of a 78-acre land parcel allotted to Embassy East Business Park in Kadugodi Industrial Area, citing alleged violations of lease conditions. The dispute involves an agreement to sell 25 acres to Lam Research for ₹1,125 crore.",
       "originalTitle": "Bengaluru Semiconductor Project Stalled: Lam Research Scraps Land Deal, Wants Rs 1,607 Crore Back",
       "originalSummary": "Karnataka Industrial Areas Development Board (KIADB) has ordered the resumption of a 78-acre land parcel allotted to Embassy East Business Park in Kadugodi Industrial Area, citing alleged violations of lease conditions. The dispute involves an agreement to sell 25 acres to Lam Research for ₹1,125 crore.",
       "url": "https://realty.economictimes.indiatimes.com/news/commercial/embassy-groups-78-acre-bengaluru-land-dispute-threatens-lam-researchs-expansion-plans/136641386",
@@ -16128,10 +16104,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "卡納塔克邦工業區發展委員會 (KIADB) 已下令收回分配給卡杜戈迪工業區大使館東商業園區的 78 英畝土地，理由是涉嫌違反租約。該糾紛涉及以 112.5 億盧比的價格向 Lam Research 出售 25 英畝土地的協議。",
+        "event": "Karnataka Industrial Areas Development Board (KIADB) has ordered the resumption of a 78-acre land parcel allotted to Embassy East Business Park in Kadugodi Industrial Area, citing alleged violations of lease conditions. The dispute involves an agreement to sell 25 acres to Lam Research for ₹1,125 crore.",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "卡納塔克邦工業區發展委員會 (KIADB) 已下令收回分配給卡杜戈迪工業區大使館東商業園區的 78 英畝土地，理由是涉嫌違反租約。該糾紛涉及以 112.5 億盧比的價格向 Lam Research 出售 25 英畝土地的協議。",
+        "stance": "Karnataka Industrial Areas Development Board (KIADB) has ordered the resumption of a 78-acre land parcel allotted to Embassy East Business Park in Kadugodi Industrial Area, citing alleged violations of lease conditions. The dispute involves an agreement to sell 25 acres to Lam Research for ₹1,125 crore.",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -18613,7 +18589,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "自上次收益報告以來 AST SpaceMobile (ASTS) 下跌 19.3%：能否反彈？",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound?",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -18629,12 +18605,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -22952,7 +22928,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 重申 10 億美元收入目標，預計內部火箭將衛星成本減半",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -22968,13 +22944,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "$1B",
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -23131,7 +23107,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "為什麼 Bloom Energy 股票因 SpaceX 資料中心提案而受到關注",
-      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
+      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
       "originalTitle": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
       "originalSummary": "Bloom Energy is at the center of a proposed plan to supply 4.3 GW of fuel cells for a US$24b SpaceX AI data center in Texas, supported by reported quarterly revenue growth of 122% year over year and rising demand from power constrained data centers. The interest around Bloom Energy reflects how its solid oxide fuel cell systems are increasingly viewed as an on-site power option for AI infrastructure, even as analysts highlight cash flow pressures and a sharp forecast cut for capital spending from neocloud customers. We will now look at how Bloom Energy's potential 4.3 GW SpaceX data center deal could influence the broader investment narrative.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
@@ -23149,14 +23125,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
+        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
         "numbers": [
           "$24b",
           "122%",
           "4.3 GW"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
+        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -23380,7 +23356,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "SpaceX 和特斯拉取消史上最大規模合併談判",
-      "summary": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+      "summary": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
       "originalTitle": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
       "originalSummary": "Tesla and SpaceX failed to agree on deal terms with both teams valued at over $1 trillion, which halted what would have been the largest merger in history. Tesla shares dipped in premarket trading, stalling Elon Musk's plan to combine Tesla and SpaceX operations, including robotics and energy. A potential tie-up faced complications from shareholder scrutiny and regulatory pushback due to one of Tesla's major factories and SpaceX's role as a national security and Pentagon contractor.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-155035516.html",
@@ -23398,12 +23374,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+        "event": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
         "numbers": [
           "$1"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+        "stance": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -24286,7 +24262,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Cerebras Systems (CBRS) 進軍巴西，部署首個南美洲人工智慧資料中心",
-      "summary": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，跨越了更廣泛的全球擴張道路。",
+      "summary": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，該故事跨越了更廣泛的全球擴張道路。",
       "originalTitle": "Cerebras Systems (CBRS) Enters Brazil With First South America AI Data Center Deployment",
       "originalSummary": "Cerebras Systems (NasdaqGS: CBRS) agreed to deploy its AI inference infrastructure at Scala Data Centers' Tamboré Campus in São Paulo. The Scala Tamboré facility becomes Cerebras Systems' first data center deployment in Brazil and its initial footprint in South America. The arrangement with Scala Data Centers extends Cerebras Systems' AI infrastructure presence beyond the US into the Latin American hyperscale market. The Scala Tamboré AI inference launch is only one part of the Cerebras Systems story, which spans a broader global expansion path. Check out 2 warning signs that Cerebras Systems investors should know about. For a wider view on how AI infrastructure demand is reshaping data centers and hardware suppliers globally, explore 53 AI infrastructure stocks .",
       "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-enters-brazil-181119583.html",
@@ -24302,7 +24278,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，跨越了更廣泛的全球擴張道路。",
+        "event": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，該故事跨越了更廣泛的全球擴張道路。",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
         "stance": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。",
@@ -24610,7 +24586,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "特斯拉和 SpaceX 因未能就條款達成協議而取消合併談判",
-      "summary": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+      "summary": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
       "originalTitle": "Tesla and SpaceX call off merger talks after failing to agree to terms",
       "originalSummary": "Tesla ( TSLA ) and SpaceX ( SPCX ) have ended combination discussions, according to securities filings released Monday morning, calling off efforts to combine Elon Musk's leading companies in what would've been the largest corporate merger on record. Tesla said in the filing that the special committees formed by the SpaceX and Tesla boards of directors to explore a potential transaction \"have been unable to reach agreement on the terms,\" including on the valuation of a combined entity. That disagreement has pushed the two companies to end talks and dissolve each of the special committees, per the Tesla filing. Tesla shares sold off by roughly 8% on the news, while SpaceX gained roughly 4%.",
       "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
@@ -24626,13 +24602,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+        "event": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
         "numbers": [
           "8%",
           "4%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+        "stance": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -25794,7 +25770,7 @@
       "group": "EV／AI／機器人",
       "tag": "題材",
       "title": "特斯拉和 SpaceX 取消合併談判",
-      "summary": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+      "summary": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
       "originalTitle": "Tesla and SpaceX call off merger talks",
       "originalSummary": "Tesla and SpaceX failed to agree on deal terms with both teams valued at over $1 trillion, which halted what would have been the largest merger in history. Tesla shares dipped in premarket trading, stalling Elon Musk's plan to combine Tesla and SpaceX operations, including robotics and energy. A potential tie-up faced complications from shareholder scrutiny and regulatory pushback due to one of Tesla's major factories and SpaceX's role as a national security and Pentagon contractor.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-155035516.html",
@@ -25812,12 +25788,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+        "event": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
         "numbers": [
           "$1"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一家主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
+        "stance": "特斯拉和 SpaceX 未能與兩支球隊就價值超過 1 兆美元的交易條款達成一致，這使得史上規模最大的合併告吹。特斯拉股價在盤前交易中下跌，導致馬斯克合併特斯拉和 SpaceX 業務（包括機器人和能源）的計畫陷入停滯。由於特斯拉的一個主要工廠以及 SpaceX 作為國家安全和五角大廈承包商的角色，潛在的合作面臨著股東審查和監管阻力的複雜化。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
