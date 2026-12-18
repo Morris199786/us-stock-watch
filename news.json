@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 19:40 台灣時間",
+  "updatedAt": "2026-12-18 19:44 台灣時間",
   "historyUpdatedDate": "2026-12-18",
   "historyLastAttemptAt": "2026-12-17T16:02:53.534093+00:00",
   "historyItemCount": 800,
@@ -7,8 +7,8 @@
   "top10Count": 10,
   "items": [
     {
-      "ticker": "PLTR",
-      "group": "Cloud／Software／AI 應用",
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "道瓊期貨：英偉達引領納斯達克指數飆漲後，科技股因美光獲利而下跌",
       "summary": "週四，Nvidia 引領納斯達克股市大幅上漲，Palantir 領漲新股。美光科技的獲利好於預期，但股價尾盤下跌。",
@@ -18,14 +18,13 @@
       "ts": "2026-12-18T11:29:52+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.471359860078718,
+      "movePct": 11.75373134328359,
       "relatedTickers": [
-        "PLTR",
         "NVDA",
         "MU"
       ],
       "eventType": "",
-      "score": 28.5,
+      "score": 31.5,
       "featured": true,
       "translated": true,
       "investorBrief": {
@@ -136,6 +135,55 @@
         ],
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "利空",
+      "title": "Needham 下修 MU 目標價至 $1,100，維持 Buy",
+      "summary": "",
+      "originalTitle": "Needham maintains Micron Technology at Buy, lowers price target to $1100 from $1650",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRlJVcnJoTm5Xdk1QWl9aQlU2SHBMd0xWMXE1b0lmQXV4cHpobkZha0oyYk9BbjRGQ0RCZ2ptNWdVMS0ySXZuSGY2VUpaN0ZOd1FyWjFBdTY0QklTeUlyWnVnMjdXd0UyZVNwVEE2RE5NWmxfYWJ5RHFHazhFcUN0ajRMQ0RrTVhRZjYxRGlIaWZ0LWRURTRxcGVVY3k0aEphV0tDemZhbDF2TGpHVGMzd1JlcWU4X0FwRGJiOEpCQnd1TWtkVmY2dHJuQXZVWkQ4Wk4xMWpoeHJLUQ?oc=5",
+      "ts": "2026-12-18T11:16:36+00:00",
+      "sourceType": "broker_search",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Needham",
+          "analyst": "",
+          "rating": "Buy",
+          "action": "下修",
+          "newTarget": "$1,100",
+          "oldTarget": "$1,650",
+          "reason": "Needham 維持美光科技買入評級，將目標價從 1,650 美元下調至 1,100 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "MU",
+          "targetCompany": "Micron"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "MU"
+      ],
+      "eventType": "",
+      "score": 201.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Micron（MU）｜券商：Needham｜動作：下修｜評等：Buy｜目標價：$1,100（原 $1,650）｜調整原因：Needham 維持美光科技買入評級，將目標價從 1,650 美元下調至 1,100 美元",
+        "numbers": [
+          "$1,650",
+          "$1,100"
+        ],
+        "why": "調整原因：Needham 維持美光科技買入評級，將目標價從 1,650 美元下調至 1,100 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：Needham 維持美光科技買入評級，將目標價從 1,650 美元下調至 1,100 美元",
+        "sourceQuality": "analyst_structured"
       },
       "top10": false,
       "top10Rank": null
@@ -638,7 +686,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 17.25,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -1009,10 +1057,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "US stock index futures moved lower on Friday as investors assessed quarterly results and revenue guidance from semiconductor manufacturer Micron Technology, alongside the Bank of Japan’s latest interest rate increase and a potentially record options expiration event. At 07:59 GMT, Nasdaq 100 futures were down 219 points, or 0.",
+        "event": "由於投資者評估半導體製造商美光科技的季度業績和收入指引，以及日本央行最新的升息和可能創紀錄的期權到期事件，美國股指期貨週五走低。截至格林威治標準時間 07:59，納斯達克 100 指數期貨下跌 219 點，即 0 點。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "由于投资者评估半导体制造商美光科技的季度业绩和收入指引，以及日本央行最新的加息和可能创纪录的期权到期事件，美国股指期货周五走低。截至格林威治標準時間 07:59，納斯達克 100 指數期貨下跌 219 點，即 0 點。",
+        "stance": "由於投資者評估半導體製造商美光科技的季度業績和收入指引，以及日本央行最新的升息和可能創紀錄的期權到期事件，美國股指期貨週五走低。截至格林威治標準時間 07:59，納斯達克 100 指數期貨下跌 219 點，即 0 點。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -1937,7 +1985,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "参议员约翰·肯尼迪（路易斯安那州共和党人）周四表示，中国获得“先进”英伟达公司（纳斯达克股票代码：NVDA）芯片的情况已经远远超出了华盛顿的控制范围，而加密货币投资者则押注该股的波动。甘迺迪做出大膽斷言甘迺迪告訴福克斯新聞，共產黨…",
+        "event": "參議員約翰·甘迺迪（路易斯安那州共和黨人）週四表示，中國獲得「先進」英偉達公司（納斯達克股票代碼：NVDA）晶片的情況已經遠遠超出了華盛頓的控制範圍，而加密貨幣投資者則押注該股的波動。甘迺迪做出大膽斷言甘迺迪告訴福克斯新聞，共產黨…",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "stance": "參議員約翰·甘迺迪（路易斯安那州共和黨人）週四表示，中國獲得「先進」英偉達公司（納斯達克股票代碼：NVDA）晶片的情況已經遠遠超出了華盛頓的控制範圍，而加密貨幣投資者則押注該股的波動。甘迺迪做出大膽斷言甘迺迪告訴福克斯新聞，共產黨…",
@@ -2640,7 +2688,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "AXT 的股价一直表现出色，这自然对今天关注该股票的任何人提出了一个更尖锐的问题。随着买家现在为其收益支付的费用成为焦点，问题是最近的热情是否与该业务的潜在利润能力相符。在過去 3 年中，該股的漲幅約為 15 倍，這使得人們更加關注當前買家是否為 AXT 的收益支付過高或有限的價格...",
+        "event": "AXT 的股價一直表現出色，這自然對今天關注該股票的任何人提出了一個更尖銳的問題。隨著買家現在為其收益支付的費用成為焦點，問題是最近的熱情是否與該業務的潛在利潤能力相符。在過去 3 年中，該股的漲幅約為 15 倍，這使得人們更加關注當前買家是否為 AXT 的收益支付過高或有限的價格...",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "stance": "AXT 的股價一直表現出色，這自然對今天關注該股票的任何人提出了一個更尖銳的問題。隨著買家現在為其收益支付的費用成為焦點，問題是最近的熱情是否與該業務的潛在利潤能力相符。在過去 3 年中，該股的漲幅約為 15 倍，這使得人們更加關注當前買家是否為 AXT 的收益支付過高或有限的價格...",
@@ -2809,44 +2857,6 @@
         "stance": "美光科技公司（納斯達克股票代碼：MU）將人形機器人視為其內存業務的主要長期增長動力，儘管中國相關的需求疲軟給部分市場帶來壓力，股價逆轉了盈利上漲勢頭。人形機器人可能成為記憶體需求的主要驅動因素週四，在該公司 2027 財年第一季財報電話會議上，執行長 Sanjay Mehrotra 將實體人工智慧描述為記憶體和儲存「最令人興奮的長期成長機會之一」。梅赫羅特拉斯",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "AMZN",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "亞馬遜執行長安迪賈西 (Andy Jassy) 表示，AWS 最終「年收入將超過 1 兆美元」。是今天的 5 倍多",
-      "summary": "",
-      "originalTitle": "AWS Will End Up “Over $1 Trillion in Annual Revenue,” Says Amazon CEO Andy Jassy. That’s More Than 5x Today",
-      "originalSummary": "Key TakeawaysAmazon CEO Andy Jassy said he thinks AWS will reach more than $1 trillion of annual revenue within 10 to 20 years. That’s over 5x its $184 billion run rate.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aws-end-over-1-trillion-063903892.html",
-      "ts": "2026-12-18T06:39:03+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 3.6517639538135915,
-      "relatedTickers": [
-        "AMZN"
-      ],
-      "eventType": "",
-      "score": 12.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "要點亞馬遜執行長安迪賈西 (Andy Jassy) 表示，他認為 AWS 的年收入將在 10 到 20 年內達到超過 1 兆美元。這是其 1,840 億美元運行率的 5 倍以上。",
-        "numbers": [
-          "$1",
-          "$184 billion",
-          "184 billion"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "要點亞馬遜執行長安迪賈西 (Andy Jassy) 表示，他認為 AWS 的年收入將在 10 到 20 年內達到超過 1 兆美元。這是其 1,840 億美元運行率的 5 倍以上。",
-        "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
@@ -6159,7 +6169,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy 田納西州擴張推動美國製造業供應鏈",
-      "summary": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+      "summary": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
       "originalTitle": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain",
       "originalSummary": "Company has engaged more than 50 American suppliers and contractors to support expansion of its Oak Ridge Technology and Manufacturing Center OAK RIDGE, Tenn., Dec. 15, 2026 /PRNewswire/ -- Centrus Energy Corp. (NYSE: LEU) today announced that its more than $560 million expansion of its Oak Ridge, Tennessee centrifuge manufacturing facility has generated contracts and commitments with over 50 suppliers and contractors. The expansion, which includes orders for more than 150,000 parts, is extending the project's economic impact to manufacturers and businesses across Tennessee and the United States.",
       "url": "https://finance.yahoo.com/energy/articles/centrus-energys-tennessee-expansion-drives-120000043.html",
@@ -6175,13 +6185,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+        "event": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
         "numbers": [
           "$560 million",
           "560 million"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
+        "stance": "該公司已聘請 50 多家美國供應商和承包商來支援其橡樹嶺技術和製造中心的擴建。田納西州橡樹嶺，2026 年 12 月 15 日/美通社/ -- Centrus Energy Corp.（NYSE：LEU）今天宣布，其位於田納西州橡樹嶺的離心機製造工廠耗資超過 5.6 億美元的擴建工程已與 50 多家供應商和承包商簽訂了合約和承諾。此次擴建包括超過 15 萬個零件的訂單，該項目的經濟影響擴大到田納西州和美國各地的製造商和企業。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "供需是否持續，以及價格／毛利是否同步改善",
@@ -6992,7 +7002,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "Oracle 報告雲端運算激增，德州資料中心竣工",
-      "summary": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+      "summary": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
       "originalTitle": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
       "originalSummary": "Fiscal second-quarter revenue reached $22.1 billion , up 38% year over year and above analyst estimates, according to Reuters . Cloud revenue rose 80% to $14.3 billion, with cloud infrastructure revenue up 146% to $10 billion. A concrete operational milestone accompanied those figures. Oracle 's gigawatt-scale AI data-center campus in Abilene, Texas, reached completion, with early capacity there contributing to the cloud growth results.",
       "url": "https://finance.yahoo.com/technology/articles/oracle-cloud-infrastructure-surges-146-173426283.html",
@@ -7009,7 +7019,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+        "event": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
         "numbers": [
           "$22.1 billion",
           "$14.3 billion",
@@ -7017,7 +7027,7 @@
           "38%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著一個具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
+        "stance": "路透社通報，第二財季營收達 221 億美元，年增 38%，高於分析師預期。雲端營收成長 80%，達到 143 億美元，其中雲端基礎設施收入成長 146%，達到 100 億美元。這些數字伴隨著具體的營運里程碑。甲骨文位於德克薩斯州阿比林的千兆瓦級人工智慧資料中心園區已竣工，該園區的早期容量為雲端成長成果做出了貢獻。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -7060,7 +7070,7 @@
       "group": "Cloud／Software／AI 應用",
       "tag": "題材",
       "title": "甲骨文宣布第二季業績強勁，營收超出預期近 10 億美元 - Oracle",
-      "summary": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+      "summary": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
       "originalTitle": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle",
       "originalSummary": "Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion Q2 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.3 billion Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04. Excluding a one-time gain in Q2 FY261 non-GAAP earnings rose 33% in USD and constant currency Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas",
       "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-announces-strong-q2-results-210500927.html",
@@ -7078,7 +7088,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+        "event": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
         "numbers": [
           "$1 billion",
           "$22.1 billion",
@@ -7086,7 +7096,7 @@
           "$10.0 billion"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元成長 100% 第二季度（ 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
+        "stance": "第二季總營收以美元（以固定匯率計算）成長 38%，達到 221 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 38%，達到 143 億美元 第二季雲端總營收以美元（以固定匯率計算）成長 80%，達到 143 億美元 第二季雲端基礎設施 (IaaS) 營收按美元（以固定匯率運算）成長 146%，達到 100 億美元營收成長 146%，達到 100 億美元（按 10%） 43 億美元 第二季 GAAP 每股盈餘為 1.58 美元非 GAAP 每股盈餘為 2.04 美元。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -9110,7 +9120,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy Corp. (LEU) 最新股票新聞與頭條",
-      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
       "originalTitle": "Centrus Energy Corp. (LEU) Latest Stock News & Headlines",
       "originalSummary": "Analysts have been eager to weigh in on the Energy sector with new ratings on Centrus Energy ( LEU ), Ovintiv ( OVV ) and LandBridge Company LLC Class A ( LB ). Barclays analyst Christine Cho CFA maintained a Hold rating on Centrus Energy today and set a price target of $149.00 . The company’s shares closed last Tuesday at $76.99. According to TipRanks.com , CFA is ranked #11725 out of 12643 analysts. Currently, the analyst consensus on Centrus Energy is a Moderate Buy with an average price target of $172.88, a 129.5% upside from current levels. In a report issued on November 24, TipRanks – PerPlexity also reiterated a Hold rating on the stock with a $87.00 price target. See the top stocks recommended by analysts >> Barclays analyst Betty Jiang maintained a Buy rating on Ovintiv today and set a price target of $85.00 . The company’s shares closed last Tuesday at $61.21. According to TipRanks.com , Jiang is a 3-star analyst with an average return of 1.1% and a 46.3% success rate. Jiang covers the NA sector, focusing on stocks such as California Resources Corp, Occidental Petroleum, and Antero Resources. Ovintiv has an analyst consensus of Strong Buy, with a price target consensus of $80.17, representing a 29.2% upside. In a report issued on November 27, RBC Capital also maintained a Buy rating on the stock with a $92.00 price target. Barclays analyst Theresa Chen maintained a Hold rating on LandBridge Company LLC Class A today and set a price target of $84.00 . The company’s shares closed last Tuesday at $80.37, close to its 52-week high of $84.70. According to TipRanks.com , Chen is a top 100 analyst with an average return of 17.1% and a 72.8% success rate. Chen covers the NA sector, focusing on stocks such as Waterbridge Infrastructure LLC Class A, Excelerate Energy, Inc. Class A, and Enterprise Products Partners.",
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/LEU/pressreleases/9221000/analysts-offer-insights-on-energy-companies-centrus-energy-leu-ovintiv-ovv-and-landbridge-company-llc-class-a-lb/",
@@ -9127,7 +9137,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "numbers": [
           "$149.00",
           "$76.99.",
@@ -9135,7 +9145,7 @@
           "$87.00"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -12197,7 +12207,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "星球實驗室股票暴跌。它是避險市場的最新受害者。",
-      "summary": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，表明 Planet 的下跌源於其自身的指導，而不是行業拋售。 Needham 和花旗下調了價格目標，但維持買入評級，而剩餘履約義務的縮減則讓人們對合約時機產生了具體的擔憂。創紀錄的合約不足以抵消 Planet Labs ( NYSE ： PL ) 近期前景疲軟的影響。",
+      "summary": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，這表明 Planet 的下跌源於其自身的指導，而不是行業拋售。 Needham 和花旗下調了價格目標，但維持買入評級，而剩餘履約義務的縮減則讓人們對合約時機產生了具體的擔憂。創紀錄的合約不足以抵消 Planet Labs ( NYSE ： PL ) 近期前景疲軟的影響。",
       "originalTitle": "Planet Labs Stock Plunges. It’s the Latest Victim of the Risk-Off Market.",
       "originalSummary": "Planet Labs (PL) plunged 12% after Q4 revenue guidance missed consensus, burying a record €450 million European defense contract that adds little revenue this year. Rocket Lab (RKLB) and AST SpaceMobile (ASTS) barely moved, showing Planet's drop stems from its own guidance, not a sector selloff. Needham and Citi cut price targets but kept Buy ratings, while shrinking remaining performance obligations leave bears a concrete worry about contract timing. A record contract isn't enough to offset a soft near-term outlook at Planet Labs ( NYSE:PL ). Shares of Planet Labs are at $10.65, down 14% in Friday morning trading. The selloff follows Q3 FY2027 results that beat estimates and a Q4 FY2027 revenue forecast that came in below analyst estimates.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-sinks-14-despite-145728681.html",
@@ -12216,7 +12226,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，表明 Planet 的下跌源於其自身的指導，而不是行業拋售。 Needham 和花旗下調了價格目標，但維持買入評級，而剩餘履約義務的縮減則讓人們對合約時機產生了具體的擔憂。創紀錄的合約不足以抵消 Planet Labs ( NYSE ： PL ) 近期前景疲軟的影響。",
+        "event": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，這表明 Planet 的下跌源於其自身的指導，而不是行業拋售。 Needham 和花旗下調了價格目標，但維持買入評級，而剩餘履約義務的縮減則讓人們對合約時機產生了具體的擔憂。創紀錄的合約不足以抵消 Planet Labs ( NYSE ： PL ) 近期前景疲軟的影響。",
         "numbers": [
           "$10.65,",
           "12%",
@@ -12224,7 +12234,7 @@
           "450 million"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，表明 Planet 的下跌源於其自身的指導，而不是行業拋售。",
+        "stance": "Planet Labs (PL) 在第四季度收入指引未能達成共識後暴跌 12%，埋葬了創紀錄的 4.5 億歐元歐洲國防合同，該合同今年幾乎沒有增加收入。 Rocket Lab (RKLB) 和 AST SpaceMobile (ASTS) 幾乎沒有變動，這表明 Planet 的下跌源於其自身的指導，而不是行業拋售。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "下一季／全年財測是否再次上修或下修",
@@ -14045,7 +14055,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "由於分析師下調目標，西部數據 (WDC) 股票公允價值下調",
-      "summary": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+      "summary": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
       "originalTitle": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
       "originalSummary": "The fair value estimate for Western Digital has shifted from US$600.46 to US$569.50, signalling a modest reset in where analysts currently see the stock’s long term potential. That move lines up with recent research that trims targets while still pointing to drivers such as hyperscaler demand, HDD pricing and the company’s position in high capacity storage. Ahead, you will see how these updated targets fit into a broader narrative that you can track as it evolves. Stay updated as the Fair...",
       "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html",
@@ -14061,18 +14071,18 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "event": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "numbers": [
           "$600.46",
           "$569.50,"
         ],
-        "why": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
-        "stance": "西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "why": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "stance": "西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
-        "takeaway": "券商調整理由：西部數據的公平價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
+        "takeaway": "券商調整理由：西部數據的公允價值估計已從 600.46 美元調整至 569.50 美元，顯示分析師目前對該股長期潛力的看法有所調整。這項舉措與最近的研究一致，該研究削減了目標，但仍指出了超大規模需求、HDD 定價和公司在高容量儲存領域的地位等驅動因素。接下來，您將看到這些更新的目標如何融入更廣泛的敘述中，您可以追蹤它的發展。保持最新的博覽會...",
         "sourceQuality": "body"
       }
     },
@@ -14931,7 +14941,7 @@
       "group": "半導體設備／測試",
       "tag": "題材",
       "title": "今天 Aehr Test Systems 代幣化股票 (Ondo) 價格 (AEHRon/USD) |即時價格、市值和圖表",
-      "summary": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。现在焦点转移到 Aehr Test Systems 更高的 1.5 亿美元收入目标如何重塑分析师之前概述的投资叙述。",
+      "summary": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。現在焦點轉移到 Aehr Test Systems 更高的 1.5 億美元收入目標如何重塑分析師先前概述的投資敘述。",
       "originalTitle": "Aehr Test Systems Tokenized Stock (Ondo) Price (AEHRon/USD) Today | Live Price, Market Cap & Chart",
       "originalSummary": "Aehr Test Systems recently lifted its fiscal 2027 revenue outlook to US$150 million and reported record first quarter revenue of US$33.0 million, with sales up 200% year on year and a move back into GAAP profitability. The combination of stronger guidance, a solid backlog and a sharp sequential sales jump suggests demand for Aehr Test Systems' AI chip testing platforms is currently supporting higher utilization and operating leverage. Now the focus shifts to how Aehr Test Systems' higher US$150 million revenue target reshapes the investment narrative that analysts outlined earlier.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/aehr-test-systems-stock-13-032110953.html",
@@ -14947,7 +14957,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。现在焦点转移到 Aehr Test Systems 更高的 1.5 亿美元收入目标如何重塑分析师之前概述的投资叙述。",
+        "event": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。現在焦點轉移到 Aehr Test Systems 更高的 1.5 億美元收入目標如何重塑分析師先前概述的投資敘述。",
         "numbers": [
           "$150 million",
           "$33.0 million",
@@ -14955,7 +14965,7 @@
           "150 million"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。现在焦点转移到 Aehr Test Systems 更高的 1.5 亿美元收入目标如何重塑分析师之前概述的投资叙述。",
+        "stance": "Aehr Test Systems 最近將 2027 財年營收預期上調至 1.5 億美元，並報告第一季營收達到創紀錄的 3,300 萬美元，銷售額較去年同期成長 200%，並恢復 GAAP 獲利能力。更強有力的指導、穩定的積壓訂單和連續銷售的急劇增長相結合，表明對 Aehr Test Systems 的 AI 晶片測試平台的需求目前正在支持更高的利用率和營運槓桿。現在焦點轉移到 Aehr Test Systems 更高的 1.5 億美元收入目標如何重塑分析師先前概述的投資敘述。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "下一季／全年財測是否再次上修或下修",
@@ -17030,7 +17040,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通給予樂觀前景，收入和利潤超乎預期",
-      "summary": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
       "originalTitle": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
       "originalSummary": "Broadcom Inc. (AVGO) came out with quarterly earnings of $3.91 per share, beating the Zacks Consensus Estimate of $3.82 per share. This compares to earnings of $1.95 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +2.36%. A quarter ago, it was expected that this chipmaker would post earnings of $3.22 per share when it actually produced earnings of $3.32, delivering a surprise of +3.11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-tops-q4-213502033.html",
@@ -17047,7 +17057,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "numbers": [
           "$3.91",
           "$3.82",
@@ -17055,7 +17065,7 @@
           "$3.22"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "(AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -22980,7 +22990,7 @@
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
       "title": "為什麼 Bloom Energy 股票因 SpaceX 資料中心提案而受到關注",
-      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+      "summary": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
       "originalTitle": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
       "originalSummary": "Bloom Energy is at the center of a proposed plan to supply 4.3 GW of fuel cells for a US$24b SpaceX AI data center in Texas, supported by reported quarterly revenue growth of 122% year over year and rising demand from power constrained data centers. The interest around Bloom Energy reflects how its solid oxide fuel cell systems are increasingly viewed as an on-site power option for AI infrastructure, even as analysts highlight cash flow pressures and a sharp forecast cut for capital spending from neocloud customers. We will now look at how Bloom Energy's potential 4.3 GW SpaceX data center deal could influence the broader investment narrative.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-gaining-020842879.html",
@@ -22998,14 +23008,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "event": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
         "numbers": [
           "$24b",
           "122%",
           "4.3 GW"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在，我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘事。",
+        "stance": "Bloom Energy 是一項擬議計畫的核心，該計畫將為德州價值 240 億美元的 SpaceX AI 資料中心供應 4.3 吉瓦的燃料電池，該計畫的支持是季度收入同比增長 122%，以及電力有限的資料中心不斷增長的需求。人們對 Bloom Energy 的興趣反映了其固體氧化物燃料電池系統越來越多地被視為人工智慧基礎設施的現場電源選擇，儘管分析師強調了現金流壓力以及 Neocloud 客戶預計大幅削減資本支出。現在我們將了解 Bloom Energy 潛在的 4.3 GW SpaceX 資料中心交易可能如何影響更廣泛的投資敘述。",
         "watch": [
           "下一季／全年財測是否再次上修或下修",
           "合作金額、出貨時程與實際營收貢獻",
@@ -24135,7 +24145,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Cerebras Systems (CBRS) 進軍巴西，部署首個南美洲人工智慧資料中心",
-      "summary": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，該故事跨越了更廣泛的全球擴張道路。",
+      "summary": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，跨越了更廣泛的全球擴張道路。",
       "originalTitle": "Cerebras Systems (CBRS) Enters Brazil With First South America AI Data Center Deployment",
       "originalSummary": "Cerebras Systems (NasdaqGS: CBRS) agreed to deploy its AI inference infrastructure at Scala Data Centers' Tamboré Campus in São Paulo. The Scala Tamboré facility becomes Cerebras Systems' first data center deployment in Brazil and its initial footprint in South America. The arrangement with Scala Data Centers extends Cerebras Systems' AI infrastructure presence beyond the US into the Latin American hyperscale market. The Scala Tamboré AI inference launch is only one part of the Cerebras Systems story, which spans a broader global expansion path. Check out 2 warning signs that Cerebras Systems investors should know about. For a wider view on how AI infrastructure demand is reshaping data centers and hardware suppliers globally, explore 53 AI infrastructure stocks .",
       "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-enters-brazil-181119583.html",
@@ -24151,7 +24161,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，該故事跨越了更廣泛的全球擴張道路。",
+        "event": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。 Scala Tamboré AI 推理的推出只是 Cerebras Systems 故事的一部分，跨越了更廣泛的全球擴張道路。",
         "numbers": [],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
         "stance": "Cerebras Systems（納斯達克GS：CBRS）同意在聖保羅 Scala 資料中心坦博雷園區部署其人工智慧推理基礎設施。 Scala Tamboré 設施成為 Cerebras Systems 在巴西部署的第一個資料中心，也是其在南美洲的最初足跡。與 Scala 資料中心的合作將 Cerebras Systems 的人工智慧基礎設施業務擴展到美國以外的拉丁美洲超大規模市場。",
@@ -24459,7 +24469,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "特斯拉和 SpaceX 因未能就條款達成協議而取消合併談判",
-      "summary": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+      "summary": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
       "originalTitle": "Tesla and SpaceX call off merger talks after failing to agree to terms",
       "originalSummary": "Tesla ( TSLA ) and SpaceX ( SPCX ) have ended combination discussions, according to securities filings released Monday morning, calling off efforts to combine Elon Musk's leading companies in what would've been the largest corporate merger on record. Tesla said in the filing that the special committees formed by the SpaceX and Tesla boards of directors to explore a potential transaction \"have been unable to reach agreement on the terms,\" including on the valuation of a combined entity. That disagreement has pushed the two companies to end talks and dissolve each of the special committees, per the Tesla filing. Tesla shares sold off by roughly 8% on the news, while SpaceX gained roughly 4%.",
       "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
@@ -24475,13 +24485,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+        "event": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
         "numbers": [
           "8%",
           "4%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
+        "stance": "根據週一上午發布的證券備案文件，特斯拉 (TSLA) 和 SpaceX (SPCX) 已結束合併討論，取消了 Elon Musk 領先公司合併的努力，這將是有史以來最大的企業合併。特斯拉在文件中表示，SpaceX 和特斯拉董事會為探討潛在交易而組建的特別委員會“未能就條款達成一致”，包括合併後實體的估值。根據特斯拉提交的文件，這種分歧迫使兩家公司結束談判並解散各自的特別委員會。消息傳出後，特斯拉股價下跌約 8%，而 SpaceX 股價上漲約 4%。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
