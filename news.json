@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 05:53 台灣時間",
+  "updatedAt": "2026-12-20 05:59 台灣時間",
   "historyUpdatedDate": "2026-12-20",
   "historyLastAttemptAt": "2026-12-19T16:07:56.617155+00:00",
   "historyItemCount": 800,
@@ -1848,7 +1848,7 @@
       "hasArticleBody": false,
       "relatedTickers": [],
       "eventType": "",
-      "score": 6.75,
+      "score": 5.85,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2236,17 +2236,31 @@
       "ticker": "CRM",
       "group": "Cloud／Software／AI 應用",
       "tag": "利空",
-      "title": "1 分析師認為 Salesforce 2027 年將面臨艱難，將 CRM 股票評級下調至賣出",
+      "title": "KeyBanc 降評 CRM 至 Underweight",
       "summary": "KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
       "originalTitle": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell",
-      "originalSummary": "",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/1-analyst-sees-tough-2027-151758765.html",
+      "originalSummary": "KeyBanc downgraded Salesforce ( CRM ) to Underweight from Sector Weight, saying the company's strategy and fundamentals haven't improved while competition for enterprise technology budgets is expected to weigh on software spending in 2027. Salesforce shares, which have a price target of $145, are down 1.5% at $161",
+      "url": "https://seekingalpha.com/news/4683304-salesforce-downgraded-at-keybanc-on-software-spending-pressures",
       "ts": "2026-12-19T15:17:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
       "movePct": -0.9922130118060868,
-      "analystDetails": [],
-      "hasArticleBody": false,
+      "analystDetails": [
+        {
+          "broker": "KeyBanc",
+          "analyst": "",
+          "rating": "Sell",
+          "action": "",
+          "newTarget": "$145",
+          "oldTarget": "",
+          "reason": "1 分析師認為 Salesforce 的 2027 年前景艱難，下調 CRM 股票評級以出售 KeyBanc 將 Salesforce ( CRM ) 從行業權重下調至減持，稱該公司的戰略和基本面尚未改善，而企業技術預算的競爭預計將給 2027 年的軟體支出帶來壓力。",
+          "reasonConfidence": "medium",
+          "targetTicker": "CRM",
+          "targetCompany": "Salesforce"
+        }
+      ],
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
       "relatedTickers": [
         "CRM"
       ],
@@ -2255,13 +2269,15 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "event": "被評級公司：Salesforce（CRM）｜券商：KeyBanc｜評等：Sell｜目標價：$145｜調整原因：1 分析師認為 Salesforce 的 2027 年前景艱難，下調 CRM 股票評級以出售 KeyBanc 將 Salesforce ( CRM ) 從行業權重下調至減持，稱該公司的戰略和基本面尚未改善，而企業技術預算的競爭預計將給 2027 年的軟體支出帶來壓力。",
+        "numbers": [
+          "$145"
+        ],
+        "why": "調整原因：1 分析師認為 Salesforce 的 2027 年前景艱難，下調 CRM 股票評級以出售 KeyBanc 將 Salesforce ( CRM ) 從行業權重下調至減持，稱該公司的戰略和基本面尚未改善，而企業技術預算的競爭預計將給 2027 年的軟體支出帶來壓力。",
         "stance": "",
         "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "takeaway": "調整原因：1 分析師認為 Salesforce 的 2027 年前景艱難，下調 CRM 股票評級以出售 KeyBanc 將 Salesforce ( CRM ) 從行業權重下調至減持，稱該公司的戰略和基本面尚未改善，而企業技術預算的競爭預計將給 2027 年的軟體支出帶來壓力。",
+        "sourceQuality": "analyst_structured"
       },
       "top10": true,
       "top10Rank": 4
