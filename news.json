@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 06:08 台灣時間",
+  "updatedAt": "2026-12-20 06:13 台灣時間",
   "historyUpdatedDate": "2026-12-20",
   "historyLastAttemptAt": "2026-12-19T16:07:56.617155+00:00",
   "historyItemCount": 800,
@@ -49,7 +49,7 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
-      "title": "JBDI Holdings Limited Class A Ordinary Shares (ZYMX) Historical Quotes",
+      "title": "JBDI Holdings Limited A 類普通股 (ZYMX) 歷史行情",
       "summary": "",
       "originalTitle": "JBDI Holdings Limited Class A Ordinary Shares (ZYMX) Historical Quotes",
       "originalSummary": "",
@@ -62,7 +62,7 @@
       "eventType": "",
       "score": 6.75,
       "featured": true,
-      "translated": false,
+      "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
@@ -847,8 +847,8 @@
       "top10Rank": null
     },
     {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
+      "ticker": "META",
+      "group": "CSP",
       "tag": "題材",
       "title": "Cathie Wood 繼續出售 Nvidia，Ark 也削減 Meta、Palantir、Amazon 股份",
       "summary": "",
@@ -858,10 +858,11 @@
       "ts": "2026-12-19T19:00:07+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.5041736227044975,
+      "movePct": 1.230463199772669,
       "relatedTickers": [
-        "NVDA",
+        "META",
         "AMZN",
+        "NVDA",
         "PLTR"
       ],
       "eventType": "",
@@ -1706,7 +1707,7 @@
         "ORCL"
       ],
       "eventType": "",
-      "score": 6.0,
+      "score": 5.2,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1742,7 +1743,7 @@
       "analystPriority": false,
       "relatedTickers": [],
       "eventType": "",
-      "score": 17.25,
+      "score": 14.95,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1774,7 +1775,7 @@
         "META"
       ],
       "eventType": "",
-      "score": 18.0,
+      "score": 15.6,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -1826,6 +1827,38 @@
         ],
         "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
         "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "GOOGL",
+      "group": "CSP",
+      "tag": "題材",
+      "title": "隨著投資者開始認識到 Alphabet 的人工智慧潛力，Google股票目標價預計將達到 515 美元",
+      "summary": "",
+      "originalTitle": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
+      "originalSummary": "One analyst believes investors may still be underestimating the value of Alphabet's AI infrastructure business as TPU sales and Cloud demand gather momentum.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-stock-515-target-sight-160003270.html",
+      "ts": "2026-12-19T16:00:03+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.9181194627036371,
+      "relatedTickers": [
+        "GOOGL"
+      ],
+      "eventType": "",
+      "score": 10.4,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -2269,36 +2302,29 @@
       "title": "KeyBanc 降評 CRM 至 Underweight",
       "summary": "KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
       "originalTitle": "1 Analyst Sees a Tough 2027 Ahead for Salesforce, Downgrades CRM Stock to Sell",
-      "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 783 %* — a market-crushing outperformance compared to 201 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/salesforce-vs-ibm-which-tech-stock-is-a-better-buy-for-2027/",
+      "originalSummary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-analyst-sees-tough-2027-151758765.html",
       "ts": "2026-12-19T15:17:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
       "movePct": -0.9922130118060868,
       "analystDetails": [],
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "hasArticleBody": false,
       "relatedTickers": [
         "CRM"
       ],
       "eventType": "",
-      "score": 178.1,
+      "score": 175.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
-        "numbers": [
-          "783 %",
-          "201 %"
-        ],
-        "why": "券商調整理由：KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
-        "stance": "KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "券商調整理由：KeyBanc 的降級凸顯了人們越來越擔心人工智慧可能會擾亂 Salesforce 的傳統軟體業務並在 2027 年放緩其成長。",
-        "sourceQuality": "body"
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": true,
       "top10Rank": 4
@@ -2495,12 +2521,74 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
+      "title": "NVIDIA Corporation (NVDA) 股票價格、新聞、報價和歷史",
+      "summary": "",
+      "originalTitle": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+      "ts": "2026-12-19T14:52:18+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 5.85,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
       "title": "E-mini S&P 500 成長指數期貨交易量及持倉量",
       "summary": "",
       "originalTitle": "E-mini S&P 500 Growth Index Futures Volume & Open Interest",
       "originalSummary": "",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb25ZTlZ0UHRzb1JtWHlQal95RTdpeGpZeG1pNEhDYW03UVUxdVN6cGlaTDVNZ2RXUGdGaUhaTzFlS1VYd25JZkdzWTBWR0lpSHZBZ3BVSENwQldDVGtBbUx2ak9TYjJtXzlvczVaNmNsaWN4QjFob1hVR0xvVTBodHFUTWJ3UDU2?oc=5",
       "ts": "2026-12-19T14:50:39+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 5.85,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "E-mini S&P 500 低波動指數期貨交易量及持倉量",
+      "summary": "",
+      "originalTitle": "E-mini S&P 500 Low Volatility Index Futures Volume & Open Interest",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2ZPV2FraUlocFhqR1Fob0R3V2I4TUxGNFZWZGNRd0I4TXJiMWxXQWd6NURHSGluZkZKT3dldV9JdjlHOTA3VjR2a3U1SXRDdWtQUk5NY0djcWFSaHFzekhEdUpKUlg4eEZTQjJUMzZLa0hxM3BuclY3dXd4NWpnZDFBUWsyNnhXZjdaNGVwR0trSTQ?oc=5",
+      "ts": "2026-12-19T14:41:10+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
@@ -2631,106 +2719,6 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 5.85,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "美光公司井噴式的獲利顯示了為什麼記憶體價格是其股價暴跌的關鍵：每日圖表",
-      "summary": "",
-      "originalTitle": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-      "originalSummary": "Micron's earnings Thursday were a Wall Street head-scratcher, but memory prices themselves are flashing a warning.",
-      "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
-      "ts": "2026-12-19T14:00:00+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -6.215326641932517,
-      "relatedTickers": [
-        "MU"
-      ],
-      "eventType": "",
-      "score": 11.7,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ASTS",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "AST SpaceMobile：主權互聯策略 (ASTS) 支援的發射雄心",
-      "summary": "",
-      "originalTitle": "AST SpaceMobile: Launch Ambitions Supported By Sovereign Connectivity Strategy (ASTS)",
-      "originalSummary": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of GOOG, AMZN either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. The analysis is provided exclusively for informational purposes and should not be considered professional investment advice. Before investing, please conduct personal in-depth research and utmost due diligence, as there are many risks associated with the trade, including capital loss. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
-      "url": "https://seekingalpha.com/article/4978974-ast-spacemobile-launch-ambitions-supported-by-sovereign-connectivity-strategy",
-      "ts": "2026-12-19T14:00:00+00:00",
-      "sourceType": "active_search",
-      "movePct": 8.320493066255775,
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "ASTS"
-      ],
-      "eventType": "",
-      "analystPriority": false,
-      "score": 9.75,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 GOOG、AMZN 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。此分析僅供參考，不應被視為專業投資建議。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 GOOG、AMZN 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。此分析僅供參考，不應被視為專業投資建議。投資前，請進行個人深入研究和盡職調查，因為交易存在許多風險，包括資本損失。尋求阿爾法的揭露：過去的表現並不能保證未來的結果。對於任何投資是否適合特定投資者，沒有給予任何建議或建議。以上所表達的任何觀點或意見不得",
-        "watch": [
-          "後續是否出現可量化的營收、毛利或訂單數據"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null,
-      "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "TSLA",
-      "group": "EV／AI／機器人",
-      "tag": "題材",
-      "title": "富國銀行表示，特斯拉的每次乘車利潤是 Waymo 的 9 倍。 Alphabet 的機器人計程車問題",
-      "summary": "",
-      "originalTitle": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-      "originalSummary": "Key TakeawaysWells Fargo estimates Tesla’s robotaxi keeps $8. 79 of contribution profit on a ride of just under $23, against $2.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-earns-9x-waymo-profit-135051392.html",
-      "ts": "2026-12-19T13:50:51+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 4.600696752918654,
-      "relatedTickers": [
-        "TSLA"
-      ],
-      "eventType": "",
-      "score": 14.3,
       "featured": false,
       "translated": true,
       "investorBrief": {
