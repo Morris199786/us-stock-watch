@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 17:19 台灣時間",
+  "updatedAt": "2026-12-20 17:23 台灣時間",
   "historyUpdatedDate": "2026-12-20",
   "historyLastAttemptAt": "2026-12-19T16:07:56.617155+00:00",
   "historyItemCount": 800,
@@ -40,6 +40,38 @@
       },
       "top10": true,
       "top10Rank": 2
+    },
+    {
+      "ticker": "NVDA",
+      "group": "AI 運算／AI 晶片",
+      "tag": "題材",
+      "title": "這是我預計 2031 年結束時 Nvidia 的股價",
+      "summary": "我的估計是，一家晶片製造商的年增長率僅為 8%，該晶片製造商的每股收益上季度增長了一倍多。",
+      "originalTitle": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+      "originalSummary": "My estimate counts on growth of only 8% a year from a chipmaker whose earnings per share more than doubled last quarter.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-nvidia-stock-price-expect-090501861.html",
+      "ts": "2026-12-20T09:05:01+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 2.5041736227044975,
+      "relatedTickers": [
+        "NVDA"
+      ],
+      "eventType": "",
+      "score": 15.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -217,29 +249,38 @@
       "title": "原油與納斯達克展望：地緣政治與網路風險成為焦點",
       "summary": "",
       "originalTitle": "Crude Oil and Nasdaq Outlook: Geopolitical and Cyber Risks in Focus",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOU90b3lfS28yUkNsWU5xM3F2cnlhVVlUQ0M5RW5pcDdwLVNYbGZ4MnlnYVp0blNEYjcteU83S2V5NmVCSzQ4b2ZOdVUtTVB1UklWVkNCODFUNURaOS1FY2Z3bWRDRlpEYzFGeTRNc0FaTXhzWmlOdDA2SHI1VTZhMTkzSFZ6U3ZreDRneW53OU5HZWRhOS16TnZ4N3k2R3ZUQnNsS2haMHI2Qk9aNTM1RS03QU4?oc=5",
+      "originalSummary": "Investing.com -- The energy sector enters 2027 with a tug-of-war. A forecast supply surplus pulls prices down, while war-related disruption pushes them up. Brent Oil (LCO) trades at $85.55 (as of Dec 14, 2026, 4:10 PM CET). That is down 10.76% over one month and 19.07% over three months, yet still up 40.56% year to date. The 52-week range is $58.72–$119.50.",
+      "url": "https://finance.yahoo.com/energy/articles/energy-stocks-2027-outlook-weighing-154124891.html",
       "ts": "2026-12-20T07:54:50+00:00",
       "sourceType": "market_search",
       "marketWide": true,
       "analystPriority": false,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "預測的供應過剩會拉低價格，而與戰爭相關的破壞則會推高價格。布倫特石油 (LCO) 交易價格為 85.55 美元（截至 2026 年 12 月 14 日下午 4:10 CET）。一個月內下降了 10.76%，三個月內下降了 19.07%，但今年迄今仍增加了 40.56%。 52 週範圍為 58.72 美元至 119.50 美元。",
+        "numbers": [
+          "$85.55",
+          "$58.72",
+          "$119.50.",
+          "10.76%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Investing.com－能源產業進入2027年，陷入了一場拉鋸戰。預測的供應過剩會拉低價格，而與戰爭相關的破壞則會推高價格。布倫特石油 (LCO) 交易價格為 85.55 美元（截至 2026 年 12 月 14 日下午 4:10 CET）。一個月內下降了 10.76%，三個月內下降了 19.07%，但今年迄今仍增加了 40.56%。 52 週範圍為 58.72 美元至 119.50 美元。",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "供需是否持續，以及價格／毛利是否同步改善"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
       "top10": false,
-      "top10Rank": null
+      "top10Rank": null,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MARKET",
@@ -796,6 +837,36 @@
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "利多",
+      "title": "棉花週五漲",
+      "summary": "",
+      "originalTitle": "Cotton Posting a Friday Rally",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mQ2p0akVkbHh1QXN2TjNLaFgySi1LOXNEaVpIQ19pX2hqUnlGcU5GSzZwNzhuOTRnVXdXQ2Y2TkNqUC1HeDFDMm9Tb2dfRzVVRFJTVVRtVlVZODhtSzhMczBESDBEY1g5bTJ3?oc=5",
+      "ts": "2026-12-20T05:06:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 6.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "利多",
       "title": "華爾街未來一週：聖誕老人的集會遇到聯準會的通膨怪傑",
       "summary": "",
       "originalTitle": "Wall Street Week Ahead: Santa’s Rally Meets the Fed’s Inflation Grinch",
@@ -1109,7 +1180,7 @@
       ],
       "eventType": "",
       "score": 171.6,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Investing.com -- Wells Fargo downgraded Micron Technology (NASDAQ: MU) to Equal Weight from Overweight on Thursday, cutting its price target to $860 from $1,400 as concerns about the sustainability of the memory industry's current boom begin to outweigh the potential for further gains.",
@@ -2065,14 +2136,13 @@
       "title": "美光科技「沒有大幅提升」。其價格上限合約意味著未來的井噴將會減少",
       "summary": "",
       "originalTitle": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead",
-      "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
-      "url": "https://seekingalpha.com/article/4978815-micron-earnings-nice-beat-but-mind-the-next-cyclical-downturn",
+      "originalSummary": "",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wasn-t-big-beat-raise-232103599.html",
       "ts": "2026-12-19T23:21:03+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
       "movePct": -6.215326641932517,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
+      "hasArticleBody": false,
       "relatedTickers": [
         "MU"
       ],
@@ -2081,16 +2151,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。對於任何投資是否適合特定投資者，沒有給予任何建議或建議。",
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
         "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。尋求阿爾法的揭露：過去的表現並不能保證未來的結果。對於任何投資是否適合特定投資者，沒有給予任何建議或建議。上述任何觀點或意見可能不反映Seeking Alpha的整體觀點。 Seeking Alpha 不是持牌證券交易商、經紀人或美國投資顧問或投資銀行。我們的分析師是第三方作者，包括專業投資者和個人投資者",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -2606,83 +2673,6 @@
       ],
       "eventType": "",
       "score": 8.8,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "標準普爾 500 指數、納斯達克指數、道瓊斯指數預測：華爾街反彈乏力——即將面臨關鍵支撐測試",
-      "summary": "",
-      "originalTitle": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead",
-      "originalSummary": "US stocks rose on Friday , with the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite gaining for a third consecutive session. The gains put all three major indexes on track to end the week higher following a volatile start.The Dow rose 215 points, or 0.4%, while the S&P 500 and Nasdaq advanced 0.2% each. For the week, the Dow was up 0.5%, the S&P 500 gained more than 2%, and the Nasdaq Composite rose over 3%.The weekly gains came after a sharp two-day recovery led by chipmakers. The S&P 500 rallied 1.2% on Wednesday and 3.2% on Thursday, marking its biggest two-day advance since April 2025. The Nasdaq climbed 5.6% over the same period, while the Dow gained more than 1,200 points.ALSO READ | US diplomat behind Pax Silica initiative to counter China steps down in JanuaryThe rebound followed a sharp sell-off earlier in the week. On Tuesday, the Dow and Nasdaq erased their gains for 2026, while the S&P 500 was holding on to a marginal year-to-date gain. Nvidia had also hit a new low for the year.The recovery pushed all three indexes back into positive territory for 2026. As of Friday morning, the Dow was up nearly 2%, while the S&P 500 and Nasdaq Composite had gained more than 5% each.However, the indexes remained below their record highs amid investor concerns over the outlook for artificial intelligence-related stocks and interest rates. The Nasdaq was still in correction territory, down more than 11% from its record.ALSO READ | US Congress passes 15-year ban on Chinese cars and vehicle technologyAmong individual stocks, Micron Technology fell more than 8% after the memory chipmaker's current-quarter revenue forecast narrowly exceeded Wall Street estimates. Other semiconductor stocks also declined, with Intel falling more than 2% and Nvidia losing 0.7%.US consumer sentiment rose to a 10-month high in December, bolstered by growing optimism about the outlook for household finances and the economy. The University of Michigan’s final sentiment index rose nearly five points in December to 56.4, according to the survey released Friday. That exceeded the median estimate in a Bloomberg survey of economists.Oil held on to its biggest two-day gain in more than three months as traders assessed resilient Gulf supply flows against attacks in the Middle East amid thin year-end trading. Brent crude fluctuated between losses and modest gains, trading near $90 a barrel after rallying nearly 8% over the previous two sessions.ALSO READ | China guarded on India's trade pacts with US, EU, Canada; state media sees supply-chain ambitionsThe rebound follows a decline in oil prices since the end of October, driven by forecasts of a global supply glut and accelerated by technical selling after futures breached key levels. Prices remain susceptible to sharp swings as trading liquidity thins towards the year-end, with investors scaling back activity.",
-      "url": "https://www.cnbctv18.com/market/us-stock-market-today-dow-jones-sp-500-nasdaq-composite-rise-for-third-straight-day-20057293.htm",
-      "ts": "2026-12-19T20:38:35+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "hasArticleBody": true,
-      "relatedTickers": [
-        "NVDA",
-        "MU",
-        "INTC"
-      ],
-      "eventType": "跨公司事件",
-      "score": 31.35,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "三大股指在經歷了動蕩的開局後，本週均上漲。道瓊指數上漲 215 點，或 0.4%，標準普爾 500 指數和那斯達克指數分別上漲 0.2%。本週，道瓊指數上漲 0.5%，標準普爾 500 指數上漲超過 2%，那斯達克指數上漲超過 3%。在晶片製造商引領的連續兩天大幅復甦之後，週度上漲。那斯達克指數同期上漲 5.6%，道瓊指數上漲超過 1,200 點。另請閱讀 |美國外交官支持 Pax Silica 倡議以對抗中國戰略",
-        "numbers": [
-          "$90",
-          "0.4%",
-          "0.2%",
-          "0.5%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "美國股市週五上漲，道瓊工業指數、標準普爾 500 指數和那斯達克指數連續第三個交易日上漲。三大股指在經歷了動蕩的開局後，本週均上漲。道瓊指數上漲 215 點，或 0.4%，標準普爾 500 指數和那斯達克指數分別上漲 0.2%。本週，道瓊指數上漲 0.5%，標準普爾 500 指數上漲超過 2%，那斯達克指數上漲超過 3%。在晶片製造商引領的連續兩天大幅復甦之後，週度上漲。標普 500 指數週三上漲 1.2%，週四上漲 3.2%，創下 2025 年 4 月以來最大兩日漲幅。那斯達克指數同期上漲 5.6%，道瓊指數上漲超過 1,200 點。另請閱讀 |支持 Pax Silica 抗衡中國計劃的美國外交官在一月份放棄了本週早些時候的大幅拋售後的反彈。週二，道瓊指數和那斯達克指數回吐漲幅",
-        "watch": [
-          "下一季／全年財測是否再次上修或下修",
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null,
-      "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "MARKET",
-      "group": "市場重點",
-      "tag": "題材",
-      "title": "人工智慧強勁反彈後，美光獲利未能給人留下深刻印象，納斯達剋期貨下跌——NVDA、MU、MRNA、GOOG成為焦點",
-      "summary": "",
-      "originalTitle": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa0JuZUh0UnUxSWRlT3VVUDZoaUxTUnZrbDJlWlJQbkwtOHBpYU9xS2lPVDV1SG1mWHFJSGVMc050Zmk3aGhoVVlQOVR2Z2RqNTJPRVZEMlZENTI1UTQ4V1BLbmlxSnctTk5qM1NYSFlBbm1ma21pNGF2SjhqTGo1MTR1UnpZTlZlbkE4cnNFN2Y2MDJlUzFUX3RMby1xMF9MaGhlWWlEQThmaFlvMm1XU3VDdTlWYldla0JXd0x3aG9BMS1Kb3dTYU5NS2tLUEgtaEdmYmE1SDN6WXhnSmZUcks1UlNBNmJ3akptSE90QzJfQUEybnZnNTk3SEtrWHJZeFRuX1hB?oc=5",
-      "ts": "2026-12-19T20:34:14+00:00",
-      "sourceType": "market_search",
-      "marketWide": true,
-      "analystPriority": false,
-      "relatedTickers": [
-        "MU"
-      ],
-      "eventType": "",
-      "score": 11.55,
       "featured": false,
       "translated": true,
       "investorBrief": {
