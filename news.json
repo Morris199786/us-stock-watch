@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 21:54 台灣時間",
+  "updatedAt": "2026-12-21 21:58 台灣時間",
   "historyUpdatedDate": "2026-12-21",
   "historyLastAttemptAt": "2026-12-20T16:06:22.665302+00:00",
   "historyItemCount": 800,
@@ -38,8 +38,8 @@
         "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
         "sourceQuality": "body"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -69,6 +69,46 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MU",
+      "group": "記憶體／儲存",
+      "tag": "題材",
+      "title": "美光科技在 5 年內將 10,000 美元變成了 95,000 美元。 Sandisk 在 3 個月內損失了 54%",
+      "summary": "兩家晶片製造商都公佈了創紀錄的季度業績，而華爾街仍然將它們作為內存交易一起拋售。仔細觀察誰控制著供應、合約和定價權，兩隻股票開始講述截然不同的故事。",
+      "originalTitle": "Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months",
+      "originalSummary": "Both chipmakers posted record quarters, and Wall Street still dumped them together as one memory trade. Look closer at who controls supply, contracts, and pricing power, and the two stocks start to tell very different stories.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-turned-10-000-95-134531215.html",
+      "ts": "2026-12-21T13:45:31+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": -6.215326641932517,
+      "relatedTickers": [
+        "MU",
+        "SNDK"
+      ],
+      "eventType": "跨公司事件",
+      "score": 24.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "兩家晶片製造商都公佈了創紀錄的季度業績，而華爾街仍然將它們作為內存交易一起拋售。仔細觀察誰控制著供應、合約和定價權，兩隻股票開始講述截然不同的故事。",
+        "numbers": [
+          "$10,000",
+          "$95,000",
+          "54%"
+        ],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "兩家晶片製造商都公佈了創紀錄的季度業績，而華爾街仍然將它們作為內存交易一起拋售。仔細觀察誰控制著供應、合約和定價權，兩隻股票開始講述截然不同的故事。",
+        "watch": [
+          "合作金額、出貨時程與實際營收貢獻",
+          "供需是否持續，以及價格／毛利是否同步改善"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -109,6 +149,42 @@
       "top10Rank": null
     },
     {
+      "ticker": "INTC",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "英特爾的波動性考驗著為股息而購買英特爾的退休人員",
+      "summary": "英特爾今年已經數十次單日波動7%或以上，即使獲利超出預期也無法保護股東。對於任何靠支出為生的人來說，投資組合中的一個數字決定了每次瘋狂交易的傷害程度。",
+      "originalTitle": "Intel’s Volatility Tests Retirees Who Bought It for the Dividends",
+      "originalSummary": "Intel has swung 7% or more in a single day dozens of times this year, and even beating earnings could not protect shareholders. For anyone living off the payout, one number in the portfolio decides how much each wild session hurts.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-volatility-tests-retirees-bought-133908299.html",
+      "ts": "2026-12-21T13:39:08+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.35842293906809264,
+      "relatedTickers": [
+        "INTC"
+      ],
+      "eventType": "新題材",
+      "score": 16.5,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "英特爾今年已經數十次單日波動7%或以上，即使獲利超出預期也無法保護股東。對於任何靠支出為生的人來說，投資組合中的一個數字決定了每次瘋狂交易的傷害程度。",
+        "numbers": [
+          "7%"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "英特爾今年已經數十次單日波動7%或以上，即使獲利超出預期也無法保護股東。對於任何靠支出為生的人來說，投資組合中的一個數字決定了每次瘋狂交易的傷害程度。",
+        "watch": [
+          "後續是否出現可量化的營收、毛利或訂單數據"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
@@ -134,6 +210,43 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "APP",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "AppLovin 2026 年遭遇 29% 的低迷：兩位華爾街分析師預測今日買進的投資人將獲得 22% 的回報",
+      "summary": "華爾街兩個最樂觀的聲音認為 AppLovin 的價格要高得多，但共識目標已經與該股的反彈相符。 Peers Trade Desk 和 Unity 講述了截然不同的故事，這種差距引發了一個尖銳的問題：接下來會發生什麼。",
+      "originalTitle": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns for Investors Who Buy in Today",
+      "originalSummary": "Two of Wall Street's most bullish voices see far higher prices for AppLovin, yet the consensus target already matches the stock's rebound. Peers Trade Desk and Unity tell very different stories, and the gap raises a sharp question about what comes next.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-suffered-29-downturn-2026-133651102.html",
+      "ts": "2026-12-21T13:36:51+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 9.249466761464632,
+      "relatedTickers": [
+        "APP"
+      ],
+      "eventType": "",
+      "score": 12.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "華爾街兩個最樂觀的聲音認為 AppLovin 的價格要高得多，但共識目標已經與該股的反彈相符。 Peers Trade Desk 和 Unity 講述了截然不同的故事，這種差距引發了一個尖銳的問題：接下來會發生什麼。",
+        "numbers": [
+          "29%",
+          "22%"
+        ],
+        "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "stance": "華爾街兩個最樂觀的聲音認為 AppLovin 的價格要高得多，但共識目標已經與該股的反彈相符。 Peers Trade Desk 和 Unity 講述了截然不同的故事，這種差距引發了一個尖銳的問題：接下來會發生什麼。",
+        "watch": [
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
+        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
@@ -239,6 +352,45 @@
       "top10Rank": null
     },
     {
+      "ticker": "ORCL",
+      "group": "Cloud／Software／AI 應用",
+      "tag": "題材",
+      "title": "甲骨文股價能否觸及 170 美元？",
+      "summary": "週五，甲骨文股價收在 120 美元左右，較去年最高收盤價低 50% 以上。大幅上漲的理由很簡單。甲骨文已與客戶簽訂了多年的人工智慧資料中心合同，如果該業務轉化為銷售，然後轉化為現金，那麼今天的價格可能看起來很低。為了實現這一目標，甲骨文必須使其資料中心按時上線，投入這些資料中心的資金也必須持續投入。",
+      "originalTitle": "Can Oracle Stock Hit $170?",
+      "originalSummary": "Oracle stock closed at about $120 on Friday, more than 50% below its highest close of the past year. The case for a big rise is simple. Oracle has signed customers to years of contracts for its AI data centers, and if that business turns into sales and then into cash, today's price could look low. For that to happen, Oracle has to bring its data centers online on time, and the money it is pouring into them has to start coming back. So how much of that signed business has Oracle turned into sales",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-hit-170-133013712.html",
+      "ts": "2026-12-21T13:30:13+00:00",
+      "sourceType": "ticker_feed",
+      "analystPriority": false,
+      "movePct": 0.3749687526039436,
+      "relatedTickers": [
+        "ORCL"
+      ],
+      "eventType": "",
+      "score": 6.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "週五，甲骨文股價收在 120 美元左右，較去年最高收盤價低 50% 以上。大幅上漲的理由很簡單。甲骨文已與客戶簽訂了多年的人工智慧資料中心合同，如果該業務轉化為銷售，然後轉化為現金，那麼今天的價格可能看起來很低。為了實現這一目標，甲骨文必須使其資料中心按時上線，投入這些資料中心的資金也必須持續投入。",
+        "numbers": [
+          "$170",
+          "$120",
+          "50%"
+        ],
+        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "stance": "週五，甲骨文股價收在 120 美元左右，較去年最高收盤價低 50% 以上。大幅上漲的理由很簡單。甲骨文已與客戶簽訂了多年的人工智慧資料中心合同，如果該業務轉化為銷售，然後轉化為現金，那麼今天的價格可能看起來很低。為了實現這一目標，甲骨文必須使其資料中心按時上線，投入這些資料中心的資金也必須持續投入。",
+        "watch": [
+          "合作金額、出貨時程與實際營收貢獻",
+          "AI 需求是否能轉成實際訂單、使用量或資本支出"
+        ],
+        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "MARKET",
       "group": "市場重點",
       "tag": "題材",
@@ -254,6 +406,36 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 9.75,
+      "featured": false,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "利空",
+      "title": "過去 10 次經濟衰退之前的衰退訊號即將再次閃現。這是投資者現在應該做的",
+      "summary": "",
+      "originalTitle": "A Recession Signal That Preceded the Last 10 Downturns Is Close to Flashing Again. Here's What Investors Should Do Now",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1pvbzVRUTJlYmt2eFE1MWFycjhZZWJZM1VqczlGelhUbk8xRGVWSzVNT2w4WGdLdUtrbGdRcHFuOFNuNENueThVSDBPQWZBeTk1b04zT29NbC1jc2MzZVdZb01FZUNnTkc4WXdwdk12TDdXWUh1cFZOYmFHZUpmY3FlbXJWelV3ckx2SmpzMzNWOWxjTmFYcEVmZTZtcGw1ZDZQZ3BURkVYNUtSM21FX3BFNVpteG4x?oc=5",
+      "ts": "2026-12-21T13:25:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 20.25,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -353,12 +535,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "美国股市将高开，随着投资者重新关注美联储而非地缘政治，期货基调趋于坚挺。今天的主要推动因素是市场越来越相信可能会再次加息。目前期货市场的定价意味着美联储在 2027 年 1 月会议上加息的可能性为 83%。紐約聯邦儲備銀行主席約翰威廉斯表示，可能需要採取更緊縮的政策，這使得降息的希望暫時受到抑制。",
+        "event": "美國股市將高開，隨著投資人重新關注聯準會而非地緣政治，期貨基調趨於堅挺。今天的主要推動因素是市場越來越相信可能會再次升息。目前期貨市場的定價意味著聯準會在 2027 年 1 月會議上升息的可能性為 83%。紐約聯邦儲備銀行主席約翰威廉斯表示，可能需要收緊政策，這使得降息希望暫時受到抑制。",
         "numbers": [
           "83%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "美國股市將高開，隨著投資人重新關注聯準會而非地緣政治，期貨基調趨於堅挺。今天的主要推動因素是市場越來越相信可能會再次升息。目前期貨市場的定價意味著聯準會在 2027 年 1 月會議上升息的可能性為 83%。紐約聯邦儲備銀行主席約翰威廉斯表示，可能需要採取更緊縮的政策，這使得降息的希望暫時受到抑制。",
+        "stance": "美國股市將高開，隨著投資人重新關注聯準會而非地緣政治，期貨基調趨於堅挺。今天的主要推動因素是市場越來越相信可能會再次升息。目前期貨市場的定價意味著聯準會在 2027 年 1 月會議上升息的可能性為 83%。紐約聯邦儲備銀行主席約翰威廉斯表示，可能需要收緊政策，這使得降息希望暫時受到抑制。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -366,7 +548,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 10
+      "top10Rank": 9
     },
     {
       "ticker": "MSFT",
@@ -402,7 +584,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 8
+      "top10Rank": 7
     },
     {
       "ticker": "NBIS",
@@ -697,7 +879,7 @@
       ],
       "eventType": "",
       "score": 198.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -716,7 +898,7 @@
       "group": "CSP",
       "tag": "題材",
       "title": "Alphabet 股票在 2026 年經歷了波動。以下是 2027 年之前的 3 個要點。",
-      "summary": "Alphabet's stock has been volatile in 2026, with investors weighing its strong business performance against rising AI spending and uncertainty about the future of Google Search.",
+      "summary": "",
       "originalTitle": "Alphabet Stock Has Had a Volatile Ride in 2026. Here Are 3 Takeaways Before 2027.",
       "originalSummary": "Alphabet's stock has been volatile in 2026, with investors weighing its strong business performance against rising AI spending and uncertainty about the future of Google Search.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-had-volatile-ride-123502793.html",
@@ -729,13 +911,13 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "Alphabet's stock has been volatile in 2026, with investors weighing its strong business performance against rising AI spending and uncertainty about the future of Google Search.",
+        "event": "Alphabet 的股價在 2026 年一直波動較大，投資者將其強勁的業務表現與不斷增長的人工智慧支出以及Google搜尋未來的不確定性進行權衡。",
         "numbers": [],
         "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "Alphabet's stock has been volatile in 2026, with investors weighing its strong business performance against rising AI spending and uncertainty about the future of Google Search.",
+        "stance": "Alphabet 的股價在 2026 年一直波動較大，投資者將其強勁的業務表現與不斷增長的人工智慧支出以及Google搜尋未來的不確定性進行權衡。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -784,7 +966,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "市場熱議：英偉達透過與中國有聯繫的客戶提高了在東南亞的銷售額",
-      "summary": "據《華爾街日報》週日援引法庭報道稱，英偉達 (NVDA) 提高了在東南亞向為中國公司提供運算能力的客戶的銷售額，這些客戶依賴該晶片製造商的寬鬆監管、合規捷徑和幕後解決方案",
+      "summary": "",
       "originalTitle": "Market Chatter: Nvidia Boosted Sales in Southeast Asia Through Customers With Ties to China",
       "originalSummary": "Nvidia (NVDA) boosted sales in Southeast Asia to customers involved in providing computing power to Chinese companies who relied on the chipmaker's loose oversight, compliance shortcuts and behind-the-scenes workarounds, The Wall Street Journal reported Sunday, citing court",
       "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-boosted-sales-123239681.html",
@@ -798,7 +980,7 @@
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "據《華爾街日報》週日援引法庭報道稱，英偉達 (NVDA) 提高了在東南亞向為中國公司提供運算能力的客戶的銷售額，這些客戶依賴該晶片製造商的寬鬆監管、合規捷徑和幕後解決方案",
@@ -820,7 +1002,7 @@
       "group": "CSP",
       "tag": "題材",
       "title": "「就業機會減少，稅收減少，生活成本上升」：安東尼龐普里亞諾猛烈抨擊紐約市送貨法案，馬姆達尼慶祝贏得亞馬遜",
-      "summary": "紐約市以 41 比 8 的投票結果通過了市長 Zohran Mamdani 的送貨保護法案，改變了亞馬遜使用第三方送貨承包商的方式。投資者安東尼·龐普里亞諾(Anthony Pompliano)批評了這項法律，警告說這可能意味著就業機會減少、稅收收入減少…",
+      "summary": "",
       "originalTitle": "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
       "originalSummary": "Quick Read New York City passed Mayor Zohran Mamdani’s Delivery Protection Act in a 41-8 vote, changing how Amazon can use third-party delivery contractors. Investor Anthony Pompliano criticized the law, warning it could mean fewer jobs, lower tax revenue and...",
       "url": "https://finance.yahoo.com/economy/policy/articles/fewer-jobs-less-tax-revenue-123005868.html",
@@ -833,7 +1015,7 @@
       ],
       "eventType": "",
       "score": 3.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "紐約市以 41 比 8 的投票結果通過了市長 Zohran Mamdani 的送貨保護法案，改變了亞馬遜使用第三方送貨承包商的方式。投資者安東尼·龐普里亞諾(Anthony Pompliano)批評了這項法律，警告說這可能意味著就業機會減少、稅收收入減少…",
@@ -1016,7 +1198,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "A flaw hidden inside a fuel tank dome erased billions from Rocket Lab and pushed its biggest rocket back a year. Analysts still see a record backlog, but one test flight decides whether their optimism holds.",
+        "event": "隱藏在燃料箱圓頂內的缺陷使火箭實驗室損失了數十億美元，並使最大的火箭推遲了一年。分析師仍認為訂單積壓創歷史新高，但一次試飛將決定他們的樂觀情緒是否成立。",
         "numbers": [
           "45%",
           "80%"
@@ -1470,7 +1652,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 7
+      "top10Rank": 6
     },
     {
       "ticker": "RKLB",
@@ -1603,12 +1785,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "儘管半導體和科技股已經復甦，但比特幣仍低於 5 萬美元。 Anthropic 的股價在週五創下了首次公開募股後的新紀錄，隨後該公司計劃於週一加入納斯達克 100 指數。週三公佈的 11 月個人消費支出 (PCE) 通膨報告是本周宏觀經濟的主要催化劑。",
+        "event": "儘管半導體和科技股已經復甦，但比特幣仍低於 5 萬美元。 Anthropic 股價於週五創下首次公開募股後的新紀錄，隨後該公司計劃於週一加入納斯達克 100 指數。週三公佈的 11 月個人消費支出 (PCE) 通膨報告是本周宏觀經濟的主要催化劑。",
         "numbers": [
           "$50,000,"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "儘管半導體和科技股已經復甦，但比特幣仍低於 5 萬美元。 Anthropic 的股價在週五創下了首次公開募股後的新紀錄，隨後該公司計劃於週一加入納斯達克 100 指數。週三公佈的 11 月個人消費支出 (PCE) 通膨報告是本周宏觀經濟的主要催化劑。",
+        "stance": "儘管半導體和科技股已經復甦，但比特幣仍低於 5 萬美元。 Anthropic 股價於週五創下首次公開募股後的新紀錄，隨後該公司計劃於週一加入納斯達克 100 指數。週三公佈的 11 月個人消費支出 (PCE) 通膨報告是本周宏觀經濟的主要催化劑。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -1616,7 +1798,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 8
     },
     {
       "ticker": "MARKET",
@@ -1867,10 +2049,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "AppLovin 是 Trade Desk、Magnite 和 Meta Platforms 的四檔股票中收益最昂貴的股票。它的成長速度也比任何一家公司都要快，並將更多的銷售額轉化為營業利潤。因此，該業務的領先地位是否足以證明該集團支付最高價格是合理的。",
+        "event": "AppLovin 是 Trade Desk、Magnite 和 Meta Platforms 的四檔股票中收益最昂貴的股票。它的成長速度也比任何一家公司都要快，並將更多的銷售額轉化為營業利潤。因此，這種業務領先地位是否足以證明該集團支付最高價格是合理的。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "AppLovin 是 Trade Desk、Magnite 和 Meta Platforms 的四檔股票中收益最昂貴的股票。它的成長速度也比任何一家公司都要快，並將更多的銷售額轉化為營業利潤。因此，該業務的領先地位是否足以證明該集團支付最高價格是合理的。",
+        "stance": "AppLovin 是 Trade Desk、Magnite 和 Meta Platforms 的四檔股票中收益最昂貴的股票。它的成長速度也比任何一家公司都要快，並將更多的銷售額轉化為營業利潤。因此，這種業務領先地位是否足以證明該集團支付最高價格是合理的。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進"
         ],
@@ -2313,10 +2495,10 @@
       "group": "NeoCloud／AI 算力",
       "tag": "題材",
       "title": "Cantor Fitzgerald 降評 NBIS 至 Neutral",
-      "summary": "",
+      "summary": "Title: Just a moment... URL Source: http://www.tipranks.com/news/nebius-downgraded-to-neutral-from-overweight-at-cantor-fitzgerald Final URL: https://www.tipranks.com/news/nebius-downgraded-to-neutral-from-overweight-at-cantor-fitzgerald Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: www.tipranks.com Performing security verification This website uses a security service to protect against malicio",
       "originalTitle": "Nebius downgraded to Neutral from Overweight at Cantor Fitzgerald",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVRpel9hZFVnZEhsMlNubWt1X3dzQ01KbDdtODBvR2RhYXBOQ3R6UGZONkhiaUVnS2RjZzNsS2xJVlJDVUVMejNVaGozN2lvcUt0VHFwOUo1ZGJxNlcta3JocGVMYmRDU0dYSVJJNHRWbEc5SVlZZHVuVHV5MS1obE1PUXNUTnFmYkUwXzlUMjVSNzZza1dlNm1mMjF0dDR5R0EyVTh0UC1tX0p1M0I1MmV6S0pkZw?oc=5",
+      "originalSummary": "Title: Just a moment... URL Source: http://www.tipranks.com/news/nebius-downgraded-to-neutral-from-overweight-at-cantor-fitzgerald Final URL: https://www.tipranks.com/news/nebius-downgraded-to-neutral-from-overweight-at-cantor-fitzgerald Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: www.tipranks.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "url": "https://www.tipranks.com/news/nebius-downgraded-to-neutral-from-overweight-at-cantor-fitzgerald",
       "ts": "2026-12-21T11:10:42+00:00",
       "sourceType": "tipranks_broker",
       "analystPriority": true,
@@ -2339,7 +2521,7 @@
         "NBIS"
       ],
       "eventType": "",
-      "score": 255.0,
+      "score": 258.0,
       "featured": false,
       "translated": true,
       "investorBrief": {
@@ -2352,7 +2534,8 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 1
+      "top10Rank": 1,
+      "detailSource": "yahoo_or_article_metadata"
     },
     {
       "ticker": "MARKET",
@@ -2439,7 +2622,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "主要要點 Planet Labs 股價較 5 月 28 日高點下跌 74%，太空股拋售也對 Rocket Lab 和 AST SpaceMobile 造成打擊。大部分下跌看起來像是太空泡沫破滅，因為 Planet 的營收在過去三個季度分別成長了 42%、58% 和 32%。",
+        "event": "主要要點 Planet Labs 股價較 5 月 28 日高點下跌 74%，太空股拋售也打擊了 Rocket Lab 和 AST SpaceMobile。大部分下跌看起來像是太空泡沫破滅，因為 Planet 的營收在過去三個季度分別成長了 42%、58% 和 32%。",
         "numbers": [
           "74%",
           "42%",
@@ -2447,7 +2630,7 @@
           "32%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "主要要點 Planet Labs 股價較 5 月 28 日高點下跌 74%，太空股拋售也對 Rocket Lab 和 AST SpaceMobile 造成打擊。大部分下跌看起來像是太空泡沫破滅，因為 Planet 的營收在過去三個季度分別成長了 42%、58% 和 32%。",
+        "stance": "主要要點 Planet Labs 股價較 5 月 28 日高點下跌 74%，太空股拋售也打擊了 Rocket Lab 和 AST SpaceMobile。大部分下跌看起來像是太空泡沫破滅，因為 Planet 的營收在過去三個季度分別成長了 42%、58% 和 32%。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -2558,196 +2741,6 @@
         ],
         "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
         "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "META",
-      "group": "CSP",
-      "tag": "題材",
-      "title": "根據 Marathon 執行長的說法，Meta 的債券交易價格「低了兩到三級」。其資本支出法案就是原因",
-      "summary": "",
-      "originalTitle": "Meta’s Bonds Trade Like They’re “Two or Three Notches Lower,” per Marathon’s CEO. Its Capex Bill Is Why",
-      "originalSummary": "Key TakeawaysAsked about Meta and Nvidia, Bruce Richards, who heads CVC Marathon, said AA names trade as though they’re two or three notches lower in credit. He ties it to heavy borrowing for the AI build, and Meta’s total debt, leases included, more than doubled in a year to $115 billion.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-bonds-trade-two-three-110619312.html",
-      "ts": "2026-12-21T11:06:19+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 1.230463199772669,
-      "relatedTickers": [
-        "META",
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "關鍵要點 當被問及 Meta 和 Nvidia 時，CVC Marathon 負責人 Bruce Richards 表示，AA 名稱的交易就好像它們的信用度低了兩到三個等級。他將其與人工智慧建設的大量借貸聯繫在一起，Meta 的總債務（包括租賃）在一年內增加了一倍多，達到 1,150 億美元。",
-        "numbers": [
-          "$115 billion",
-          "115 billion"
-        ],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "關鍵要點 當被問及 Meta 和 Nvidia 時，CVC Marathon 負責人 Bruce Richards 表示，AA 名稱的交易就好像它們的信用度低了兩到三個等級。他將其與人工智慧建設的大量借貸聯繫在一起，Meta 的總債務（包括租賃）在一年內增加了一倍多，達到 1,150 億美元。",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "NVDA",
-      "group": "AI 運算／AI 晶片",
-      "tag": "題材",
-      "title": "英偉達 (NVDA) 股票看起來很便宜",
-      "summary": "",
-      "originalTitle": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
-      "originalSummary": "NVIDIA has been through a wild few years on the market, with sharp swings in sentiment around AI, export controls and its leadership, which leaves a straightforward question for investors today. Is the current share price, at US$141.22 at the last close, adequately supported by the earnings the business is generating? Over the past 5 years the stock has returned about 359.0%, putting a lot of accumulated optimism about NVIDIA’s profit power under the microscope. Recent headlines around...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-stock-looks-bargain-110605757.html",
-      "ts": "2026-12-21T11:06:05+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 2.5041736227044975,
-      "relatedTickers": [
-        "NVDA"
-      ],
-      "eventType": "",
-      "score": 18.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "英偉達在市場上經歷了瘋狂的幾年，圍繞著人工智慧、出口管制及其領導地位的情緒急劇波動，這給今天的投資者留下了一個直截了當的問題。目前股價（最後收盤價為 141.22 美元）是否得到了該業務產生的利潤的充分支撐？在過去 5 年裡，該股的回報率約為 359.0%，將人們對 NVIDIA 獲利能力累積的大量樂觀情緒置於顯微鏡下。最近的頭條新聞圍繞著...",
-        "numbers": [
-          "$141.22",
-          "359.0%"
-        ],
-        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "英偉達在市場上經歷了瘋狂的幾年，圍繞著人工智慧、出口管制及其領導地位的情緒急劇波動，這給今天的投資者留下了一個直截了當的問題。目前股價（最後收盤價為 141.22 美元）是否得到了該業務產生的利潤的充分支撐？在過去 5 年裡，該股的回報率約為 359.0%，將人們對 NVIDIA 獲利能力累積的大量樂觀情緒置於顯微鏡下。最近的頭條新聞圍繞著...",
-        "watch": [
-          "評級是否持續，以及後續是否有其他大型券商跟進",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "HPE",
-      "group": "AI Server／資料中心硬體",
-      "tag": "題材",
-      "title": "HPE 股票一年內會下跌多少？",
-      "summary": "",
-      "originalTitle": "How Far Could HPE Stock Fall In A Year?",
-      "originalSummary": "Hewlett Packard Enterprise sells the servers, storage and network gear that companies use to run AI. On November 23, it told investors it expects memory and other key parts to stay scarce until at least the second half of 2028. When parts are short, how fast HPE can ship the orders it already holds, and what it pays to build them, both get harder to predict, and so does the stock. If you own the shares, how far could they move on you over the coming year.",
-      "url": "https://finance.yahoo.com/markets/options/articles/far-could-hpe-stock-fall-110018699.html",
-      "ts": "2026-12-21T11:00:18+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 2.481442205726414,
-      "relatedTickers": [
-        "HPE"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "惠普企業銷售公司用於運行人工智慧的伺服器、儲存和網路設備。 11 月 23 日，該公司告訴投資者，預計記憶體和其他關鍵零件至少在 2028 年下半年之前都將保持稀缺狀態。當零件短缺時，HPE 能夠以多快的速度運送其已持有的訂單，以及建造這些訂單所需的費用都變得更難預測，股價也是如此。如果您擁有這些股票，它們在未來一年會對您產生多大的影響。",
-        "numbers": [],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "11 月 23 日，該公司告訴投資者，預計記憶體和其他關鍵零件至少在 2028 年下半年之前都將保持稀缺狀態。當零件短缺時，HPE 能夠以多快的速度運送其已持有的訂單，以及建造這些訂單所需的費用都變得更難預測，股價也是如此。如果您擁有這些股票，它們在未來一年會對您產生多大的影響。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "PLTR",
-      "group": "Cloud／Software／AI 應用",
-      "tag": "利空",
-      "title": "Mizuho 調整 PLTR 目標價至 $230",
-      "summary": "",
-      "originalTitle": "Weekly Recap: Palantir U.S. commercial revenue tops government and Mizuho cuts target to $230",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbEdkWGlwSmxIdDBpSlQ4a1NwZ0hxUHJzbGVoWmFjZ2d5eVV1SkljcVEtUzd2czFtQnhmSXd6WlZ5ejRBSV90MEJEOTBKX0J6VXYza19salJscklJRnZKdDdobHNwQXZQMlBEbFFBZ05hUHRxbG1mekg2LVhLbHRYMFpTaDZxN1MtOTRFcl9FVm1SSTNmWWQ5QU84Zi12SG5aeWtkNlJEOUFFX0FhWm92cUJDUGFpTFVtdGNkN1R3U0xQQkNIUlpZV3ZzdVNPNzhUMGVOSnRWQ0pqMUU5a3ZNcTBhZV9aaEk?oc=5",
-      "ts": "2026-12-21T11:00:00+00:00",
-      "sourceType": "broker_search",
-      "analystPriority": true,
-      "analystDetails": [
-        {
-          "broker": "Mizuho",
-          "analyst": "",
-          "rating": "",
-          "action": "",
-          "newTarget": "$230",
-          "oldTarget": "",
-          "reason": "商業收入超過政府收入，瑞穗將目標下調至 230 美元",
-          "reasonConfidence": "medium",
-          "targetTicker": "PLTR",
-          "targetCompany": "Palantir"
-        }
-      ],
-      "relatedTickers": [
-        "PLTR"
-      ],
-      "eventType": "",
-      "score": 198.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "被評級公司：Palantir（PLTR）｜券商：Mizuho｜目標價：$230｜調整原因：商業收入超過政府收入，瑞穗將目標下調至 230 美元",
-        "numbers": [
-          "$230"
-        ],
-        "why": "調整原因：商業收入超過政府收入，瑞穗將目標下調至 230 美元",
-        "stance": "",
-        "watch": [],
-        "takeaway": "調整原因：商業收入超過政府收入，瑞穗將目標下調至 230 美元",
-        "sourceQuality": "analyst_structured"
-      },
-      "top10": true,
-      "top10Rank": 6
-    },
-    {
-      "ticker": "CRWV",
-      "group": "NeoCloud／AI 算力",
-      "tag": "題材",
-      "title": "每週回顧：CoreWeave 營收成長 168%，並宣布融資約 95 億美元",
-      "summary": "",
-      "originalTitle": "Weekly Recap: CoreWeave revenue rose 168% and announced about $9.5 billion in financing",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGdmRFRKbVFIMi1jcHA0aE9oUy1mYmJYV0k4OG1XUGF0UUQ5VS1PZ3A4a2Z0QWdvQ2puSm1FeVoyWDdrTmlmRTRjQTFoaUdOZWFmNnR6SWE4cHl6QUdSTzU2VG1xNnpjUS1taS1hRWFsYXlLVExmVjJOZWVVNFZKVzNwUlVXVGhZcUxLMDJrREcyTFdpX21jY2ZiUkNrNzVUTFBPc0pxaGs4TjlwV1BJdHZzSUhzcmdQb2RKYUpKekk0RGp3WDZadjlHdV9iLTQ1eGRGMEV1ekw0Q0lsamZZ?oc=5",
-      "ts": "2026-12-21T11:00:00+00:00",
-      "sourceType": "active_search",
-      "movePct": 7.5566750629722845,
-      "relatedTickers": [
-        "CRWV"
-      ],
-      "eventType": "",
-      "analystPriority": false,
-      "score": 11.25,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
       },
       "top10": false,
       "top10Rank": null
@@ -5240,7 +5233,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Redwire 與 Rocket Lab：哪隻太空股的營收趨勢較好？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 767 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/charts/2026/12/17/redwire-vs-rocket-lab-which-space-stock-has-better-the-better-revenue-trend/",
@@ -5257,13 +5250,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "767 %",
           "199 %"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -5643,7 +5636,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "為什麼 AST SpaceMobile 股票剛剛暴漲",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "Why AST SpaceMobile Stock Just Popped",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 783 %* — a market-crushing outperformance compared to 201 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/better-buy/2026/12/14/ast-spacemobile-vs-rocket-lab-which-space-stock-is-a-better-buy-for-2027/",
@@ -5659,13 +5652,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "783 %",
           "201 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -5835,7 +5828,7 @@
       "group": "光通訊／網通",
       "tag": "題材",
       "title": "Fabrinet 能否在人工智慧資料中心需求不斷增長的情況下維持成長？",
-      "summary": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "Can Fabrinet Sustain Its Growth Amid Rising AI Data Center Demand?",
       "originalSummary": "Sundry Photography/iStock Editorial via Getty Images Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, but may initiate a beneficial Long position through a purchase of the stock, or the purchase of call options or similar derivatives in FN over the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4978625-fabrinet-growth-is-increasing-and-the-stock-is-much-cheaper",
@@ -5851,10 +5844,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "Sundry Photography/iStock 社論來自 Getty Images 分析師披露：我/我們在上述任何一家公司中都沒有股票、期權或類似衍生品頭寸，但可能會在未來 72 小時內通過購買 FN 股票、或購買看漲期權或類似衍生品來建立有益的多頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -9842,7 +9835,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "波音向客戶交付首架 737-7",
-      "summary": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+      "summary": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
       "originalTitle": "Boeing delivers first 737-7 to customer",
       "originalSummary": "The delivery represents a major milestone for both the aerospace manufacturer and the Dallas-based carrier . Southwest Airlines , which operates an all- 737 fleet , originally selected the 737-7 to modernize its network and replace older 737-700 models. Following an extended development and certification timeline, the handover formally transitions the program from production into airline readiness. Boeing engineered the 737-7 specifically to align with Southwest’s domestic and near-international route structure. The narrowbody aircraft bridges the capacity gap in the 737 MAX family, allowing the carrier to serve high-frequency, medium-density markets efficiently while maintaining fleet commonality across pilot training and maintenance operations. Before carrying paying passengers, the new jet will undergo Southwest’s comprehensive operational and safety make-ready protocols . These internal procedures ensure the aircraft meets all carrier-specific equipment standards, cabin configurations, and regulatory compliance checks ahead of daily flight schedules. “We are excited to take our first 737-7 delivery and I congratulate the many people from Boeing and Southwest who have worked tirelessly to reach this monumental occasion,” said Andrew Watterson , chief operating officer at Southwest Airlines . “We’ll immediately begin putting the plane into our operational and safety make-ready protocols before it enters revenue service in the first quarter of 2027 .” Looking ahead, the 737-7 will play a central role in Southwest Airlines’ fleet renewal and capacity management strategy throughout the remainder of the decade. As additional deliveries follow, the airline aims to enhance fuel efficiency, reduce operating costs, and expand route flexibility across North America.",
       "url": "https://aviationnews.eu/news/2026/12/boeing-delivers-first-737-7-aircraft-to-launch-customer-southwest-airlines/",
@@ -9858,10 +9851,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+        "event": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+        "stance": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "合作金額、出貨時程與實際營收貢獻",
@@ -11828,7 +11821,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 與 Rocket Lab：2027 哪種太空股票比較值得買？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 767 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/better-buy/2026/12/14/ast-spacemobile-vs-rocket-lab-which-space-stock-is-a-better-buy-for-2027/",
@@ -11845,13 +11838,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "767 %",
           "199 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -13362,7 +13355,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "波音公司表示，越南新富國航空訂購了多達 20 架 777-9 噴射機",
-      "summary": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+      "summary": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
       "originalTitle": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets",
       "originalSummary": "Vietnam's first 777X customer will expand its long-haul international network 777-9 will complement the airline's future 787 fleet and support its premium travel offering MIAMI, Dec. 13, 2026 /PRNewswire/ -- Boeing [NYSE: BA] and Sun PhuQuoc Airways (SPA) today announced the Vietnamese carrier is the newest 777X customer with an order for up to 20 777-9 airplanes. The order will support the airline's international expansion and its vision of developing Phu Quoc, a tropical island off Vietnam's southwestern coast, into a global tourism destination.",
       "url": "https://finance.yahoo.com/technology/articles/boeing-sun-phuquoc-airways-announce-000800160.html",
@@ -13379,10 +13372,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+        "event": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+        "stance": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -14208,7 +14201,7 @@
       "group": "核能／鈾",
       "tag": "題材",
       "title": "Centrus Energy Corp. (LEU) 最新股票新聞與頭條",
-      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+      "summary": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
       "originalTitle": "Centrus Energy Corp. (LEU) Latest Stock News & Headlines",
       "originalSummary": "Analysts have been eager to weigh in on the Energy sector with new ratings on Centrus Energy ( LEU ), Ovintiv ( OVV ) and LandBridge Company LLC Class A ( LB ). Barclays analyst Christine Cho CFA maintained a Hold rating on Centrus Energy today and set a price target of $149.00 . The company’s shares closed last Tuesday at $76.99. According to TipRanks.com , CFA is ranked #11725 out of 12643 analysts. Currently, the analyst consensus on Centrus Energy is a Moderate Buy with an average price target of $172.88, a 129.5% upside from current levels. In a report issued on November 24, TipRanks – PerPlexity also reiterated a Hold rating on the stock with a $87.00 price target. See the top stocks recommended by analysts >> Barclays analyst Betty Jiang maintained a Buy rating on Ovintiv today and set a price target of $85.00 . The company’s shares closed last Tuesday at $61.21. According to TipRanks.com , Jiang is a 3-star analyst with an average return of 1.1% and a 46.3% success rate. Jiang covers the NA sector, focusing on stocks such as California Resources Corp, Occidental Petroleum, and Antero Resources. Ovintiv has an analyst consensus of Strong Buy, with a price target consensus of $80.17, representing a 29.2% upside. In a report issued on November 27, RBC Capital also maintained a Buy rating on the stock with a $92.00 price target. Barclays analyst Theresa Chen maintained a Hold rating on LandBridge Company LLC Class A today and set a price target of $84.00 . The company’s shares closed last Tuesday at $80.37, close to its 52-week high of $84.70. According to TipRanks.com , Chen is a top 100 analyst with an average return of 17.1% and a 72.8% success rate. Chen covers the NA sector, focusing on stocks such as Waterbridge Infrastructure LLC Class A, Excelerate Energy, Inc. Class A, and Enterprise Products Partners.",
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/LEU/pressreleases/9221000/analysts-offer-insights-on-energy-companies-centrus-energy-leu-ovintiv-ovv-and-landbridge-company-llc-class-a-lb/",
@@ -14225,7 +14218,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "event": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "numbers": [
           "$149.00",
           "$76.99.",
@@ -14233,7 +14226,7 @@
           "$87.00"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持有評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
+        "stance": "分析師一直渴望透過對 Centrus Energy (LEU)、Ovintiv (OVV) 和 LandBridge Company LLC A 級 (LB) 的新評級來評估能源產業。巴克萊分析師 Christine Cho CFA 今天維持 Centrus Energy 的持股評級，並將目標價定為 149.00 美元。該公司股價上週二收在 76.99 美元。根據 TipRanks.com，CFA 在 12643 名分析師中排名第 11725。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -16420,7 +16413,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "Broadcom 將於 12 月 31 日支付下一次股息。在最新 11% 的升息後，每年 20,000 美元的收入是多少",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4977343-broadcom-dividend-growth-machine-coming-for-nvidia",
@@ -16436,13 +16429,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [
           "$20,000",
           "11%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -16784,7 +16777,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Planet Labs：12% 的拋售不會改變我的主權太空論點",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "Planet Labs: A 12% Sell-Off Doesn't Change My Sovereign Space Thesis",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4977114-planet-labs-a-12-percent-sell-off-doesnt-change-my-sovereign-space-thesis",
@@ -16800,12 +16793,12 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [
           "12%"
         ],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -16857,7 +16850,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "隨著看漲反轉模式的發展，火箭實驗室的新價格目標",
-      "summary": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "New Rocket Lab Price Target as Bullish Reversal Pattern Develops",
       "originalSummary": "Daniel Hull/iStock Editorial via Getty Images Analyst’s Disclosure: I/we have a beneficial long position in the shares of RKLB either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4977041-rocket-lab-why-i-believe-the-biggest-upside-remains",
@@ -16875,14 +16868,14 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [],
-        "why": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
-        "stance": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "why": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
+        "stance": "Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進"
         ],
-        "takeaway": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "takeaway": "券商調整理由：Daniel Hull/iStock 社論來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 RKLB 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "sourceQuality": "body"
       }
     },
@@ -16891,7 +16884,7 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "美光科技的下一個人工智慧大賭注與資料中心無關",
-      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "Micron’s Next Big AI Bet Has Nothing to Do With Data Centers",
       "originalSummary": "Analyst’s Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4978812-micron-management-just-made-a-19-billion-bet-on-its-own-stock",
@@ -16907,10 +16900,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "分析師揭露：我/我們在上述任何公司中沒有股票、選擇權或類似衍生性商品頭寸，也沒有計劃在未來 72 小時內啟動任何此類頭寸。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -22640,7 +22633,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通給予樂觀前景，收入和利潤超乎預期",
-      "summary": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
       "originalTitle": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
       "originalSummary": "Broadcom Inc. (AVGO) came out with quarterly earnings of $3.91 per share, beating the Zacks Consensus Estimate of $3.82 per share. This compares to earnings of $1.95 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +2.36%. A quarter ago, it was expected that this chipmaker would post earnings of $3.22 per share when it actually produced earnings of $3.32, delivering a surprise of +3.11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-tops-q4-213502033.html",
@@ -22657,7 +22650,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "numbers": [
           "$3.91",
           "$3.82",
@@ -22665,7 +22658,7 @@
           "$3.22"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "(AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -24064,7 +24057,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "自上次收益報告以來 AST SpaceMobile (ASTS) 下跌 19.3%：能否反彈？",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound?",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -24080,12 +24073,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
@@ -24366,7 +24359,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "不尋常的機器：製造能力加倍，釋放 Multibagger 潛力",
-      "summary": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+      "summary": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
       "originalTitle": "Unusual Machines: Doubling Manufacturing Capacity, Unlocking Multibagger Potential",
       "originalSummary": "Buena Vista Images/DigitalVision via Getty Images Analyst’s Disclosure: I/we have a beneficial long position in the shares of UMAC either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body.",
       "url": "https://seekingalpha.com/article/4976235-unusual-machines-doubling-manufacturing-capacity-unlocking-multibagger-potential",
@@ -24383,10 +24376,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "event": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有任何業務關係。",
+        "stance": "Buena Vista Images/DigitalVision 來自 Getty Images 分析師揭露：我/我們透過股權、選擇權或其他衍生性商品持有 UMAC 股票的有益多頭部位。這篇文章是我自己寫的，表達了我自己的觀點。我沒有收到任何補償（除了 Seeking Alpha 的補償）。我與本文中提到的任何其股票的公司沒有業務關係。",
         "watch": [
           "供需是否持續，以及價格／毛利是否同步改善"
         ],
