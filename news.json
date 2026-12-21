@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 03:05 台灣時間",
+  "updatedAt": "2026-12-22 03:09 台灣時間",
   "historyUpdatedDate": "2026-12-22",
   "historyLastAttemptAt": "2026-12-21T16:07:03.971897+00:00",
   "historyItemCount": 800,
@@ -7,8 +7,88 @@
   "top10Count": 10,
   "items": [
     {
-      "ticker": "CRM",
-      "group": "Cloud／Software／AI 應用",
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "題材",
+      "title": "Meta、亞馬遜和谷歌能否說服人們提供人工智慧？聖誕節產品？",
+      "summary": "",
+      "originalTitle": "Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmFaN1NSQ2JVaGZHMDZzRTNjMmM1LUlDT1FEU1dHM185OWJ3bVNubG83aS11RkxUU2QxQ28wdG5PNFUybi1rZGFTMnhCSUZ5VGt1RG41ZTltRzZ0YzVzOXlFUkxrVDVOalJZbU5RNkFRd0FRR3pzUGJYS1NGUWFhdTZkSDhUcy1PS0gtM3JFNk5TaXR2WWdV?oc=5",
+      "ts": "2026-12-21T19:03:34+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "relatedTickers": [
+        "GOOGL",
+        "AMZN"
+      ],
+      "eventType": "",
+      "score": 15.75,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
+        "numbers": [],
+        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
+        "stance": "",
+        "watch": [],
+        "takeaway": "來源不足，等待可驗證內文。",
+        "sourceQuality": "headline_only"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
+      "ticker": "NBIS",
+      "group": "NeoCloud／AI 算力",
+      "tag": "題材",
+      "title": "NBIS、CRWV：Cantor Fitzgerald 下調 Nebius 評級，稱 CoreWeave 為 2027 年的首選之一",
+      "summary": "標題：請稍候... URL 來源：http://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027 最終 URL： https://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027 警告：目標 URL 返回錯誤 403：禁止 警告：此頁面可能需要驗證",
+      "originalTitle": "NBIS, CRWV: Cantor Fitzgerald Downgrades Nebius, Calls CoreWeave One of Its Top Picks for 2027",
+      "originalSummary": "Title: Just a moment... URL Source: http://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027 Final URL: https://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027 Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page. Markdown Content: www.tipranks.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "url": "https://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027",
+      "ts": "2026-12-21T19:00:31+00:00",
+      "sourceType": "tipranks_broker",
+      "analystPriority": true,
+      "detailSource": "yahoo_or_article_metadata",
+      "analystDetails": [
+        {
+          "broker": "Cantor Fitzgerald",
+          "analyst": "",
+          "rating": "",
+          "action": "降評",
+          "newTarget": "",
+          "oldTarget": "",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "NBIS",
+          "targetCompany": "Nebius"
+        }
+      ],
+      "relatedTickers": [
+        "NBIS",
+        "CRWV"
+      ],
+      "eventType": "",
+      "score": 267.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Nebius（NBIS）｜券商：Cantor Fitzgerald｜動作：降評｜調整原因：來源未提供具體理由",
+        "numbers": [],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 1
+    },
+    {
+      "ticker": "ANET",
+      "group": "光通訊／網通",
       "tag": "題材",
       "title": "Arista Networks 與 Salesforce：哪一檔科技股的營收趨勢較好？",
       "summary": "Arista Networks 的營收每季都在成長，而 Salesforce 的營收在同一時期連續七個季度中有五個季度成長。",
@@ -18,10 +98,10 @@
       "ts": "2026-12-21T18:55:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.2622098185969821,
+      "movePct": 1.90433244916004,
       "relatedTickers": [
-        "CRM",
-        "ANET"
+        "ANET",
+        "CRM"
       ],
       "eventType": "",
       "score": 12.0,
@@ -139,7 +219,7 @@
       "ts": "2026-12-21T18:45:26+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.033051127551919635,
+      "movePct": 0.06355986067678732,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [],
       "relatedTickers": [
@@ -163,7 +243,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 1
+      "top10Rank": 2
     },
     {
       "ticker": "AMZN",
@@ -177,7 +257,7 @@
       "ts": "2026-12-21T18:43:32+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5016264467811569,
+      "movePct": 1.5848400030259446,
       "relatedTickers": [
         "AMZN",
         "VST"
@@ -215,7 +295,7 @@
       "ts": "2026-12-21T18:40:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.37940935192781744,
+      "movePct": -0.6357670221493028,
       "relatedTickers": [
         "CLS"
       ],
@@ -252,7 +332,7 @@
       "ts": "2026-12-21T18:40:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.0904729266621125,
+      "movePct": 2.051307157544313,
       "relatedTickers": [
         "PLTR"
       ],
@@ -278,6 +358,40 @@
       "top10Rank": null
     },
     {
+      "ticker": "MARKET",
+      "group": "市場重點",
+      "tag": "利空",
+      "title": "原油價格上漲、聯準會前景鷹派，金價暴跌",
+      "summary": "由於投資者繼續預計聯準會下個月升息，金價週一暴跌，加劇了周五交易日的跌幅。",
+      "originalTitle": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook",
+      "originalSummary": "Adding to the losses from Friday's session, gold prices have slumped on Monday as investors continue to price in an interest rate hike by the U.S. Federal Reserve next month.",
+      "url": "https://www.rttnews.com/3724786/gold-tumbles-amid-advancing-crude-oil-prices-hawkish-fed-outlook.aspx",
+      "ts": "2026-12-21T18:40:00+00:00",
+      "sourceType": "market_search",
+      "marketWide": true,
+      "analystPriority": false,
+      "hasArticleBody": true,
+      "detailSource": "article_or_same_event",
+      "relatedTickers": [],
+      "eventType": "",
+      "score": 17.25,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "由於投資者繼續預計聯準會下個月升息，金價週一暴跌，加劇了周五交易日的跌幅。",
+        "numbers": [],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "由於投資者繼續預計聯準會下個月升息，金價週一暴跌，加劇了周五交易日的跌幅。",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
+      },
+      "top10": false,
+      "top10Rank": null
+    },
+    {
       "ticker": "GEV",
       "group": "電力／儲能／資料中心能源",
       "tag": "題材",
@@ -289,7 +403,7 @@
       "ts": "2026-12-21T18:39:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.1345302448450436,
+      "movePct": 0.040970574566445705,
       "relatedTickers": [
         "GEV"
       ],
@@ -321,7 +435,7 @@
       "ts": "2026-12-21T18:38:41+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.674223156032295,
+      "movePct": 1.6686940174720721,
       "relatedTickers": [
         "MSFT"
       ],
@@ -353,7 +467,7 @@
       "ts": "2026-12-21T18:33:22+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.9436456447906361,
+      "movePct": 1.3320859856419398,
       "relatedTickers": [
         "APP"
       ],
@@ -385,7 +499,7 @@
       "ts": "2026-12-21T18:32:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.033051127551919635,
+      "movePct": 0.06355986067678732,
       "relatedTickers": [
         "TSLA"
       ],
@@ -452,7 +566,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 2,
+      "top10Rank": 3,
       "detailSource": "ticker_feed_match"
     },
     {
@@ -467,7 +581,7 @@
       "ts": "2026-12-21T18:26:20+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.9434931506849273,
+      "movePct": -2.1055936073059334,
       "relatedTickers": [
         "MRVL",
         "AMD"
@@ -561,21 +675,21 @@
       "group": "記憶體／儲存",
       "tag": "題材",
       "title": "預測：這家人工智慧 (AI) 晶片製造商將成為 2027 年表現最好的半導體股票（提示：不是 Nvidia）",
-      "summary": "美光科技 710 億美元的股票回購計畫可能會釋放華爾街忽視的強大獲利成長催化劑。",
+      "summary": "",
       "originalTitle": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
       "originalSummary": "Micron's $71 billion stock buyback program could unlock a powerful earnings growth catalyst that Wall Street is overlooking.",
       "url": "https://finance.yahoo.com/technology/ai/articles/prediction-artificial-intelligence-ai-chipmaker-182002825.html",
       "ts": "2026-12-21T18:20:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.76469858749706,
+      "movePct": -1.997842181628784,
       "relatedTickers": [
         "MU",
         "NVDA"
       ],
       "eventType": "",
       "score": 27.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -586,8 +700,8 @@
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MARKET",
@@ -605,7 +719,7 @@
       "relatedTickers": [],
       "eventType": "",
       "score": 6.75,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
@@ -624,20 +738,20 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Ondas Holdings 國防無人機業務起飛，勢頭強勁",
-      "summary": "Ondas 獲得了 5 億美元的陸軍合約上限，並獲得了美國聯邦航空管理局 (FAA) 對多無人機運營的豁免，但第三季度的淨虧損和毛利率壓縮削弱了增長前景。",
+      "summary": "",
       "originalTitle": "Ondas Holdings Gains Momentum as Its Defense Drone Business Takes Flight",
       "originalSummary": "Ondas secured a $500 million Army contract ceiling and an FAA waiver for multi-drone operations, but a Q3 net loss and gross margin compression temper the growth outlook.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-holdings-gains-momentum-defense-181500367.html",
       "ts": "2026-12-21T18:15:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 11.081196581196595,
+      "movePct": 11.108974358974377,
       "relatedTickers": [
         "ONDS"
       ],
       "eventType": "",
       "score": 13.5,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Ondas 獲得了 5 億美元的陸軍合約上限，並獲得了美國聯邦航空管理局 (FAA) 對多無人機運營的豁免，但第三季度的淨虧損和毛利率壓縮削弱了增長前景。",
@@ -670,7 +784,7 @@
       "ts": "2026-12-21T18:13:07+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.0904729266621125,
+      "movePct": 2.051307157544313,
       "relatedTickers": [
         "PLTR"
       ],
@@ -702,7 +816,7 @@
       "ts": "2026-12-21T18:12:59+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3270822124868742,
+      "movePct": 1.2271667563343858,
       "relatedTickers": [
         "AVGO",
         "NVDA"
@@ -735,7 +849,7 @@
       "ts": "2026-12-21T18:11:27+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.475057559478122,
+      "movePct": 2.513430544896389,
       "relatedTickers": [
         "SMCI",
         "AMD"
@@ -771,7 +885,7 @@
       "ts": "2026-12-21T18:11:21+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 11.081196581196595,
+      "movePct": 11.108974358974377,
       "relatedTickers": [
         "ONDS"
       ],
@@ -810,7 +924,7 @@
       "ts": "2026-12-21T18:10:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.0544217687074808,
+      "movePct": -1.2246598639455653,
       "relatedTickers": [
         "INTC"
       ],
@@ -894,7 +1008,7 @@
       "ts": "2026-12-21T18:10:15+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.0904729266621125,
+      "movePct": 2.051307157544313,
       "relatedTickers": [
         "PLTR"
       ],
@@ -926,7 +1040,7 @@
       "ts": "2026-12-21T18:10:04+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.9977602580182774,
+      "movePct": -1.7783551334886183,
       "relatedTickers": [
         "GLW"
       ],
@@ -995,7 +1109,7 @@
       "ts": "2026-12-21T18:06:33+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 6.220506220506206,
+      "movePct": 6.359931359931337,
       "analystDetails": [
         {
           "broker": "Bank of America",
@@ -1030,7 +1144,7 @@
         "sourceQuality": "analyst_structured"
       },
       "top10": true,
-      "top10Rank": 3
+      "top10Rank": 4
     },
     {
       "ticker": "AMZN",
@@ -1044,7 +1158,7 @@
       "ts": "2026-12-21T18:03:53+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5016264467811569,
+      "movePct": 1.5848400030259446,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1081,7 +1195,7 @@
       "ts": "2026-12-21T18:02:07+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5016264467811569,
+      "movePct": 1.5848400030259446,
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
       "relatedTickers": [
@@ -1119,7 +1233,7 @@
       "ts": "2026-12-21T18:01:57+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 11.081196581196595,
+      "movePct": 11.108974358974377,
       "analystDetails": [
         {
           "broker": "Oppenheimer",
@@ -1171,7 +1285,7 @@
       "ts": "2026-12-21T17:59:01+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.3506493506493578,
+      "movePct": -1.2759740259740249,
       "relatedTickers": [
         "SPCX"
       ],
@@ -1237,7 +1351,7 @@
       "ts": "2026-12-21T17:58:50+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.915294627383012,
+      "movePct": -1.0777729636048394,
       "relatedTickers": [
         "SNDK",
         "AMAT"
@@ -1339,31 +1453,39 @@
       "title": "奧本海默表示，美國陸軍合約選擇後，昂達斯可能會超出收入指導",
       "summary": "",
       "originalTitle": "Ondas May Exceed Revenue Guidance After US Army Contract Selection, Oppenheimer Says",
-      "originalSummary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzQxbGV0c3M0QnZrMF9iOTVIdmw2WDBObXYtYTItWEFiYlZBTVlNRC1icmtoTm1sTTdwcFdQSkdXQUZ0YWROUjZyTEJiY1Bob3M0ejJyWHNuTjRtd1pYWlM2MlVuNXJTU2YwZ3lqQU1VNklsQVdXa2k4M2JVUHhTOVBIOElTbURYdjYxU1AzZng0SDNyWjVmWDgtMGI4alRrOHoxSzQzMG1UdTMwdklj?oc=5",
+      "originalSummary": "Ondas reported that its DZYNE Technologies subsidiary secured a U.S. Army commercial counter drone contract worth up to $500 million, running through December 2029 and focused on supplying anti drone systems. The long dated Army award adds contracted demand that directly relates to Ondas' existing counter UAS focus, testing the firm's ability to scale production, manage costs and convert its backlog into sustained revenue. Next, the focus shifts to how Ondas' investment narrative is shaped by this multi year Army counter drone contract win.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-stock-bull-case-changed-181121317.html",
       "ts": "2026-12-21T17:55:49+00:00",
       "sourceType": "moomoo_public",
       "analystPriority": false,
       "movePct": 11.081196581196595,
-      "hasArticleBody": false,
+      "hasArticleBody": true,
       "relatedTickers": [
         "ONDS"
       ],
-      "eventType": "",
-      "score": 10.5,
+      "eventType": "新題材",
+      "score": 28.5,
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
+        "event": "Ondas 報告稱，其 DZYNE Technologies 子公司獲得了一份價值高達 5 億美元的美國陸軍商業反無人機合同，該合同將持續到 2029 年 12 月，重點是提供反無人機系統。這項長期的陸軍合約增加了與 Ondas 現有的反無人機重點直接相關的合約需求，測試了該公司擴大生產規模、管理成本以及將積壓訂單轉化為持續收入的能力。接下來，焦點轉移到 Ondas 的投資敘述如何受到這一多年陸軍 C 的影響。",
+        "numbers": [
+          "$500 million",
+          "500 million"
+        ],
+        "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "stance": "Ondas 報告稱，其 DZYNE Technologies 子公司獲得了一份價值高達 5 億美元的美國陸軍商業反無人機合同，該合同將持續到 2029 年 12 月，重點是提供反無人機系統。這項長期的陸軍合約增加了與 Ondas 現有的反無人機重點直接相關的合約需求，測試了該公司擴大生產規模、管理成本以及將積壓訂單轉化為持續收入的能力。接下來，焦點轉移到 Ondas 的投資敘述如何受到這份多年陸軍反無人機合約的影響。",
+        "watch": [
+          "下一季／全年財測是否再次上修或下修",
+          "合作金額、出貨時程與實際營收貢獻",
+          "供需是否持續，以及價格／毛利是否同步改善"
+        ],
+        "takeaway": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
+        "sourceQuality": "body"
       },
-      "top10": false,
-      "top10Rank": null
+      "top10": true,
+      "top10Rank": 9,
+      "detailSource": "article_or_same_event"
     },
     {
       "ticker": "MSFT",
@@ -1377,7 +1499,7 @@
       "ts": "2026-12-21T17:54:29+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.674223156032295,
+      "movePct": 1.6686940174720721,
       "relatedTickers": [
         "MSFT",
         "PLTR"
@@ -1440,7 +1562,7 @@
       "ts": "2026-12-21T17:51:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.9368124706740986,
+      "movePct": 1.7981335696783285,
       "relatedTickers": [
         "VRT"
       ],
@@ -1477,7 +1599,7 @@
       "ts": "2026-12-21T17:50:30+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.76469858749706,
+      "movePct": -1.997842181628784,
       "relatedTickers": [
         "MU",
         "STX"
@@ -1548,7 +1670,7 @@
       "ts": "2026-12-21T17:48:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.5016264467811569,
+      "movePct": 1.5848400030259446,
       "relatedTickers": [
         "AMZN"
       ],
@@ -1580,7 +1702,7 @@
       "ts": "2026-12-21T17:47:19+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": 0.033051127551919635,
+      "movePct": 0.06355986067678732,
       "detailSource": "yahoo_or_article_metadata",
       "analystDetails": [],
       "relatedTickers": [
@@ -1621,7 +1743,7 @@
       "ts": "2026-12-21T17:46:56+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -2.785573954532694,
+      "movePct": -2.8206567499298396,
       "relatedTickers": [
         "CBRS",
         "NBIS"
@@ -1686,7 +1808,7 @@
       "ts": "2026-12-21T17:46:44+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.674223156032295,
+      "movePct": 1.6686940174720721,
       "relatedTickers": [
         "MSFT"
       ],
@@ -1723,7 +1845,7 @@
       "ts": "2026-12-21T17:46:31+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 5.479969765684056,
+      "movePct": 5.517762660619807,
       "relatedTickers": [
         "PL"
       ],
@@ -1761,7 +1883,7 @@
       "ts": "2026-12-21T17:43:38+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": true,
-      "movePct": -5.613638504285589,
+      "movePct": -5.736083639446177,
       "analystDetails": [],
       "hasArticleBody": true,
       "detailSource": "article_or_same_event",
@@ -1790,8 +1912,8 @@
         "takeaway": "券商調整理由：Cantor analyst Brett Knoblauch said Q3 revenue came in nearly 30% below the firm's estimate. The firm now expects Q4 revenue to come in below the low end of Nebius' guidance. Nebius expects $40 billion to $45 billion in capex, with customer prepayments and financing covering 75% to 85% of it.",
         "sourceQuality": "body"
       },
-      "top10": true,
-      "top10Rank": 4
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "GOOGL",
@@ -1805,7 +1927,7 @@
       "ts": "2026-12-21T17:42:11+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.5806223229140723,
+      "movePct": 2.4885836666784567,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -1837,7 +1959,7 @@
       "ts": "2026-12-21T17:38:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.674223156032295,
+      "movePct": 1.6686940174720721,
       "relatedTickers": [
         "MSFT"
       ],
@@ -1869,7 +1991,7 @@
       "ts": "2026-12-21T17:38:49+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.5806223229140723,
+      "movePct": 2.4885836666784567,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -1901,7 +2023,7 @@
       "ts": "2026-12-21T17:36:03+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.3150783642586816,
+      "movePct": -1.261034047919285,
       "relatedTickers": [
         "CRWV"
       ],
@@ -1935,7 +2057,7 @@
       "ts": "2026-12-21T17:35:51+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -0.009064569536421097,
+      "movePct": -0.04159768211919879,
       "relatedTickers": [
         "HPE"
       ],
@@ -2003,7 +2125,7 @@
       "ts": "2026-12-21T17:31:03+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 16.500711237553322,
+      "movePct": 16.429587482219056,
       "relatedTickers": [
         "ASTS"
       ],
@@ -2150,7 +2272,7 @@
       "ts": "2026-12-21T17:30:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 6.220506220506206,
+      "movePct": 6.359931359931337,
       "relatedTickers": [
         "VST",
         "AMZN",
@@ -2226,7 +2348,7 @@
       "ts": "2026-12-21T17:27:36+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.033051127551919635,
+      "movePct": 0.06355986067678732,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2260,7 +2382,7 @@
       "ts": "2026-12-21T17:27:02+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.9977602580182774,
+      "movePct": -1.7783551334886183,
       "relatedTickers": [
         "GLW",
         "VRT"
@@ -2295,7 +2417,7 @@
       "ts": "2026-12-21T17:24:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.5806223229140723,
+      "movePct": 2.4885836666784567,
       "relatedTickers": [
         "GOOGL"
       ],
@@ -2558,7 +2680,7 @@
       "ts": "2026-12-21T17:16:00+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.033051127551919635,
+      "movePct": 0.06355986067678732,
       "relatedTickers": [
         "TSLA"
       ],
@@ -2594,7 +2716,7 @@
       "ts": "2026-12-21T17:15:58+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 1.3270822124868742,
+      "movePct": 1.2271667563343858,
       "relatedTickers": [
         "AVGO"
       ],
@@ -2628,7 +2750,7 @@
       "ts": "2026-12-21T17:14:38+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 2.475057559478122,
+      "movePct": 2.513430544896389,
       "relatedTickers": [
         "SMCI"
       ],
@@ -2664,7 +2786,7 @@
       "ts": "2026-12-21T17:14:25+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": -1.9143139005026621,
+      "movePct": -2.2314088410767097,
       "relatedTickers": [
         "BE"
       ],
@@ -2700,7 +2822,7 @@
       "ts": "2026-12-21T17:14:17+00:00",
       "sourceType": "ticker_feed",
       "analystPriority": false,
-      "movePct": 0.8135480657479599,
+      "movePct": 0.6226133156234326,
       "relatedTickers": [
         "ORCL",
         "BE"
@@ -2722,7 +2844,7 @@
         "sourceQuality": "body"
       },
       "top10": true,
-      "top10Rank": 9
+      "top10Rank": 10
     },
     {
       "ticker": "MARKET",
@@ -2750,122 +2872,6 @@
         "watch": [],
         "takeaway": "來源不足，等待可驗證內文。",
         "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "SPCX",
-      "group": "太空／國防／無人系統",
-      "tag": "題材",
-      "title": "Verizon 股價上漲 23%，T-Mobile 股價下跌 19%。買哪個比較好？",
-      "summary": "",
-      "originalTitle": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy?",
-      "originalSummary": "Verizon quit buying customers and the market noticed, while T-Mobile's stock sank on a SpaceX shadow that is still only a plan. Both carriers cost the same per dollar of cash, but only one has the stronger case.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/verizon-stock-23-t-mobile-171311200.html",
-      "ts": "2026-12-21T17:13:11+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.7828571428571416,
-      "relatedTickers": [
-        "SPCX"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "Verizon 停止購買客戶，市場注意到了這一點，而 T-Mobile 的股價因 SpaceX 的陰影而下跌，而 SpaceX 的陰影仍然只是一個計劃。兩家業者每美元現金的成本相同，但只有一家的理由更充分。",
-        "numbers": [
-          "23%",
-          "19%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "Verizon 停止購買客戶，市場注意到了這一點，而 T-Mobile 的股價因 SpaceX 的陰影而下跌，而 SpaceX 的陰影仍然只是一個計劃。兩家業者每美元現金的成本相同，但只有一家的理由更充分。",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "CRWV",
-      "group": "NeoCloud／AI 算力",
-      "tag": "題材",
-      "title": "CoreWeave (CRWV) 在反彈和昂貴的估值觀點後退出納斯達克 100 指數",
-      "summary": "",
-      "originalTitle": "CoreWeave (CRWV) Leaves The Nasdaq 100 Following A Rebound And Pricey Valuation View",
-      "originalSummary": "CoreWeave (CRWV) has been removed from the Nasdaq-100 index, a move that reshapes how many index-tracking funds are exposed to the stock and puts recent AI infrastructure headlines in sharper focus. CoreWeave’s removal from the Nasdaq-100 comes after a sharp rebound in the share price, with a 7-day share price return of 40.35% and a 30-day gain of 40.50%, even though the year-to-date share price return is down 30.02% and the 1-year total shareholder return is down 34.56%, signalling...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-leaves-nasdaq-100-171155579.html",
-      "ts": "2026-12-21T17:11:55+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.3150783642586816,
-      "relatedTickers": [
-        "CRWV"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "CoreWeave (CRWV) 已從納斯達克 100 指數中剔除，此舉重塑了該股的指數追蹤基金數量，並使最近的人工智慧基礎設施頭條新聞更加受到關注。 CoreWeave在股價大幅反彈後被從納斯達克100除名，儘管年初至今股價回報率下降了30.02%，1年總股東回報率下降了34.56%，但其7天股價回報率為40.35%，30天回報率為40.50%，這表明......",
-        "numbers": [
-          "40.35%",
-          "40.50%",
-          "30.02%",
-          "34.56%"
-        ],
-        "why": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "stance": "CoreWeave (CRWV) 已從納斯達克 100 指數中剔除，此舉重塑了該股的指數追蹤基金數量，並使最近的人工智慧基礎設施頭條新聞更加受到關注。 CoreWeave在股價大幅反彈後被從納斯達克100除名，儘管年初至今股價回報率下降了30.02%，1年總股東回報率下降了34.56%，但其7天股價回報率為40.35%，30天回報率為40.50%，這表明......",
-        "watch": [
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "核心要判斷這件事是否真的增加 AI 算力需求、使用量、資本支出或新收入來源，而不是只停留在 AI 題材層面。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "ASTS",
-      "group": "太空／國防／無人系統",
-      "tag": "利多",
-      "title": "AST SpaceMobile (ASTS) 股價上漲，那麼現在是什麼引起了人們的關注呢？",
-      "summary": "",
-      "originalTitle": "AST SpaceMobile (ASTS) Stock Climbed, So What Is Driving Attention Now?",
-      "originalSummary": "AST SpaceMobile (ASTS) has been in focus after investors reacted to recent trading swings tied to progress on its satellite broadband project and partnerships with major U.S. carriers, putting fresh attention on the stock’s risk profile. The recent surge, including a 20.02% 7 day share price return and a 20.84% 30 day share price return, sits against a much tougher backdrop, with the share price down 55.85% over 90 days and the 1 year total shareholder return down 67.48%, although the 3 year...",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-climbed-171143797.html",
-      "ts": "2026-12-21T17:11:43+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": 16.500711237553322,
-      "relatedTickers": [
-        "ASTS"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "在投資者對其衛星寬頻專案進度以及與美國主要營運商的合作關係相關的近期交易波動做出反應後，AST SpaceMobile (ASTS) 一直受到關注，使人們對該股的風險狀況產生了新的關注。最近的飆升，包括 20.02% 的 7 天股價回報率和 20.84% 30 天股價回報率，是在更嚴峻的背景下進行的，股價在 90 天內下跌了 55.85%，1 年股東總回報率下降了 67.48%，儘管 3 年...",
-        "numbers": [
-          "20.02%",
-          "20.84%",
-          "55.85%",
-          "67.48%"
-        ],
-        "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "在投資者對其衛星寬頻專案進度以及與美國主要營運商的合作關係相關的近期交易波動做出反應後，AST SpaceMobile (ASTS) 一直受到關注，使人們對該股的風險狀況產生了新的關注。最近的飆升，包括 20.02% 的 7 天股價回報率和 20.84% 30 天股價回報率，是在更嚴峻的背景下進行的，股價在 90 天內下跌了 55.85%，1 年股東總回報率下降了 67.48%，儘管 3 年...",
-        "watch": [
-          "合作金額、出貨時程與實際營收貢獻",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "sourceQuality": "body"
       },
       "top10": false,
       "top10Rank": null
