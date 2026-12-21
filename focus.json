@@ -1,6 +1,6 @@
 {
   "digestVersion": "focus-catalysts-20261004",
-  "updatedAt": "2026-12-19 08:04 台灣時間",
+  "updatedAt": "2026-12-21 22:09 台灣時間",
   "schedule": {
     "pre": "美東 09:00（開盤前 30 分鐘，自動依 DST/EST）",
     "post": "台灣 08:00"
@@ -15,6 +15,44 @@
     "7 超大異動但催化待確認"
   ],
   "sessions": [
+    {
+      "key": "2026-12-21:pre",
+      "session": "pre",
+      "sessionLabel": "盤前焦點",
+      "marketDate": "2026-12-21",
+      "generatedAt": "2026-12-21 22:09 台灣時間",
+      "generatedAtIso": "2026-12-21T14:09:26.490743+00:00",
+      "items": [
+        {
+          "ticker": "NBIS",
+          "name": "Nebius",
+          "group": "NeoCloud／AI 算力",
+          "headline": "Cantor Fitzgerald 下調 NBIS 評級，PT 下調至 125 美元",
+          "priority": 1,
+          "category": "券商調整",
+          "bullets": [],
+          "detailStatus": "headline_only",
+          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
+          "reason": "",
+          "judgement": "",
+          "highlights": [],
+          "digestVersion": "focus-catalysts-20261004",
+          "moveLabel": "盤前",
+          "movePct": 0.3521710464349459,
+          "movePrice": 106.5439,
+          "regularChangePct": 3.7424272034395134,
+          "preMarketChangePct": 0.3521710464349459,
+          "postMarketChangePct": null,
+          "sources": [
+            {
+              "title": "原始來源",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzY5dzlRcHpZRjZZd3I5TGg3THNUVkFnNHJZVUp3cVF1VmdidWh4VHljNkVTc09Pa3pQdXVlMmZ3T2J5a2JzV2kwZVNZYlhWZGNnaEdsRks4eV9ZdTFLM3Zma1RwUHVDdG4zTGlwa3dPQkxuS2pIT294VnczdkcxMUpVdy0tUUFFRVIxTmUwcGhyQU56amp6aQ?oc=5"
+            }
+          ],
+          "score": 925.47
+        }
+      ]
+    },
     {
       "key": "2026-12-18:post",
       "session": "post",
@@ -2932,100 +2970,6 @@
             }
           ],
           "score": 923.77
-        }
-      ]
-    },
-    {
-      "key": "2026-12-07:pre",
-      "session": "pre",
-      "sessionLabel": "盤前焦點",
-      "marketDate": "2026-12-07",
-      "generatedAt": "2026-12-07 22:12 台灣時間",
-      "generatedAtIso": "2026-12-07T14:12:37.177633+00:00",
-      "items": [
-        {
-          "ticker": "TSLA",
-          "name": "Tesla",
-          "group": "EV／AI／機器人",
-          "headline": "JPMorgan 調整 TSLA 目標價至 $380",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -9.244612200170454,
-          "movePrice": 372.687,
-          "regularChangePct": -3.3218758828514994,
-          "preMarketChangePct": -9.244612200170454,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1kyZUJocW9iOV94SGJxZ2RRZXcybkx0Nk5INlBrX0NhSEswT3N4VzJSVlljbkVKX0l0WjAtRjVOcGtfODJuTFJvY05KVzFSYThyMHpneHlGRXNvS2d2TV9ydU9kWGtyRDk5MFVBWmVaTHVRS2RmcU5ydklSMmVNV2NGa3hNYzdWQVlxODFhUTFldnQ1aG5jN29nSF94Y1ZJcnctU0RMOA?oc=5"
-            }
-          ],
-          "score": 979.85
-        },
-        {
-          "ticker": "NVDA",
-          "name": "NVIDIA",
-          "group": "AI 運算／AI 晶片",
-          "headline": "Oppenheimer 調整 NVDA 目標價至 $85，維持 Outperform",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": -5.467905770477632,
-          "movePrice": 131.22,
-          "regularChangePct": -7.810320781032076,
-          "preMarketChangePct": -5.467905770477632,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFdSUnkxQm9DODY5VGd2Nk1TYlhKTm5aVFlZNXdJZkR1S2NxalhiYVVtWkk0QU1pTnpCUWFDS1ZKOWRiN1VZcXViQW85MXpvOGkxQ1ZVRzZDRkowRFdveUhzeWJNd3BkTDRxMTJWc0NrQWJLbXFEQXZWMGZIcDZ6UXEyOEdZMVRvcmo3S21MQ0lZa0hQcmE2d214bFBEX2Fma3dwemRQS3RwMUVJMDdIbFVJTG5Zd2tmWjFLcEd6eW9odVJaaE1TWUhqcXdIS2c?oc=5"
-            }
-          ],
-          "score": 957.11
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon",
-          "group": "CSP",
-          "headline": "TD Cowen 將 Amazon.com 的目標價從 340 美元調整為 360 美元",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "盤前",
-          "movePct": 0.31824611032531536,
-          "movePrice": 255.33,
-          "regularChangePct": -1.6461859494551256,
-          "preMarketChangePct": 0.31824611032531536,
-          "postMarketChangePct": null,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNEdCaHljZHRsYllVT3RjVFVzRHdkVXdLTDJuU1QxYjR1S1pRQTFyejRWSWg0dEV4WUU0Y1FXVVdjRDc4aWJISjBadERsUnNaOWFkTGNPRmtGRmExOTZNSmlNa3JTOEVvbnEybXhWWlZwRXhidE41SWZDTXFyOXNlY3lEU25xekpVYVhhQW4wQms0Mlh2YVd1MnppdEpfT1RWV1YyU1g4LXpfd2ZJOU1zT3J3?oc=5"
-            }
-          ],
-          "score": 925.11
         }
       ]
     }
