@@ -1,6 +1,6 @@
 {
   "digestVersion": "focus-catalysts-20261004",
-  "updatedAt": "2026-12-21 22:09 台灣時間",
+  "updatedAt": "2026-12-22 08:08 台灣時間",
   "schedule": {
     "pre": "美東 09:00（開盤前 30 分鐘，自動依 DST/EST）",
     "post": "台灣 08:00"
@@ -15,6 +15,104 @@
     "7 超大異動但催化待確認"
   ],
   "sessions": [
+    {
+      "key": "2026-12-21:post",
+      "session": "post",
+      "sessionLabel": "盤後焦點",
+      "marketDate": "2026-12-21",
+      "generatedAt": "2026-12-22 08:08 台灣時間",
+      "generatedAtIso": "2026-12-22T00:08:35.163582+00:00",
+      "items": [
+        {
+          "ticker": "NBIS",
+          "name": "Nebius",
+          "group": "NeoCloud／AI 算力",
+          "headline": "Cantor Fitzgerald 調整 NBIS 目標價至 $125",
+          "priority": 1,
+          "category": "券商調整",
+          "bullets": [
+            "Cantor 預計產能延遲將導致第四季營收低於預期，並使 Nebius 的 2027 年營收目標面臨風險。"
+          ],
+          "detailStatus": "body",
+          "limitation": "",
+          "reason": "",
+          "judgement": "",
+          "highlights": [],
+          "digestVersion": "focus-catalysts-20261004",
+          "moveLabel": "收盤",
+          "movePct": -6.404822454554015,
+          "movePrice": 99.37,
+          "regularChangePct": -6.404822454554015,
+          "preMarketChangePct": null,
+          "postMarketChangePct": 0.6038039649793658,
+          "sources": [
+            {
+              "title": "原始來源",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-cantor-downgrade-200013018.html"
+            }
+          ],
+          "score": 957.22
+        },
+        {
+          "ticker": "SPCX",
+          "name": "SpaceX",
+          "group": "太空／國防／無人系統",
+          "headline": "JPMorgan 調整 SPCX 目標價至 $500",
+          "priority": 1,
+          "category": "券商調整",
+          "bullets": [],
+          "detailStatus": "headline_only",
+          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
+          "reason": "",
+          "judgement": "",
+          "highlights": [],
+          "digestVersion": "focus-catalysts-20261004",
+          "moveLabel": "收盤",
+          "movePct": -1.4480519480519427,
+          "movePrice": 151.77,
+          "regularChangePct": -1.4480519480519427,
+          "preMarketChangePct": null,
+          "postMarketChangePct": 1.3886802398365816,
+          "sources": [
+            {
+              "title": "原始來源",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTRoU3hQN2s0cVBxRUloRlFSMThFWEFRTF9nM1JPS3FmZnhBTDRyamduUkdRYlJBekd5d09HYjhaX3YwOFJDOUx5ZjJOLXFjeGFtTDY5X09xUUJUTmhuOGtibEwzVGxrcWx5V01WWWhrWXNuTWdQV3MyMGZya1JHd0hsbWhUMWpNWlk1R0RHLVI?oc=5"
+            }
+          ],
+          "score": 927.84
+        },
+        {
+          "ticker": "SNDK",
+          "name": "Sandisk",
+          "group": "記憶體／儲存",
+          "headline": "Sandisk (SNDK) 股票當前收益可能被低估",
+          "priority": 2,
+          "category": "財報／財測",
+          "bullets": [
+            "在經歷了與內存市場頭條新聞和交易創新相關的一系列大幅波動後，Sandisk 表現強勁，股價達到 91.85 美元，這一飆升讓人們重新審視今天的估值是否可以用該公司的盈利能力來解釋。"
+          ],
+          "detailStatus": "body",
+          "limitation": "",
+          "reason": "",
+          "judgement": "",
+          "highlights": [],
+          "digestVersion": "focus-catalysts-20261004",
+          "moveLabel": "收盤",
+          "movePct": -0.5090987868284214,
+          "movePrice": 91.85,
+          "regularChangePct": -0.5090987868284214,
+          "preMarketChangePct": null,
+          "postMarketChangePct": -0.3266194882961315,
+          "sources": [
+            {
+              "title": "原始來源",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-could-undervalued-231754466.html"
+            }
+          ],
+          "score": 811.79
+        }
+      ]
+    },
     {
       "key": "2026-12-21:pre",
       "session": "pre",
@@ -2904,72 +3002,6 @@
             }
           ],
           "score": 926.53
-        }
-      ]
-    },
-    {
-      "key": "2026-12-07:post",
-      "session": "post",
-      "sessionLabel": "盤後焦點",
-      "marketDate": "2026-12-07",
-      "generatedAt": "2026-12-08 08:02 台灣時間",
-      "generatedAtIso": "2026-12-08T00:02:58.722360+00:00",
-      "items": [
-        {
-          "ticker": "MU",
-          "name": "Micron",
-          "group": "記憶體／儲存",
-          "headline": "Bernstein 下修 MU 目標價至 $760（原 $1,300）",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "收盤",
-          "movePct": -6.733784452880021,
-          "movePrice": 678.12,
-          "regularChangePct": -6.733784452880021,
-          "preMarketChangePct": null,
-          "postMarketChangePct": -1.6884917123813015,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/mu-stock-alert-bernstein-downgrades-140856215.html"
-            }
-          ],
-          "score": 963.16
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon",
-          "group": "CSP",
-          "headline": "TD Cowen 上修 AMZN 目標價至 $360（原 $340）",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "收盤",
-          "movePct": 0.2907433600502829,
-          "movePrice": 255.26,
-          "regularChangePct": 0.2907433600502829,
-          "preMarketChangePct": null,
-          "postMarketChangePct": -0.10969207866489139,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-td-185926877.html"
-            }
-          ],
-          "score": 923.77
         }
       ]
     }
