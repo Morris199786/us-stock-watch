@@ -1,11 +1,109 @@
 {
-  "updatedAt": "2026-12-22 19:48 台灣時間",
+  "updatedAt": "2026-12-22 19:53 台灣時間",
   "historyUpdatedDate": "2026-12-22",
   "historyLastAttemptAt": "2026-12-21T16:07:03.971897+00:00",
   "historyItemCount": 800,
   "top10Date": "2026-12-22",
   "top10Count": 10,
   "items": [
+    {
+      "ticker": "AMD",
+      "group": "CPU 概念股",
+      "tag": "題材",
+      "title": "Mizuho 將 Advanced Micro Devices 的目標價從 610 美元調整為 620 美元",
+      "summary": "",
+      "originalTitle": "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnNhYjYzaHJ2MTZDRFN1bXZXM0t4eTNOMUR0WTRCVUc3VVNYeWhaNzhwNU51SnplVWtfN0F0ZS0wMEJWV0lJVFQ2WktyQmNrUmFNbWJvTFB5QldsMGJVLUZPRWR3VVpwenVZeDl0ZWNCWUdzTDBpMlF1enlHU0MzQzVBV3BYU0xrRzlpaDQ0RDVZVlk0M0JxVTYwa1lwQ1lid0o5dHVZUkdSQ0NieV9ycXZ5a2ViMnlDT2FFLUJnSQ?oc=5",
+      "ts": "2026-12-22T11:42:11+00:00",
+      "sourceType": "broker_priority_scan",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Mizuho",
+          "analyst": "",
+          "rating": "",
+          "action": "上修",
+          "newTarget": "$620",
+          "oldTarget": "$610",
+          "reason": "",
+          "reasonConfidence": "none",
+          "targetTicker": "AMD",
+          "targetCompany": "Advanced Micro Devices"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "AMD"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Advanced Micro Devices（AMD）｜券商：Mizuho｜動作：上修｜目標價：$620（原 $610）｜調整原因：來源未提供具體理由",
+        "numbers": [
+          "$610",
+          "$620"
+        ],
+        "why": "調整原因：來源未提供具體調整理由",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：來源未提供具體調整理由",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 9
+    },
+    {
+      "ticker": "SMCI",
+      "group": "AI Server／資料中心硬體",
+      "tag": "題材",
+      "title": "瑞穗將超微型計算機的目標價從 36 美元調整為 28 美元",
+      "summary": "",
+      "originalTitle": "Mizuho Adjusts Price Target on Super Micro Computer to $28 From $36",
+      "originalSummary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1pySDVZM2ZzUFI4QlNTYkdUSTVQeUM2NDRQVDlDVW1xS0JLSWlQd2w3SlhOX1hfSTJlUWJ0cThrbWNJa0owd2FTUVA2ajJDSVl4OC1Valc0aFZJQksxbG1sRjB6Nm10dE5QbTlaMHlrTURaUTZ6bHhiUDZ5YmZDblRyZ1hkRnJHMy1WSjE4M3E1aElKenAyOEY3eXFSY1dPNmdjV2NXU1JISjU3T081WWJzYU14emhYOWc?oc=5",
+      "ts": "2026-12-22T11:41:35+00:00",
+      "sourceType": "broker_priority_scan",
+      "analystPriority": true,
+      "analystDetails": [
+        {
+          "broker": "Mizuho",
+          "analyst": "",
+          "rating": "",
+          "action": "下修",
+          "newTarget": "$28",
+          "oldTarget": "$36",
+          "reason": "瑞穗將超微型計算機的目標價從 36 美元調整為 28 美元",
+          "reasonConfidence": "medium",
+          "targetTicker": "SMCI",
+          "targetCompany": "Super Micro Computer"
+        }
+      ],
+      "hasArticleBody": false,
+      "relatedTickers": [
+        "SMCI"
+      ],
+      "eventType": "",
+      "score": 198.0,
+      "featured": true,
+      "translated": true,
+      "investorBrief": {
+        "event": "被評級公司：Super Micro Computer（SMCI）｜券商：Mizuho｜動作：下修｜目標價：$28（原 $36）｜調整原因：瑞穗將超微型計算機的目標價從 36 美元調整為 28 美元",
+        "numbers": [
+          "$36",
+          "$28"
+        ],
+        "why": "調整原因：瑞穗將超微型計算機的目標價從 36 美元調整為 28 美元",
+        "stance": "",
+        "watch": [],
+        "takeaway": "調整原因：瑞穗將超微型計算機的目標價從 36 美元調整為 28 美元",
+        "sourceQuality": "analyst_structured"
+      },
+      "top10": true,
+      "top10Rank": 10
+    },
     {
       "ticker": "LRCX",
       "group": "半導體設備／測試",
@@ -52,8 +150,8 @@
         "takeaway": "調整原因：來源未提供具體調整理由",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 9
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "ASML",
@@ -607,7 +705,7 @@
       "group": "CPU 概念股",
       "tag": "題材",
       "title": "英特爾獲得中國人工智慧晶片承諾，價值可能超過 200 億美元——報告",
-      "summary": "Investing.com—路透社引述知情人士的話報導，英特爾已獲得中國客戶對其新型人工智慧晶片的重大採購承諾。",
+      "summary": "",
       "originalTitle": "Intel lands China AI chip commitments potentially worth over $20 billion - report",
       "originalSummary": "Investing.com -- Intel has secured major purchase commitments from Chinese customers for its new artificial intelligence chips, Reuters reported, citing people familiar with the matter.",
       "url": "https://finance.yahoo.com/technology/ai/articles/intel-lands-china-ai-chip-110305968.html",
@@ -620,7 +718,7 @@
       ],
       "eventType": "",
       "score": 6.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
         "event": "Investing.com—路透社引述知情人士的話報導，英特爾已獲得中國客戶對其新型人工智慧晶片的重大採購承諾。",
@@ -645,7 +743,7 @@
       "group": "CSP",
       "tag": "利空",
       "title": "CrowdStrike 一年內翻倍後躍升 6%",
-      "summary": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its",
+      "summary": "",
       "originalTitle": "CrowdStrike Jumped 6% After Doubling In A Year",
       "originalSummary": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its eight. The most recent jumps faded fast: after all seven rose on Dec 8, six wer",
       "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-jumped-6-doubling-110021927.html",
@@ -659,10 +757,10 @@
       ],
       "eventType": "",
       "score": 12.0,
-      "featured": true,
+      "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its",
+        "event": "週五，CrowdStrike 上漲 5.8%，至 255 美元，當天微軟將其關鍵產品的新加密目標從 2029 年推遲到 2027 年底；該股一年內上漲了114%。自 2021 年 12 月以來，CrowdStrike 和其他 7 隻證券股在一年內上漲 80% 或更多後，一天內上漲 5% 或更多，三個月後，24 隻股票中有 15 隻下跌，儘管 CrowdStrike 本身只有 8 隻中的 3 隻下跌。最近的上漲很快就消退了：12 月 8 日共有 7 隻股票上漲，其中 6 隻上漲",
         "numbers": [
           "$255",
           "6%",
@@ -670,7 +768,7 @@
           "114%"
         ],
         "why": "先看新產品／核准是否會形成新的收入來源，再看量產時間、客戶採用與市場規模。只有產品發布本身，不一定等於短期 EPS 貢獻。",
-        "stance": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its",
+        "stance": "週五，CrowdStrike 上漲 5.8%，至 255 美元，當天微軟將其關鍵產品的新加密目標從 2029 年推遲到 2027 年底；該股一年內上漲了114%。自 2021 年 12 月以來，CrowdStrike 和其他 7 隻證券股在一年內上漲 80% 或更多後，一天內上漲 5% 或更多，三個月後，24 隻股票中有 15 隻下跌，儘管 CrowdStrike 本身只有 8 隻中的 3 隻下跌。最近的上漲很快就消退了：12 月 8 日共有 7 隻股票上漲，其中 6 隻上漲",
         "watch": [
           "後續是否出現可量化的營收、毛利或訂單數據"
         ],
@@ -1872,10 +1970,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "亞馬遜與人工智慧新創公司 Instinct 建立了合作夥伴關係，將產品建議整合到該軟體公司基於文字的助手中。該服務面向美國所有 Instinct 用戶推出，透過 iMessage 和 RCS [豐富的通訊服務] 平台提供零售建議。根據協議，Instinct 與 Alexa for Shopping 建立聯繫，以訪問亞馬遜的數百個目錄…",
+        "event": "亞馬遜已與人工智慧新創公司 Instinct 建立合作夥伴關係，將產品建議整合到該軟體公司基於文字的助手中。該服務面向美國所有 Instinct 用戶推出，透過 iMessage 和 RCS [豐富的通訊服務] 平台提供零售建議。根據協議，Instinct 與 Alexa for Shopping 建立聯繫，以訪問亞馬遜的數百個目錄…",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "亞馬遜與人工智慧新創公司 Instinct 建立了合作夥伴關係，將產品建議整合到該軟體公司基於文字的助手中。該服務面向美國所有 Instinct 用戶推出，透過 iMessage 和 RCS [豐富的通訊服務] 平台提供零售建議。根據協議，Instinct 與 Alexa for Shopping 建立聯繫，以訪問亞馬遜的數百個目錄…",
+        "stance": "亞馬遜已與人工智慧新創公司 Instinct 建立合作夥伴關係，將產品建議整合到該軟體公司基於文字的助手中。該服務面向美國所有 Instinct 用戶推出，透過 iMessage 和 RCS [豐富的通訊服務] 平台提供零售建議。根據協議，Instinct 與 Alexa for Shopping 建立聯繫，以訪問亞馬遜的數百個目錄…",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -2487,7 +2585,7 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "創投將在 2026 年結束，兩家公司將改變該行業的所有退出圖表。為 SpaceX 和 Anthropic 開啟的視窗是創紀錄的，但 2027 年是否會同樣豐富取決於一系列測試。創投的大部分收益雖然具有歷史意義，但都集中在少數公司身上。 SpaceX 於 6 月上市，估值約為 1.7 兆美元，籌集了 750 億美元，這是我們最大的 IPO",
+        "event": "到 2026 年，創投將迎來兩家公司改變該行業的所有退出圖表。為 SpaceX 和 Anthropic 開啟的視窗是創紀錄的，但 2027 年是否會同樣豐富取決於一系列測試。創投的大部分收益雖然具有歷史意義，但都集中在少數公司身上。 SpaceX 於 6 月上市，估值約為 1.7 兆美元，籌集了 750 億美元，這是我們最大的 IPO",
         "numbers": [
           "$1.7",
           "$75 billion",
@@ -2548,8 +2646,8 @@
         "takeaway": "調整原因：關鍵事實：微軟面臨義大利調查；第一季營收成長 19%；花旗將目標下調至 650 美元",
         "sourceQuality": "analyst_structured"
       },
-      "top10": true,
-      "top10Rank": 10
+      "top10": false,
+      "top10Rank": null
     },
     {
       "ticker": "MRVL",
@@ -2726,77 +2824,6 @@
       "top10": true,
       "top10Rank": 4,
       "detailSource": "article_or_same_event"
-    },
-    {
-      "ticker": "MU",
-      "group": "記憶體／儲存",
-      "tag": "題材",
-      "title": "美光科技的大規模股票回購計畫是否值得買入？這是華倫‧巴菲特可能說過的話。",
-      "summary": "",
-      "originalTitle": "Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said.",
-      "originalSummary": "Not every share repurchase is a smart idea.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-micron-massive-share-repurchase-074101381.html",
-      "ts": "2026-12-22T07:41:01+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -0.7899599439463278,
-      "relatedTickers": [
-        "MU"
-      ],
-      "eventType": "",
-      "score": 6.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "目前只取得新聞標題，尚未取得足夠內文，無法可靠補充事件細節。",
-        "numbers": [],
-        "why": "目前來源資訊不足，暫不推論對營收、毛利、訂單或公司展望的實際影響。",
-        "stance": "",
-        "watch": [],
-        "takeaway": "來源不足，等待可驗證內文。",
-        "sourceQuality": "headline_only"
-      },
-      "top10": false,
-      "top10Rank": null
-    },
-    {
-      "ticker": "AMD",
-      "group": "CPU 概念股",
-      "tag": "題材",
-      "title": "Beth Kindig 警告下一代 AI 記憶體可能會加劇 DRAM 短缺，MU、NVDA、AMD 成為焦點",
-      "summary": "",
-      "originalTitle": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-      "originalSummary": "Micron CEO Sanjay Mehrotra confirmed that the company's HBM supply for 2027 is already sold out. Mehrotra expects the manufacturing trade ratio to exceed 5-to-1 with HBM5. Kindig flagged continued shortages of conventional DRAM, which AI servers also require alongside HBM. I/O Fund lead tech analyst Beth Kindig warned on Monday that producing just 100 bits of next-gen memory for AI chips from Nvidia (NVDA) and Advanced Micro Devices (AMD) could consume enough manufacturing capacity to produce nearly 400 bits of conventional memory.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/mu-nvda-amd-spotlight-beth-073332612.html",
-      "ts": "2026-12-22T07:33:32+00:00",
-      "sourceType": "ticker_feed",
-      "analystPriority": false,
-      "movePct": -1.5404414632244068,
-      "hasArticleBody": true,
-      "detailSource": "article_or_same_event",
-      "relatedTickers": [
-        "AMD",
-        "NVDA",
-        "MU"
-      ],
-      "eventType": "",
-      "score": 21.0,
-      "featured": false,
-      "translated": true,
-      "investorBrief": {
-        "event": "美光執行長 Sanjay Mehrotra 證實，該公司 2027 年的 HBM 供應已經售罄。 Mehrotra 預計 HBM5 的製造業貿易比率將超過 5 比 1。 Kindig 指出傳統 DRAM 持續短缺，而人工智慧伺服器除了 HBM 之外也需要傳統 DRAM。 I/O Fund 首席技術分析師 Beth Kindig 週一警告稱，僅為 Nvidia (NVDA) 和 Advanced Micro Devices (AMD) 的 AI 晶片生產 100 位元下一代內存，就可能消耗足夠的製造能力來生產近 400 位元的晶片。",
-        "numbers": [],
-        "why": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "stance": "美光執行長 Sanjay Mehrotra 證實，該公司 2027 年的 HBM 供應已經售罄。 Mehrotra 預計 HBM5 的製造業貿易比率將超過 5 比 1。",
-        "watch": [
-          "供需是否持續，以及價格／毛利是否同步改善",
-          "AI 需求是否能轉成實際訂單、使用量或資本支出"
-        ],
-        "takeaway": "供需緊張可能帶來漲價與毛利改善，但也可能限制出貨量。要區分公司是受惠於價格提升，還是反而因缺料而無法滿足需求。",
-        "sourceQuality": "body"
-      },
-      "top10": false,
-      "top10Rank": null
     }
   ],
   "historyItems": [
@@ -6442,7 +6469,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "Redwire 與 Rocket Lab：哪隻太空股的營收趨勢較好？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 767 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/charts/2026/12/17/redwire-vs-rocket-lab-which-space-stock-has-better-the-better-revenue-trend/",
@@ -6459,13 +6486,13 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "767 %",
           "199 %"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -6874,7 +6901,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "為什麼 AST SpaceMobile 股票剛剛暴漲",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "Why AST SpaceMobile Stock Just Popped",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 783 %* — a market-crushing outperformance compared to 201 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/better-buy/2026/12/14/ast-spacemobile-vs-rocket-lab-which-space-stock-is-a-better-buy-for-2027/",
@@ -6890,13 +6917,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "783 %",
           "201 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 783%* — 與標準普爾 500 指數的 201% 相比，這是一個壓倒市場的表現。他們剛剛透露了他們認為目前最適合投資者購買的 10 支股票，只要您加入 Stock Advisor，就可以購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -8066,7 +8093,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "SpaceX表示馬斯克可以在鎖定豁免後贈送給兒童股票",
-      "summary": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有川普帳戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資帳戶18.（班加羅爾 Shivanianna Mimi）報道；",
+      "summary": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有特朗普賬戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資賬戶18.（班加羅爾 Shivanianna Mimi）報道；",
       "originalTitle": "SpaceX says Musk can gift shares to children after lock-up waiver",
       "originalSummary": "Dec 16 (Reuters) - SpaceX said ‌on Wednesday ‌that Goldman Sachs is ​easing Elon Musk's lock-up restrictions so ‌he can ⁠contribute shares, one for ⁠each eligible child ​born in ​the ​US by ‌the end of 2026, who has a Trump Account, ‌a tax-advantaged ​investment ​account ​for American ‌children under the ​age ​of 18. (Reporting by Shivani ​Tanna ‌in Bengaluru; ​Editing by Rashmi ​Aich)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-eases-musk-lock-restrictions-044032438.html",
@@ -8083,10 +8110,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有川普帳戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資帳戶18.（班加羅爾 Shivanianna Mimi）報道；",
+        "event": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有特朗普賬戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資賬戶18.（班加羅爾 Shivanianna Mimi）報道；",
         "numbers": [],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有川普帳戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資帳戶18.（班加羅爾 Shivanianna Mimi）報道；",
+        "stance": "12 月 16 日（路透社） - SpaceX 週三表示，高盛正在放寬埃隆·馬斯克的鎖定限制，以便他可以為 2026 年底前在美國出生的每個符合資格的孩子貢獻一份股票，這些孩子擁有特朗普賬戶，這是一個針對 1 歲以下美國兒童的稅收優惠投資賬戶18.（班加羅爾 Shivanianna Mimi）報道；",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -11111,7 +11138,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "波音向客戶交付首架 737-7",
-      "summary": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+      "summary": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
       "originalTitle": "Boeing delivers first 737-7 to customer",
       "originalSummary": "The delivery represents a major milestone for both the aerospace manufacturer and the Dallas-based carrier . Southwest Airlines , which operates an all- 737 fleet , originally selected the 737-7 to modernize its network and replace older 737-700 models. Following an extended development and certification timeline, the handover formally transitions the program from production into airline readiness. Boeing engineered the 737-7 specifically to align with Southwest’s domestic and near-international route structure. The narrowbody aircraft bridges the capacity gap in the 737 MAX family, allowing the carrier to serve high-frequency, medium-density markets efficiently while maintaining fleet commonality across pilot training and maintenance operations. Before carrying paying passengers, the new jet will undergo Southwest’s comprehensive operational and safety make-ready protocols . These internal procedures ensure the aircraft meets all carrier-specific equipment standards, cabin configurations, and regulatory compliance checks ahead of daily flight schedules. “We are excited to take our first 737-7 delivery and I congratulate the many people from Boeing and Southwest who have worked tirelessly to reach this monumental occasion,” said Andrew Watterson , chief operating officer at Southwest Airlines . “We’ll immediately begin putting the plane into our operational and safety make-ready protocols before it enters revenue service in the first quarter of 2027 .” Looking ahead, the 737-7 will play a central role in Southwest Airlines’ fleet renewal and capacity management strategy throughout the remainder of the decade. As additional deliveries follow, the airline aims to enhance fuel efficiency, reduce operating costs, and expand route flexibility across North America.",
       "url": "https://aviationnews.eu/news/2026/12/boeing-delivers-first-737-7-aircraft-to-launch-customer-southwest-airlines/",
@@ -11127,10 +11154,10 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+        "event": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
         "numbers": [],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空營運全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
+        "stance": "此次交付對於這家航空航太製造商和這家總部位於達拉斯的航空公司來說都是一個重要的里程碑。西南航空擁有一支全 737 機隊，最初選擇 737-7 是為了實現其網路現代化並取代舊的 737-700 型號。經過延長的開發和認證時間表後，此次移交正式將該項目從生產過渡到航空準備狀態。波音公司專門設計了 737-7，以適應西南航空的國內和近國際航線結構。",
         "watch": [
           "評級是否持續，以及後續是否有其他大型券商跟進",
           "合作金額、出貨時程與實際營收貢獻",
@@ -13126,7 +13153,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "AST SpaceMobile 與 Rocket Lab：2027 哪種太空股票比較值得買？",
-      "summary": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+      "summary": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
       "originalTitle": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
       "originalSummary": "When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 767 %* — a market-crushing outperformance compared to 199 % for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. *Stock Advisor returns as of December 19, 2026 .",
       "url": "https://www.fool.com/coverage/better-buy/2026/12/14/ast-spacemobile-vs-rocket-lab-which-space-stock-is-a-better-buy-for-2027/",
@@ -13143,13 +13170,13 @@
       "featured": false,
       "translated": true,
       "investorBrief": {
-        "event": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "event": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "numbers": [
           "767 %",
           "199 %"
         ],
         "why": "投資上先確認這則消息是否會影響營收、毛利、訂單能見度、需求或估值。如果來源沒有量化財務資訊，就先把它視為題材訊號，而不是直接等同獲利成長。",
-        "stance": "當我們的分析師團隊有股票提示時，值得傾聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
+        "stance": "當我們的分析師團隊有股票提示時，他們可以付費聆聽。畢竟，Stock Advisor 的總平均回報率為 767%* — 與標準普爾 500 指數的 199% 相比，這是一個壓倒性的表現。他們剛剛透露了他們認為最適合投資者立即購買的 10 隻股票，當您加入 Stock Advisor 時購買。 *股票顧問截至 2026 年 12 月 19 日回國。",
         "watch": [
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
         ],
@@ -14660,7 +14687,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "波音公司表示，越南新富國航空訂購了多達 20 架 777-9 噴射機",
-      "summary": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+      "summary": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
       "originalTitle": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets",
       "originalSummary": "Vietnam's first 777X customer will expand its long-haul international network 777-9 will complement the airline's future 787 fleet and support its premium travel offering MIAMI, Dec. 13, 2026 /PRNewswire/ -- Boeing [NYSE: BA] and Sun PhuQuoc Airways (SPA) today announced the Vietnamese carrier is the newest 777X customer with an order for up to 20 777-9 airplanes. The order will support the airline's international expansion and its vision of developing Phu Quoc, a tropical island off Vietnam's southwestern coast, into a global tourism destination.",
       "url": "https://finance.yahoo.com/technology/articles/boeing-sun-phuquoc-airways-announce-000800160.html",
@@ -14677,10 +14704,10 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+        "event": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
         "numbers": [],
         "why": "重點在於這筆合作／訂單能否轉成可量化營收，以及客戶是否具有延續性。如果能提高未來數季的訂單能見度，投資意義會高於單純題材。",
-        "stance": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空 27-70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
+        "stance": "越南首個 777X 客戶將擴大其長途國際網絡 777-9 將補充該航空公司未來的 787 機隊並為其優質旅行服務提供支援 邁阿密，2026 年 12 月 13 日 /美通社/ -- 波音 [紐約證券交易所代碼：BA] 和新富國航空 (SPA) 今天宣布，越南航空公司最新的 707 航空（SPA 70 航空 (SPA) 今天宣布，飛機。該訂單將支持該航空公司的國際擴張以及將越南西南海岸的熱帶島嶼富國島開發為全球旅遊目的地的願景。",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻",
           "AI 需求是否能轉成實際訂單、使用量或資本支出"
@@ -23815,7 +23842,7 @@
       "group": "AI 運算／AI 晶片",
       "tag": "題材",
       "title": "博通給予樂觀前景，收入和利潤超乎預期",
-      "summary": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+      "summary": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
       "originalTitle": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
       "originalSummary": "Broadcom Inc. (AVGO) came out with quarterly earnings of $3.91 per share, beating the Zacks Consensus Estimate of $3.82 per share. This compares to earnings of $1.95 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +2.36%. A quarter ago, it was expected that this chipmaker would post earnings of $3.22 per share when it actually produced earnings of $3.32, delivering a surprise of +3.11%.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-tops-q4-213502033.html",
@@ -23832,7 +23859,7 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "Broadcom Inc. (AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "event": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "numbers": [
           "$3.91",
           "$3.82",
@@ -23840,7 +23867,7 @@
           "$3.22"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "(AVGO) 公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
+        "stance": "Broadcom Inc.（AVGO）公佈的季度收益為每股 3.91 美元，超過 Zacks 每股 3.82 美元的共識預期。相比之下，一年前每股收益為 1.95 美元。這些數字針對非經常性項目進行了調整。",
         "watch": [
           "下一季／全年財測是否再次上修或下修"
         ],
@@ -25239,7 +25266,7 @@
       "group": "太空／國防／無人系統",
       "tag": "題材",
       "title": "自上次收益報告以來 AST SpaceMobile (ASTS) 下跌 19.3%：能否反彈？",
-      "summary": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+      "summary": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
       "originalTitle": "AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound?",
       "originalSummary": "It has been about a month since the last earnings report for AST SpaceMobile, Inc. (ASTS). Shares have lost about 19.3% in that time frame, underperforming the S&P 500. But investors have to be wondering, will the recent negative trend continue leading up to its next earnings release, or is AST SpaceMobile due for a breakout? Before we dive into how investors and analysts have reacted as of late, let's take a quick look at its latest earnings report in order to get a better handle on the important drivers.",
       "url": "https://uk.finance.yahoo.com/news/ast-spacemobile-asts-down-19-153005798.html",
@@ -25255,12 +25282,12 @@
       "detailSource": "article_or_same_event",
       "translated": true,
       "investorBrief": {
-        "event": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "event": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "numbers": [
           "19.3%"
         ],
         "why": "這會直接影響市場對未來營收、EPS 與估值的預期。投資上比已公布的單季數字更重要的是公司接下來的財測方向、毛利與需求能見度。",
-        "stance": "自 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告以來，已經過去了大約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
+        "stance": "距離 AST SpaceMobile, Inc. (ASTS) 上次發布收益報告已有約一個月的時間。在此期間，該公司股價下跌了約 19.3%，表現遜於標準普爾 500 指數。但投資者必須想知道，最近的負面趨勢是否會持續到其下一次財報發布之前，或者 AST SpaceMobile 是否會迎來突破？",
         "watch": [
           "合作金額、出貨時程與實際營收貢獻"
         ],
