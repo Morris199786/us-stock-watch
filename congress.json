@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026-12-30 00:46 台灣時間",
+  "updatedAt": "2026-12-30 03:23 台灣時間",
   "updatedDate": "2026-12-30",
   "historyStart": "2024-01-01",
   "source": "Kadoa Congress Trading Monitor open dataset",
@@ -10,9 +10,9 @@
   "backtestNote": "GitHub Actions 端計算：申報公開日後 7/30/90/180 日可跟單回測，以及交易日後 30/60 日績效統計。期權交易使用標的股票報酬，不代表期權本身損益",
   "monitor": {
     "mode": "every_run_new_disclosure_check",
-    "newDisclosuresThisRun": 36,
+    "newDisclosuresThisRun": 0,
     "pushesSentThisRun": 0,
-    "backtestsRecomputedThisRun": true
+    "backtestsRecomputedThisRun": false
   },
   "summary": {
     "recent7": 2146,
@@ -41238,7 +41238,7 @@
       "filingId": "",
       "sourceDoc": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
       "backtest30d": 3.6515290873264097,
-      "backtest1y": 35.88621017249088
+      "backtest1y": 35.9409160177108
     },
     {
       "member": "Lucy McBath",
