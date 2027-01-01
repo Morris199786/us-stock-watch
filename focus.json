@@ -1,6 +1,6 @@
 {
   "digestVersion": "focus-catalysts-20261004",
-  "updatedAt": "2026-12-22 22:03 台灣時間",
+  "updatedAt": "2027-01-01 08:05 台灣時間",
   "schedule": {
     "pre": "美東 09:00（開盤前 30 分鐘，自動依 DST/EST）",
     "post": "台灣 08:00"
@@ -15,6 +15,15 @@
     "7 超大異動但催化待確認"
   ],
   "sessions": [
+    {
+      "key": "2026-12-31:post",
+      "session": "post",
+      "sessionLabel": "盤後焦點",
+      "marketDate": "2026-12-31",
+      "generatedAt": "2027-01-01 08:05 台灣時間",
+      "generatedAtIso": "2027-01-01T00:05:58.189940+00:00",
+      "items": []
+    },
     {
       "key": "2026-12-22:pre",
       "session": "pre",
@@ -3076,44 +3085,6 @@
             }
           ],
           "score": 926.28
-        }
-      ]
-    },
-    {
-      "key": "2026-12-08:post",
-      "session": "post",
-      "sessionLabel": "盤後焦點",
-      "marketDate": "2026-12-08",
-      "generatedAt": "2026-12-09 08:12 台灣時間",
-      "generatedAtIso": "2026-12-09T00:12:57.613002+00:00",
-      "items": [
-        {
-          "ticker": "STX",
-          "name": "Seagate",
-          "group": "記憶體／儲存",
-          "headline": "Morgan Stanley 調整 STX 目標價至 $1,070",
-          "priority": 1,
-          "category": "券商調整",
-          "bullets": [],
-          "detailStatus": "headline_only",
-          "limitation": "已確認評級／目標價動作，來源未揭露具體調整理由",
-          "reason": "",
-          "judgement": "",
-          "highlights": [],
-          "digestVersion": "focus-catalysts-20261004",
-          "moveLabel": "收盤",
-          "movePct": 0.8162784765417985,
-          "movePrice": 513.79,
-          "regularChangePct": 0.8162784765417985,
-          "preMarketChangePct": null,
-          "postMarketChangePct": -0.9322875104614603,
-          "sources": [
-            {
-              "title": "原始來源",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-soars-23-week-morgan-223640623.html"
-            }
-          ],
-          "score": 926.4
         }
       ]
     }
